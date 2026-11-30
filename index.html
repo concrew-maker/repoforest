@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>레포숲 — 쓸 만한 깃허브 오픈소스 모음</title>
+<meta name="description" content="레포숲 유튜브에서 소개한 AI·개발 오픈소스를 한국어로 쉽게 모았어요. 이게 뭔지, 어떻게 설치하는지 한 화면에서 봐요.">
+<meta property="og:title" content="레포숲 — 쓸 만한 깃허브 오픈소스 모음">
+<meta property="og:description" content="AI·클로드 스킬·자동화·영상 오픈소스를 한국어로 쉽게. 설치 방법까지 한 번에.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="레포숲 처음 화면">
+      <img src="logo.png" alt="" width="40" height="40">
+      <span><b>레포숲</b><small>쓸 만한 깃허브 오픈소스 모음</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>
+      유튜브 구독
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>개발자가 아니어도 써 볼 수 있는<br>깃허브 오픈소스를 모았어요</h1>
+    <p>레포숲이 X(트위터)에서 고른 AI·자동화·영상 도구를 한국어로 쉽게 풀었어요. 카드를 누르면 <b>이게 뭔지</b>, <b>어떻게 설치하는지</b> 바로 나와요.</p>
+    <ol class="steps">
+      <li><span>1</span>마음에 드는 카드를 눌러요</li>
+      <li><span>2</span>"AI에게 부탁하기" 문장을 복사해요</li>
+      <li><span>3</span>클로드 코드나 코덱스에 붙여 넣으면 끝</li>
+    </ol>
+  </section>
+
+  <section class="tools" aria-label="찾기">
+    <label class="search">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15zm5.3-2.2L21 21"/></svg>
+      <input id="q" type="search" placeholder="무엇을 하고 싶나요? 예: 자막, 쇼츠, PPT, 크롤링" autocomplete="off">
+    </label>
+    <div class="chips" id="cats" role="tablist" aria-label="분류"></div>
+    <div class="row-opts">
+      <label class="toggle"><input type="checkbox" id="onlyVideo"> 레포숲 영상 있는 것만</label>
+      <span id="count" class="count"></span>
+    </div>
+  </section>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>찾는 게 없어요. 다른 낱말로 찾아보세요.</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 · 새 오픈소스는 X에서 리포스트하면 자동으로 올라와요. <span id="updated"></span></p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-title">
+  <div class="d-in" id="d-body"></div>
+</dialog>
+
+<template id="tpl-card">
+  <article class="card">
+    <button class="card-btn" type="button">
+      <div class="thumb">
+        <img loading="lazy" alt="">
+        <div class="shade"></div>
+        <div class="over">
+          <p class="tw"></p>
+          <h3 class="name"></h3>
+        </div>
+        <span class="play" hidden>▶ 영상</span>
+      </div>
+      <div class="meta">
+        <p class="ko"></p>
+        <div class="tags"></div>
+      </div>
+    </button>
+  </article>
+</template>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

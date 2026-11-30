@@ -1,0 +1,5570 @@
+{
+ "updated_at": 1796078443,
+ "count": 120,
+ "cards": [
+  {
+   "slug": "CopilotKit/OpenBot",
+   "name": "OpenBot",
+   "owner": "CopilotKit",
+   "github": "https://github.com/CopilotKit/OpenBot",
+   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/josesilesdata/status/2127466523849576715",
+   "tweet_title": "👋🏻 DESCANSE EN PAZ MUSE.",
+   "tweet_author": "@josesilesdata",
+   "thumb": "img/copilotkit__openbot.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "내 서버에 직접 차리는 AI 비서",
+   "summary": "남의 회사 AI 봇 대신, 내 컴퓨터나 서버에 직접 설치해 쓰는 AI 비서예요. 원하는 대로 고치고 여러 서비스에 붙일 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "회사 안에서만 쓰는 AI 비서 만들기",
+    "메신저·웹사이트에 AI 봇 붙이기"
+   ],
+   "install": [
+    "git clone https://github.com/CopilotKit/OpenBot"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/CopilotKit/OpenBot 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "added_at": 1796076621
+  },
+  {
+   "slug": "bradautomates/content-ideas",
+   "name": "content-ideas",
+   "owner": "bradautomates",
+   "github": "https://github.com/bradautomates/content-ideas",
+   "description": "Track competitors across X, Instagram, TikTok, and YouTube,  see what they post, what performs, and get content ideas backed by real engagement data. Cross-host plugin for Claude Code & Codex.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2126526503609647533",
+   "tweet_title": "구독자 700→1만, 석 달 만에 만든 스킬 이거 미쳤음",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/bradautomates__content-ideas.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "경쟁 계정을 보고 콘텐츠 아이디어를 뽑는 스킬",
+   "summary": "X·인스타그램·틱톡·유튜브에서 경쟁 계정이 무엇을 올리고 무엇이 잘됐는지 모아, 내가 만들 콘텐츠 아이디어를 알려 줘요.",
+   "oneliner": "",
+   "uses": [
+    "SNS 콘텐츠 아이디어 찾기",
+    "경쟁 채널 분석"
+   ],
+   "install": [
+    "git clone https://github.com/bradautomates/content-ideas"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/bradautomates/content-ideas 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "마케팅·SNS"
+   ],
+   "added_at": 1796076617
+  },
+  {
+   "slug": "LottieFiles/motion-design-skill",
+   "name": "motion-design-skill",
+   "owner": "LottieFiles",
+   "github": "https://github.com/LottieFiles/motion-design-skill",
+   "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/lottiefiles__motion-design-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI에게 모션 디자인 원칙을 가르치는 스킬",
+   "summary": "타이밍, 부드러운 움직임, 디즈니 애니메이션 원칙 같은 모션 디자인 기본기를 AI 도우미에게 알려 주는 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "AI로 만드는 애니메이션 품질 높이기",
+    "웹·영상 모션 다듬기"
+   ],
+   "install": [
+    "git clone https://github.com/LottieFiles/motion-design-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/LottieFiles/motion-design-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "motiondivision/motion",
+   "name": "motion",
+   "owner": "motiondivision",
+   "github": "https://github.com/motiondivision/motion",
+   "description": "A modern animation library for React and JavaScript",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/motiondivision__motion.png",
+   "thumb_src": "github",
+   "ko_title": "리액트·자바스크립트 애니메이션 도구",
+   "summary": "웹페이지에 부드러운 움직임을 넣어 주는 자바스크립트 도구예요. 리액트에서 특히 많이 써요.",
+   "oneliner": "",
+   "uses": [
+    "웹사이트 버튼·화면 전환 애니메이션"
+   ],
+   "install": [
+    "git clone https://github.com/motiondivision/motion"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/motiondivision/motion 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "remotion-dev/skills",
+   "name": "skills",
+   "owner": "remotion-dev",
+   "github": "https://github.com/remotion-dev/skills",
+   "description": "Agent Skills.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/remotion-dev__skills.png",
+   "thumb_src": "github",
+   "ko_title": "리모션 공식 AI 스킬",
+   "summary": "코드로 영상을 만드는 리모션(Remotion)을 AI 도우미가 잘 다루도록 돕는 공식 스킬 모음이에요.",
+   "oneliner": "",
+   "uses": [
+    "클로드 코드로 영상 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/remotion-dev/skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/remotion-dev/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "lucasmarkes/hairline",
+   "name": "hairline",
+   "owner": "lucasmarkes",
+   "github": "https://github.com/lucasmarkes/hairline",
+   "description": "Isometric line figures that answer the pointer. For React and for anything with a DOM.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/lucasmarkes__hairline.png",
+   "thumb_src": "github",
+   "ko_title": "마우스를 따라 움직이는 입체 선 그림",
+   "summary": "마우스 움직임에 반응하는 등축(입체처럼 보이는) 선 그림을 웹페이지에 넣어 주는 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "웹사이트 장식 그림",
+    "인터랙티브 설명 그림"
+   ],
+   "install": [
+    "git clone https://github.com/lucasmarkes/hairline"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/lucasmarkes/hairline 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "wheresryan22/anatomy",
+   "name": "anatomy",
+   "owner": "wheresryan22",
+   "github": "https://github.com/wheresryan22/anatomy",
+   "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/wheresryan22__anatomy.png",
+   "thumb_src": "github",
+   "ko_title": "기계 그림으로 개념을 설명하는 스킬",
+   "summary": "복잡한 기술을 실제 기계처럼 생긴 입체 그림으로 그려 설명해 주는 AI 스킬이에요. 움직이는 그림도 만들어요.",
+   "oneliner": "",
+   "uses": [
+    "블로그·문서용 설명 그림",
+    "랜딩 페이지 그림"
+   ],
+   "install": [
+    "git clone https://github.com/wheresryan22/anatomy"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/wheresryan22/anatomy 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "annnguyentt/anatomy-reveal-skill",
+   "name": "anatomy-reveal-skill",
+   "owner": "annnguyentt",
+   "github": "https://github.com/annnguyentt/anatomy-reveal-skill",
+   "description": "",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/annnguyentt__anatomy-reveal-skill.png",
+   "thumb_src": "github",
+   "ko_title": "기계 그림이 하나씩 드러나는 연출 스킬",
+   "summary": "입체 기계 그림이 부품별로 하나씩 나타나는 연출을 만들어 주는 AI 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "제품·기술 소개 애니메이션"
+   ],
+   "install": [
+    "git clone https://github.com/annnguyentt/anatomy-reveal-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/annnguyentt/anatomy-reveal-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "blender/blender",
+   "name": "blender",
+   "owner": "blender",
+   "github": "https://github.com/blender/blender",
+   "description": "Official mirror of Blender.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/blender__blender.png",
+   "thumb_src": "github",
+   "ko_title": "무료 3D 제작 프로그램 블렌더",
+   "summary": "3D 모델링, 애니메이션, 영상 편집까지 되는 무료 3D 프로그램 블렌더의 원본 코드예요.",
+   "oneliner": "",
+   "uses": [
+    "3D 모델·애니메이션 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/blender/blender"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/blender/blender 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "mrdoob/three.js",
+   "name": "three.js",
+   "owner": "mrdoob",
+   "github": "https://github.com/mrdoob/three.js",
+   "description": "JavaScript 3D Library.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/mrdoob__three.js.png",
+   "thumb_src": "github",
+   "ko_title": "웹에서 3D를 그리는 도구",
+   "summary": "웹 브라우저 안에서 3D 화면을 그려 주는 가장 유명한 자바스크립트 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "웹사이트 3D 장면",
+    "브라우저 게임"
+   ],
+   "install": [
+    "git clone https://github.com/mrdoob/three.js"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/mrdoob/three.js 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "pmndrs/react-three-rapier",
+   "name": "react-three-rapier",
+   "owner": "pmndrs",
+   "github": "https://github.com/pmndrs/react-three-rapier",
+   "description": "🤺 Rapier physics in React.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/pmndrs__react-three-rapier.png",
+   "thumb_src": "github",
+   "ko_title": "리액트 3D에 물리 효과 넣기",
+   "summary": "리액트로 만든 3D 화면에 부딪히고 떨어지는 물리 효과를 넣어 줘요.",
+   "oneliner": "",
+   "uses": [
+    "3D 웹 게임·장난감"
+   ],
+   "install": [
+    "git clone https://github.com/pmndrs/react-three-rapier"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/pmndrs/react-three-rapier 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "pmndrs/react-postprocessing",
+   "name": "react-postprocessing",
+   "owner": "pmndrs",
+   "github": "https://github.com/pmndrs/react-postprocessing",
+   "description": "📬  Postprocessing for react-three-fiber.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/pmndrs__react-postprocessing.png",
+   "thumb_src": "github",
+   "ko_title": "리액트 3D 화면 후처리 효과",
+   "summary": "리액트 3D 화면에 빛 번짐, 흐림 같은 영화 같은 효과를 더해 줘요.",
+   "oneliner": "",
+   "uses": [
+    "3D 웹 화면 꾸미기"
+   ],
+   "install": [
+    "git clone https://github.com/pmndrs/react-postprocessing"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/pmndrs/react-postprocessing 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "Alchemist0823/three.quarks",
+   "name": "three.quarks",
+   "owner": "Alchemist0823",
+   "github": "https://github.com/Alchemist0823/three.quarks",
+   "description": "Three.quarks is a general purpose particle system /  VFX engine for three.js",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/alchemist0823__three.quarks.png",
+   "thumb_src": "github",
+   "ko_title": "웹 3D 불꽃·연기 효과 엔진",
+   "summary": "three.js 위에서 불꽃, 연기, 반짝이 같은 입자 효과를 만드는 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "웹 게임·3D 장면 특수효과"
+   ],
+   "install": [
+    "git clone https://github.com/Alchemist0823/three.quarks"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Alchemist0823/three.quarks 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "cocopon/tweakpane",
+   "name": "tweakpane",
+   "owner": "cocopon",
+   "github": "https://github.com/cocopon/tweakpane",
+   "description": ":control_knobs: Compact GUI for fine-tuning parameters and monitoring value changes",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/cocopon__tweakpane.png",
+   "thumb_src": "github",
+   "ko_title": "값을 바로 조절하는 작은 조종판",
+   "summary": "웹페이지 구석에 작은 조종판을 띄워, 색·크기 같은 값을 눈으로 보며 바로 바꿀 수 있게 해 줘요.",
+   "oneliner": "",
+   "uses": [
+    "애니메이션·3D 값 미세 조정"
+   ],
+   "install": [
+    "git clone https://github.com/cocopon/tweakpane"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/cocopon/tweakpane 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "디자인·웹"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "greensock/GSAP",
+   "name": "GSAP",
+   "owner": "greensock",
+   "github": "https://github.com/greensock/GSAP",
+   "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/greensock__gsap.png",
+   "thumb_src": "github",
+   "ko_title": "웹 애니메이션 도구 GSAP",
+   "summary": "웹에서 무엇이든 부드럽게 움직이게 하는 인기 애니메이션 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "웹사이트 스크롤 애니메이션",
+    "HTML로 만드는 모션 영상"
+   ],
+   "install": [
+    "git clone https://github.com/greensock/GSAP"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/greensock/GSAP 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "remotion-dev/remotion",
+   "name": "remotion",
+   "owner": "remotion-dev",
+   "github": "https://github.com/remotion-dev/remotion",
+   "description": "🎥      Make videos programmatically with React.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/remotion-dev__remotion.png",
+   "thumb_src": "github",
+   "ko_title": "리액트 코드로 영상 만들기",
+   "summary": "웹 개발 도구인 리액트 코드로 영상을 만드는 도구예요. 레포숲 쇼츠도 이걸로 만들어요.",
+   "oneliner": "",
+   "uses": [
+    "자동 영상 제작",
+    "데이터로 영상 찍어 내기"
+   ],
+   "install": [
+    "git clone https://github.com/remotion-dev/remotion"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/remotion-dev/remotion 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "ManimCommunity/manim",
+   "name": "manim",
+   "owner": "ManimCommunity",
+   "github": "https://github.com/ManimCommunity/manim",
+   "description": "A community-maintained Python framework for creating mathematical animations.  - GitHub - ManimCommunity/manim: A community-maintained Python framework for creating mathematical animations.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/manimcommunity__manim.png",
+   "thumb_src": "github",
+   "ko_title": "수학 설명 애니메이션 도구",
+   "summary": "수학·과학 개념을 설명하는 애니메이션을 파이썬 코드로 만드는 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "수학·과학 설명 영상"
+   ],
+   "install": [
+    "git clone https://github.com/ManimCommunity/manim"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ManimCommunity/manim 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "공부·글쓰기"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "airbnb/lottie-web",
+   "name": "lottie-web",
+   "owner": "airbnb",
+   "github": "https://github.com/airbnb/lottie-web",
+   "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/airbnb__lottie-web.png",
+   "thumb_src": "github",
+   "ko_title": "애프터이펙트 애니메이션을 웹에서 재생",
+   "summary": "애프터이펙트로 만든 애니메이션을 웹·앱에서 가볍게 재생해 주는 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "앱·웹사이트 움직이는 아이콘"
+   ],
+   "install": [
+    "git clone https://github.com/airbnb/lottie-web"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/airbnb/lottie-web 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "WordPress/openverse",
+   "name": "openverse",
+   "owner": "WordPress",
+   "github": "https://github.com/WordPress/openverse",
+   "description": "Openverse is a search engine for openly-licensed media. This monorepo includes all application code.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/wordpress__openverse.png",
+   "thumb_src": "github",
+   "ko_title": "자유 이용 사진·소리 검색",
+   "summary": "마음대로 써도 되는(공개 라이선스) 사진과 소리를 찾아 주는 검색 엔진이에요.",
+   "oneliner": "",
+   "uses": [
+    "영상·블로그에 쓸 무료 소재 찾기"
+   ],
+   "install": [
+    "git clone https://github.com/WordPress/openverse"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/WordPress/openverse 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "librosa/librosa",
+   "name": "librosa",
+   "owner": "librosa",
+   "github": "https://github.com/librosa/librosa",
+   "description": "Python library for audio and music analysis.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/librosa__librosa.png",
+   "thumb_src": "github",
+   "ko_title": "음악·소리 분석 파이썬 도구",
+   "summary": "노래의 박자, 음높이 같은 정보를 뽑아 주는 파이썬 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "음악 박자에 영상 맞추기",
+    "소리 분석"
+   ],
+   "install": [
+    "git clone https://github.com/librosa/librosa"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/librosa/librosa 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "m-bain/whisperX",
+   "name": "whisperX",
+   "owner": "m-bain",
+   "github": "https://github.com/m-bain/whisperX",
+   "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/m-bain__whisperx.png",
+   "thumb_src": "github",
+   "ko_title": "단어별 시간까지 맞추는 받아쓰기",
+   "summary": "말소리를 글로 받아 적고, 단어마다 언제 말했는지와 누가 말했는지까지 알려 줘요.",
+   "oneliner": "",
+   "uses": [
+    "영상 자막 만들기",
+    "회의 녹음 받아쓰기"
+   ],
+   "install": [
+    "git clone https://github.com/m-bain/whisperX"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/m-bain/whisperX 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "FFmpeg/FFmpeg",
+   "name": "FFmpeg",
+   "owner": "FFmpeg",
+   "github": "https://github.com/FFmpeg/FFmpeg",
+   "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/ffmpeg__ffmpeg.png",
+   "thumb_src": "github",
+   "ko_title": "영상·소리 변환의 기본 도구",
+   "summary": "영상과 소리를 자르고, 붙이고, 형식을 바꾸는 거의 모든 일을 하는 명령줄 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "영상 형식 바꾸기·자르기",
+    "자동 영상 처리"
+   ],
+   "install": [
+    "git clone https://github.com/FFmpeg/FFmpeg"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/FFmpeg/FFmpeg 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "added_at": 1795984464
+  },
+  {
+   "slug": "EL4CTEO/blender-skills",
+   "name": "blender-skills",
+   "owner": "EL4CTEO",
+   "github": "https://github.com/EL4CTEO/blender-skills",
+   "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/wanerfu/status/2126893921070694721",
+   "tweet_title": "不会 Blender 也能做 3D 模型了！😍",
+   "tweet_author": "@wanerfu",
+   "thumb": "img/el4cteo__blender-skills.png",
+   "thumb_src": "github",
+   "ko_title": "블렌더를 몰라도 3D를 만드는 스킬",
+   "summary": "클로드 코드 같은 AI 도우미가 블렌더로 3D 모델과 장면을 대신 만들어 주는 스킬 모음이에요.",
+   "oneliner": "",
+   "uses": [
+    "말로 3D 모델 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/EL4CTEO/blender-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/EL4CTEO/blender-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795984462
+  },
+  {
+   "slug": "zubair-trabzada/geo-seo-claude",
+   "name": "geo-seo-claude",
+   "owner": "zubair-trabzada",
+   "github": "https://github.com/zubair-trabzada/geo-seo-claude",
+   "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2126888888786665813",
+   "tweet_title": "AI 검색 유입 527% 늘었다고 별 1.2만 찍은 스킬",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/zubair-trabzada__geo-seo-claude.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 검색에 잘 걸리게 하는 SEO 스킬",
+   "summary": "챗GPT 같은 AI 검색에 내 웹사이트가 잘 인용되도록 점검하고 고칠 점을 알려 주는 클로드 코드 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "웹사이트 검색 유입 늘리기"
+   ],
+   "install": [
+    "git clone https://github.com/zubair-trabzada/geo-seo-claude"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/zubair-trabzada/geo-seo-claude 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "마케팅·SNS"
+   ],
+   "added_at": 1795984449
+  },
+  {
+   "slug": "Takinggg/watch-mcp",
+   "name": "watch-mcp",
+   "owner": "Takinggg",
+   "github": "https://github.com/Takinggg/watch-mcp",
+   "description": "Let Claude, Codex and Cursor watch your videos and screen recordings. MCP server with timestamped storyboards, zoom and a local Whisper transcript, plus WatchRecorder, a macOS app: press ⌥⇧R, show the bug while you talk, your AI gets it.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/CY160909/status/2124681589430874131",
+   "tweet_title": "一个MCP直接砍掉AI看视频78%的成本！",
+   "tweet_author": "@CY160909",
+   "thumb": "img/takinggg__watch-mcp.png",
+   "thumb_src": "github",
+   "ko_title": "AI가 영상을 싸게 보게 하는 MCP",
+   "summary": "클로드·코덱스 같은 AI가 영상과 화면 녹화를 장면별로 보고 이해하게 해 줘요. 비용을 크게 줄여요.",
+   "oneliner": "",
+   "uses": [
+    "AI에게 영상 내용 물어보기",
+    "화면 녹화로 버그 설명"
+   ],
+   "install": [
+    "git clone https://github.com/Takinggg/watch-mcp"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Takinggg/watch-mcp 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795442166
+  },
+  {
+   "slug": "masonmosen/muse-video-prompt-skill",
+   "name": "muse-video-prompt-skill",
+   "owner": "masonmosen",
+   "github": "https://github.com/masonmosen/muse-video-prompt-skill",
+   "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/_creatorzz_/status/2124800848333336759",
+   "tweet_title": "Museで映画みたいなAI動画を作りたい人、これ保存必須。",
+   "tweet_author": "@_creatorzz_",
+   "thumb": "img/masonmosen__muse-video-prompt-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "뮤즈 영상 프롬프트 잘 쓰는 스킬",
+   "summary": "AI 영상 생성기 뮤즈(Muse)에 넣을 프롬프트를 여섯 칸 틀로 정리해 주는 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "AI 영상 생성 프롬프트 쓰기"
+   ],
+   "install": [
+    "git clone https://github.com/masonmosen/muse-video-prompt-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/masonmosen/muse-video-prompt-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795441713
+  },
+  {
+   "slug": "sonlovinbot-team/Muse-animated-short-film",
+   "name": "Muse-animated-short-film",
+   "owner": "sonlovinbot-team",
+   "github": "https://github.com/sonlovinbot-team/Muse-animated-short-film",
+   "description": "Skill làm phim hoạt hình ngắn trên Muse AI — từ ý tưởng đến MP4: nhân vật, kịch bản, keyframes, mega prompt, video, thuyết minh, dựng phim. Phim mẫu: The Last Lantern.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/_creatorzz_/status/2124800848333336759",
+   "tweet_title": "Museで映画みたいなAI動画を作りたい人、これ保存必須。",
+   "tweet_author": "@_creatorzz_",
+   "thumb": "img/sonlovinbot-team__muse-animated-short-film.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "뮤즈로 짧은 애니메이션 만드는 스킬",
+   "summary": "아이디어부터 인물, 대본, 장면 그림, 영상 파일까지 뮤즈 AI로 짧은 애니메이션을 만드는 과정을 이끌어 줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI 단편 애니메이션 제작"
+   ],
+   "install": [
+    "git clone https://github.com/sonlovinbot-team/Muse-animated-short-film"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/sonlovinbot-team/Muse-animated-short-film 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795441713
+  },
+  {
+   "slug": "LuoJiangYong/muse-video-skill",
+   "name": "muse-video-skill",
+   "owner": "LuoJiangYong",
+   "github": "https://github.com/LuoJiangYong/muse-video-skill",
+   "description": "视频创作虚拟剧组引擎 — 创意 → 剧本/分镜/美术/提示词 → 模型调用指令；38 案例技法库 × 六角色协作（导演/编剧/摄影/美术/特效/声音）× 全流程质量门，产出直连下游视频模型，适配任何 AI Agent｜Virtual film-crew engine for video creation — idea → script, storyboard, art direction, prompts → model-ready calls. 38-case library × 6-role crew (director/writer/DP/art dir./VFX/sound) × review gates; downstream-ready output for any agent.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/_creatorzz_/status/2124800848333336759",
+   "tweet_title": "Museで映画みたいなAI動画を作りたい人、これ保存必須。",
+   "tweet_author": "@_creatorzz_",
+   "thumb": "img/luojiangyong__muse-video-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 가상 영화 제작팀 스킬",
+   "summary": "감독·작가·촬영·미술 역할을 AI가 나눠 맡아 대본, 콘티, 프롬프트까지 만들어 주는 영상 제작 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "AI 영상 기획·콘티 짜기"
+   ],
+   "install": [
+    "git clone https://github.com/LuoJiangYong/muse-video-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/LuoJiangYong/muse-video-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795441713
+  },
+  {
+   "slug": "HyunSeob/iphone-cli",
+   "name": "iphone-cli",
+   "owner": "HyunSeob",
+   "github": "https://github.com/HyunSeob/iphone-cli",
+   "description": "Let AI agents read and operate any app on a real iPhone through the accessibility tree. No XCUITest, WebDriverAgent or Xcode signing.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/HyunSeob_/status/2122109475654091134",
+   "tweet_title": "토스 지출 내역 확인이나 당근 글쓰기처럼 앱으로만 되는 일들을 AI 에이전트한테 맡기고 싶어서 아이폰 자동화 CLI & MCP(`iphone-cli`)를 만들었습니다.",
+   "tweet_author": "@HyunSeob_",
+   "thumb": "img/hyunseob__iphone-cli.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI가 진짜 아이폰을 조작해요",
+   "summary": "AI 도우미가 실제 아이폰 화면의 버튼 목록을 읽고 앱을 대신 눌러 줘요.",
+   "oneliner": "",
+   "uses": [
+    "아이폰 앱 자동 시험",
+    "반복 작업 맡기기"
+   ],
+   "install": [
+    "git clone https://github.com/HyunSeob/iphone-cli"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/HyunSeob/iphone-cli 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "added_at": 1795440578
+  },
+  {
+   "slug": "lipku/LiveTalking",
+   "name": "LiveTalking",
+   "owner": "lipku",
+   "github": "https://github.com/lipku/LiveTalking",
+   "description": "Real time interactive streaming digital human.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/momoai_daily/status/2124450911141625956",
+   "tweet_title": "最近想尝试数字人直播，结果发现能直播带货、接弹幕、现场换装、还会唱歌的 AI 主播，居然全在GitHub上开源了😱：",
+   "tweet_author": "@momoai_daily",
+   "thumb": "img/lipku__livetalking.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "실시간으로 말하는 디지털 사람",
+   "summary": "실시간으로 대화하며 입을 움직이는 디지털 사람(가상 인물)을 방송에 띄우는 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "AI 라이브 방송",
+    "가상 안내원"
+   ],
+   "install": [
+    "git clone https://github.com/lipku/LiveTalking"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/lipku/LiveTalking 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "added_at": 1795416606
+  },
+  {
+   "slug": "cyber-xiaoya/cyber-xiaoya-live",
+   "name": "cyber-xiaoya-live",
+   "owner": "cyber-xiaoya",
+   "github": "https://github.com/cyber-xiaoya/cyber-xiaoya-live",
+   "description": "赛博小雅直播版 · 组件版数字人（Vidu s2）· 免费开源 AGPL-3.0 · 作者：天工开帧（抖音/B站/YouTube 同名）",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/momoai_daily/status/2124450911141625956",
+   "tweet_title": "最近想尝试数字人直播，结果发现能直播带货、接弹幕、现场换装、还会唱歌的 AI 主播，居然全在GitHub上开源了😱：",
+   "tweet_author": "@momoai_daily",
+   "thumb": "img/cyber-xiaoya__cyber-xiaoya-live.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 가상 인물 라이브 방송",
+   "summary": "AI 디지털 사람이 라이브 방송을 하도록 짜 놓은 무료 오픈소스예요.",
+   "oneliner": "",
+   "uses": [
+    "AI 라이브 방송 해 보기"
+   ],
+   "install": [
+    "git clone https://github.com/cyber-xiaoya/cyber-xiaoya-live"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/cyber-xiaoya/cyber-xiaoya-live 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1795416606
+  },
+  {
+   "slug": "garycaogan/gary-ai-live-avatar",
+   "name": "gary-ai-live-avatar",
+   "owner": "garycaogan",
+   "github": "https://github.com/garycaogan/gary-ai-live-avatar",
+   "description": "AI 实时直播间：Vidu S2 实时数字人 + 弹幕过滤调度 + 衣柜换装 + OBS 叠层（角色资产不含）",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/momoai_daily/status/2124450911141625956",
+   "tweet_title": "最近想尝试数字人直播，结果发现能直播带货、接弹幕、现场换装、还会唱歌的 AI 主播，居然全在GitHub上开源了😱：",
+   "tweet_author": "@momoai_daily",
+   "thumb": "img/garycaogan__gary-ai-live-avatar.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 실시간 방송실",
+   "summary": "AI 디지털 사람, 채팅 걸러내기, 옷 갈아입기, OBS 화면 꾸미기까지 묶은 실시간 방송 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "AI 아바타 라이브 방송"
+   ],
+   "install": [
+    "git clone https://github.com/garycaogan/gary-ai-live-avatar"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/garycaogan/gary-ai-live-avatar 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1795416606
+  },
+  {
+   "slug": "social-media-skills/auto-captions-skill",
+   "name": "auto-captions-skill",
+   "owner": "social-media-skills",
+   "github": "https://github.com/social-media-skills/auto-captions-skill",
+   "description": "Auto captions skill, free: Claude Code, Codex, Cursor and OpenClaw transcribe, proofread, burn in captions, write SRT subtitles, translate and schedule your videos. Local processing, no watermark, no paid API.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/social-media-skills__auto-captions-skill.png",
+   "thumb_src": "github",
+   "ko_title": "자막을 자동으로 넣는 무료 스킬",
+   "summary": "AI 도우미가 영상 소리를 받아 적고, 맞춤법을 고치고, 자막을 영상에 입혀 줘요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠·릴스 자막 넣기"
+   ],
+   "install": [
+    "git clone https://github.com/social-media-skills/auto-captions-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/social-media-skills/auto-captions-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795306510
+  },
+  {
+   "slug": "10291124jcjc-dotcom/ancient-rap-battle",
+   "name": "ancient-rap-battle",
+   "owner": "10291124jcjc-dotcom",
+   "github": "https://github.com/10291124jcjc-dotcom/ancient-rap-battle",
+   "description": "古人说唱 Battle：一句话做一期 AI 历史人物说唱对决视频的 Claude Code Skill（Suno + Midjourney + MiniMax H3 对口型）",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2123763293848580349",
+   "tweet_title": "내가 쇼츠 부업 한다면 '조조 vs 유비' 랩배틀부터 뽑을 듯",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/10291124jcjc-dotcom__ancient-rap-battle.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "역사 인물 랩 배틀 영상 스킬",
+   "summary": "한 문장만 주면 역사 인물끼리 랩 배틀하는 AI 영상을 만들어 주는 클로드 코드 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "재미있는 숏폼 영상 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/10291124jcjc-dotcom/ancient-rap-battle"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/10291124jcjc-dotcom/ancient-rap-battle 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795218487
+  },
+  {
+   "slug": "abdiraimov-otabek/dashboard-design-skill",
+   "name": "dashboard-design-skill",
+   "owner": "abdiraimov-otabek",
+   "github": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+   "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2123604746070356113",
+   "tweet_title": "실제 대시보드 127개에서 뽑은 규칙, 이거 물건 아님..?",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/abdiraimov-otabek__dashboard-design-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "깔끔한 대시보드 디자인 스킬",
+   "summary": "숫자 카드, 차트, 날짜 고르기 같은 대시보드 화면을 깔끔하게 그려 주는 클로드 코드 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "관리자 화면·통계 페이지 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/abdiraimov-otabek/dashboard-design-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/abdiraimov-otabek/dashboard-design-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1795150550
+  },
+  {
+   "slug": "nanocoai/nanoclaw",
+   "name": "nanoclaw",
+   "owner": "nanocoai",
+   "github": "https://github.com/nanocoai/nanoclaw",
+   "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2123295208481935439",
+   "tweet_title": "별 3.1만 받은 텔레그램·지메일 클로드 비서 nanoclaw",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/nanocoai__nanoclaw.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "늘 켜져 있는 나만의 AI 비서",
+   "summary": "내 컴퓨터에서 늘 켜 두고 쓰는 가벼운 AI 비서예요. 일마다 따로 떨어진 상자 안에서 안전하게 돌아가요.",
+   "oneliner": "",
+   "uses": [
+    "개인 AI 비서",
+    "메신저로 일 맡기기"
+   ],
+   "install": [
+    "git clone https://github.com/nanocoai/nanoclaw"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/nanocoai/nanoclaw 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "added_at": 1795150549
+  },
+  {
+   "slug": "ATH-MaaS/Pixelle-Video",
+   "name": "Pixelle-Video",
+   "owner": "ATH-MaaS",
+   "github": "https://github.com/ATH-MaaS/Pixelle-Video",
+   "description": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/shenghouxuyao/status/2123241101624758405",
+   "tweet_title": "🔥 卧槽！现在做 AI 短剧，连生产流水线都有人开源了！🤯",
+   "tweet_author": "@shenghouxuyao",
+   "thumb": "img/ath-maas__pixelle-video.png",
+   "thumb_src": "github",
+   "ko_title": "AI 숏폼 영상 자동 제작기",
+   "summary": "주제만 넣으면 대본, 그림, 목소리, 편집까지 AI가 알아서 짧은 영상을 만들어 줘요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠 자동 제작"
+   ],
+   "install": [
+    "git clone https://github.com/ATH-MaaS/Pixelle-Video"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ATH-MaaS/Pixelle-Video 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1795150548
+  },
+  {
+   "slug": "Forget-C/Jellyfish",
+   "name": "Jellyfish",
+   "owner": "Forget-C",
+   "github": "https://github.com/Forget-C/Jellyfish",
+   "description": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/shenghouxuyao/status/2123241101624758405",
+   "tweet_title": "🔥 卧槽！现在做 AI 短剧，连生产流水线都有人开源了！🤯",
+   "tweet_author": "@shenghouxuyao",
+   "thumb": "img/forget-c__jellyfish.png",
+   "thumb_src": "github",
+   "ko_title": "AI 짧은 드라마 제작 작업실",
+   "summary": "대본 나누기, 콘티, 같은 얼굴 유지, 영상 생성까지 AI로 짧은 드라마를 만드는 작업실이에요.",
+   "oneliner": "",
+   "uses": [
+    "AI 웹드라마 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/Forget-C/Jellyfish"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Forget-C/Jellyfish 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "added_at": 1795150548
+  },
+  {
+   "slug": "waooAI/waoowaoo",
+   "name": "waoowaoo",
+   "owner": "waooAI",
+   "github": "https://github.com/waooAI/waoowaoo",
+   "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/shenghouxuyao/status/2123241101624758405",
+   "tweet_title": "🔥 卧槽！现在做 AI 短剧，连生产流水线都有人开源了！🤯",
+   "tweet_author": "@shenghouxuyao",
+   "thumb": "img/waooai__waoowaoo.png",
+   "thumb_src": "github",
+   "ko_title": "AI 영상 제작 전 과정 플랫폼",
+   "summary": "기획부터 완성까지 영화·영상 제작 과정을 AI 에이전트가 단계별로 맡는 플랫폼이에요.",
+   "oneliner": "",
+   "uses": [
+    "AI로 긴 영상 제작"
+   ],
+   "install": [
+    "git clone https://github.com/waooAI/waoowaoo"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/waooAI/waoowaoo 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "added_at": 1795150548
+  },
+  {
+   "slug": "Viprasol-Tech/claude-video-editing-skills",
+   "name": "claude-video-editing-skills",
+   "owner": "Viprasol-Tech",
+   "github": "https://github.com/Viprasol-Tech/claude-video-editing-skills",
+   "description": "Free, local AI video editor for Claude Code: 95 skills turn raw footage into finished Reels, Shorts and YouTube edits - auto cuts, captions (Hindi/Devanagari too), motion graphics, scene sequences, colour, sound mix, QC.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/Yarad_ai/status/2123054912586092993",
+   "tweet_title": "🎬 بیش از ۴۰ سبک تدوین ویدئو، حالا به شکل Skill در اختیار Claude Code قرار گرفته!",
+   "tweet_author": "@Yarad_ai",
+   "thumb": "img/viprasol-tech__claude-video-editing-skills.png",
+   "thumb_src": "github",
+   "ko_title": "클로드 코드 영상 편집 스킬 95개",
+   "summary": "찍은 영상을 릴스·쇼츠·유튜브 영상으로 다듬어 주는 무료 영상 편집 스킬 모음이에요. 내 컴퓨터에서 돌아가요.",
+   "oneliner": "",
+   "uses": [
+    "촬영 영상 자르기·자막·편집"
+   ],
+   "install": [
+    "git clone https://github.com/Viprasol-Tech/claude-video-editing-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Viprasol-Tech/claude-video-editing-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1795150546
+  },
+  {
+   "slug": "JCodesMore/ai-website-cloner-template",
+   "name": "ai-website-cloner-template",
+   "owner": "JCodesMore",
+   "github": "https://github.com/JCodesMore/ai-website-cloner-template",
+   "description": "Clone any website with one command using AI coding agents",
+   "stars": 39314,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-tools",
+    "automation",
+    "boilerplate",
+    "claude",
+    "claude-code",
+    "clone"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2122336391744942147",
+   "tweet_title": "내가 홈페이지 만들 일 생기면 /clone-website부터 칠듯",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/jcodesmore__ai-website-cloner-template.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "명령 한 줄로 웹사이트 따라 만들기",
+   "summary": "AI 코딩 도우미가 원하는 웹사이트를 보고 비슷한 사이트를 만들어 주는 틀이에요.",
+   "oneliner": "",
+   "uses": [
+    "웹사이트 시안 빨리 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/JCodesMore/ai-website-cloner-template"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/JCodesMore/ai-website-cloner-template 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "디자인·웹"
+   ],
+   "added_at": 1794890750
+  },
+  {
+   "slug": "Donchitos/Claude-Code-Game-Studios",
+   "name": "Claude-Code-Game-Studios",
+   "owner": "Donchitos",
+   "github": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+   "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+   "stars": 28507,
+   "language": "Shell",
+   "topics": [
+    "ai-agents",
+    "ai-assisted-development",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "game-design",
+    "game-development",
+    "gamedev"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2115068497030267274",
+   "tweet_title": "클로드 코드 하나로 게임 회사를 차려주는 스킬 이거 미쳤음",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/donchitos__claude-code-game-studios.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "혼자서 게임회사 차려주는 AI 직원 49명",
+   "summary": "클로드 코드 하나로 게임 회사를 차려 주는 오픈소스예요. AI 직원 49명과 도우미 기능 74개가 팀처럼 일해요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Donchitos/Claude-Code-Game-Studios 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/l4gVq_S8aiY",
+   "hashtags": [
+    "클로드코드",
+    "게임개발",
+    "AI에이전트",
+    "오픈소스",
+    "깃허브",
+    "인디게임",
+    "Godot",
+    "Unity",
+    "UnrealEngine"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1794890749
+  },
+  {
+   "slug": "Leonxlnx/taste-skill",
+   "name": "taste-skill",
+   "owner": "Leonxlnx",
+   "github": "https://github.com/Leonxlnx/taste-skill",
+   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "stars": 104685,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anti-slop",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-system",
+    "frontend"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2115360423465857349",
+   "tweet_title": "별 10.2만 개 받은 'AI 티 안 나는 페이지' 스킬",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/leonxlnx__taste-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "코딩 AI 디자인 센스 키워주는 오픈소스",
+   "summary": "코딩 AI가 만드는 뻔한 웹페이지 대신 개성 있는 디자인을 만들게 도와주는 오픈소스예요. 한 번 만드는 데 30~45분쯤 걸리니 참고하세요.",
+   "oneliner": "",
+   "uses": [
+    "taste-skill 사용법 정리."
+   ],
+   "install": [
+    "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+    "/plugin marketplace add Leonxlnx/taste-skill",
+    "/plugin install taste-skill@taste-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Leonxlnx/taste-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/CMEp9_5yTc4",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "웹디자인",
+    "코딩AI",
+    "ClaudeCode",
+    "Codex",
+    "프론트엔드",
+    "랜딩페이지",
+    "UI디자인"
+   ],
+   "categories": [
+    "디자인·웹",
+    "클로드 스킬"
+   ],
+   "added_at": 1794890749
+  },
+  {
+   "slug": "virgiliojr94/book-to-skill",
+   "name": "book-to-skill",
+   "owner": "virgiliojr94",
+   "github": "https://github.com/virgiliojr94/book-to-skill",
+   "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
+   "stars": 38166,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "book-to-skill",
+    "context-engineering",
+    "document-processing",
+    "edtech",
+    "knowledge-base",
+    "knowledge-management"
+   ],
+   "tweet_url": "https://x.com/BBBang9900/status/2122487382704292157",
+   "tweet_title": "AI로 콘텐츠 만드는 사람 주목 하셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/virgiliojr94__book-to-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "공부 시간 아끼기, 책이 대신 답해요",
+   "summary": "클로드 코드 스킬로 책 PDF를 바꾸면, 필요한 장만 읽고 질문에 답해 줘요. 읽는 양이 책 통째로 넣을 때보다 24배에서 51배 적다고 해요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npx skills add virgiliojr94/book-to-skill",
+    "git clone https://github.com/virgiliojr94/book-to-skill.git ~/.claude/skills/book-to-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/virgiliojr94/book-to-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "클로드코드",
+    "클로드스킬",
+    "책요약",
+    "공부",
+    "AI공부",
+    "PDF",
+    "자동화",
+    "오픈소스",
+    "깃허브"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1794890749
+  },
+  {
+   "slug": "JimmySadek/video-fetcher-to-markdown",
+   "name": "video-fetcher-to-markdown",
+   "owner": "JimmySadek",
+   "github": "https://github.com/JimmySadek/video-fetcher-to-markdown",
+   "description": "Portable AI-agent skill: turn YouTube, Instagram, TikTok, X and other video links into Obsidian-ready Markdown notes: captions or local Whisper transcripts, frames, metadata and timestamps",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/BBBang9900/status/2122487382704292157",
+   "tweet_title": "AI로 콘텐츠 만드는 사람 주목 하셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/jimmysadek__video-fetcher-to-markdown.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "영상 링크를 노트로 바꾸는 스킬",
+   "summary": "유튜브·인스타·틱톡·X 영상 링크를 옵시디언에 바로 넣을 수 있는 글 노트로 바꿔 줘요.",
+   "oneliner": "",
+   "uses": [
+    "영상 내용 정리·공부"
+   ],
+   "install": [
+    "git clone https://github.com/JimmySadek/video-fetcher-to-markdown"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/JimmySadek/video-fetcher-to-markdown 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "공부·글쓰기"
+   ],
+   "added_at": 1794890749
+  },
+  {
+   "slug": "google/artemis",
+   "name": "artemis",
+   "owner": "google",
+   "github": "https://github.com/google/artemis",
+   "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+   "stars": 17560,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "android",
+    "google",
+    "test-automation",
+    "testing"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2122359049274683638",
+   "tweet_title": "내가 앱 QA 담당이면 99% 찍은 구글 아르테미스부터 깔듯",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/google__artemis.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "내가 만든 앱 QA 전문직원이 완벽 검사",
+   "summary": "클로드 코드로 안드로이드 자동화, 이제 말로 시키면 폰이 직접 움직여요. 앱 만들고 버튼 하나하나 눌러 보던 확인 작업을 넘길 수 있어요. 구글이 만든 오픈소스,",
+   "oneliner": "",
+   "uses": [
+    "앱을 만들어서 굴리는 분",
+    "바이브코딩(AI와 대화하며 코딩하기)으로 앱을 만들어 보는 분",
+    "업데이트할 때마다 버튼을 눌러 확인하는 앱 테스트 담당자"
+   ],
+   "install": [
+    "git clone https://github.com/google/artemis.git && cd artemis",
+    "git clone https://github.com/google/artemis.git",
+    "uv add \"artemis-client @ git+https://github.com/google/artemis.git#subdirectory=packages/artemis-client\""
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/artemis 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "안드로이드자동화",
+    "클로드코드",
+    "앱테스트",
+    "구글",
+    "오픈소스",
+    "바이브코딩",
+    "업무자동화"
+   ],
+   "categories": [
+    "자동화",
+    "클로드 스킬"
+   ],
+   "added_at": 1794890748
+  },
+  {
+   "slug": "hexgrad/kokoro",
+   "name": "kokoro",
+   "owner": "hexgrad",
+   "github": "https://github.com/hexgrad/kokoro",
+   "description": "https://hf.co/hexgrad/Kokoro-82M.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": "img/hexgrad__kokoro.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "작고 빠른 AI 목소리 만들기",
+   "summary": "작은 크기로도 자연스러운 목소리를 만들어 주는 글-음성 변환(TTS) 모델이에요.",
+   "oneliner": "",
+   "uses": [
+    "영상 내레이션",
+    "글 읽어 주기"
+   ],
+   "install": [
+    "git clone https://github.com/hexgrad/kokoro"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/hexgrad/kokoro 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "openmagi/korean-legal-doc-drafter",
+   "name": "korean-legal-doc-drafter",
+   "owner": "openmagi",
+   "github": "https://github.com/openmagi/korean-legal-doc-drafter",
+   "description": "한국 법률문서 자동 작성 에이전트 스킬 (118종) — Korean legal document drafting skill for Claude Code, Codex, Hermes, and Magi Agent",
+   "stars": 16,
+   "language": "Shell",
+   "topics": [],
+   "tweet_url": "https://x.com/BBBang9900/status/2122268453780205611",
+   "tweet_title": "AI한테 귀찮은 일 다 떠넘기고 싶은 사람 주목 하셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/openmagi__korean-legal-doc-drafter.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "계약서 초안, 질문만 답하면 끝",
+   "summary": "클로드 코드 계약서 작성, 질문에 답만 하면 초안이 나와요. 내용증명, 차용증 같은 서류를 AI 도우미와 같이 써 볼 수 있어요. 완성본은 참고용이라 꼭 전문가 검토를 받으세요.",
+   "oneliner": "",
+   "uses": [
+    "클로드 코드로 계약서 작성을 쉽게 하는 깃허브 오픈소스 korean-legal-doc-drafter를 소개합니다."
+   ],
+   "install": [
+    "curl -fsSL https://raw.githubusercontent.com/openmagi/korean-legal-doc-drafter/main/install.sh | bash",
+    "git clone --depth 1 https://github.com/openmagi/korean-legal-doc-drafter.git /tmp/kldd"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/openmagi/korean-legal-doc-drafter 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "클로드코드",
+    "계약서작성",
+    "내용증명",
+    "차용증",
+    "법률문서",
+    "AI자동화",
+    "코덱스",
+    "에이전트스킬"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1794890746
+  },
+  {
+   "slug": "surrealier/SmartFileOrganizer",
+   "name": "SmartFileOrganizer",
+   "owner": "surrealier",
+   "github": "https://github.com/surrealier/SmartFileOrganizer",
+   "description": "AI agent skill that renames and organizes files by their content (PDF, Office, HWP/HWPX), with dry-run approval and rollback.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/BBBang9900/status/2122268453780205611",
+   "tweet_title": "AI한테 귀찮은 일 다 떠넘기고 싶은 사람 주목 하셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/surrealier__smartfileorganizer.png",
+   "thumb_src": "github",
+   "ko_title": "파일 내용을 보고 이름 정리하는 스킬",
+   "summary": "PDF·오피스·한글(HWP) 파일 내용을 읽고 이름을 바꾸고 폴더를 정리해 줘요. 실제로 바꾸기 전에 미리 보여 줘요.",
+   "oneliner": "",
+   "uses": [
+    "다운로드 폴더 정리",
+    "문서 이름 일괄 정리"
+   ],
+   "install": [
+    "git clone https://github.com/surrealier/SmartFileOrganizer"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/surrealier/SmartFileOrganizer 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "자동화"
+   ],
+   "added_at": 1794890746
+  },
+  {
+   "slug": "BancaKim/korean-loan-agent-skills",
+   "name": "korean-loan-agent-skills",
+   "owner": "BancaKim",
+   "github": "https://github.com/BancaKim/korean-loan-agent-skills",
+   "description": "한국 부동산대출 규제·정책대출 AI 에이전트 스킬 (LangChain DeepAgents compatible)",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/BBBang9900/status/2122268453780205611",
+   "tweet_title": "AI한테 귀찮은 일 다 떠넘기고 싶은 사람 주목 하셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/bancakim__korean-loan-agent-skills.png",
+   "thumb_src": "github",
+   "ko_title": "한국 부동산 대출 규정 AI 스킬",
+   "summary": "한국 부동산 대출 규제와 정책 대출을 AI 에이전트가 알려 주도록 만든 스킬이에요.",
+   "oneliner": "",
+   "uses": [
+    "대출 조건 미리 알아보기"
+   ],
+   "install": [
+    "git clone https://github.com/BancaKim/korean-loan-agent-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/BancaKim/korean-loan-agent-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "돈·투자"
+   ],
+   "added_at": 1794890746
+  },
+  {
+   "slug": "mcpads/create-retro-game-kr-patch",
+   "name": "create-retro-game-kr-patch",
+   "owner": "mcpads",
+   "github": "https://github.com/mcpads/create-retro-game-kr-patch",
+   "description": "레트로 게임 한글 패치 제작 전 파이프라인 에이전트 스킬 · Agent skill for end-to-end Korean (Hangul) fan-translation patches for retro games",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/BBBang9900/status/2122268453780205611",
+   "tweet_title": "AI한테 귀찮은 일 다 떠넘기고 싶은 사람 주목 하셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/mcpads__create-retro-game-kr-patch.png",
+   "thumb_src": "github",
+   "ko_title": "옛날 게임 한글 패치 만드는 스킬",
+   "summary": "레트로 게임의 글자를 뽑고 번역해서 한글 패치를 만드는 전 과정을 AI가 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "옛날 게임 한글화"
+   ],
+   "install": [
+    "git clone https://github.com/mcpads/create-retro-game-kr-patch"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/mcpads/create-retro-game-kr-patch 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "공부·글쓰기"
+   ],
+   "added_at": 1794890746
+  },
+  {
+   "slug": "awdr74100/figwright",
+   "name": "figwright",
+   "owner": "awdr74100",
+   "github": "https://github.com/awdr74100/figwright",
+   "description": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.",
+   "stars": 1434,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "claude-code",
+    "codegen",
+    "codex",
+    "cursor",
+    "design-to-code",
+    "figma",
+    "figma-mcp"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2122155193903321447",
+   "tweet_title": "유료 좌석 없이 피그마→코드 되는 스킬 이거 미쳤음",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/awdr74100__figwright.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "시안 받고 화면 만드는 시간 절약",
+   "summary": "피그마 코드 변환, 유료 결제 없이 클로드 코드에 맡겨 보세요. 디자인을 코드로 바꾸고, AI가 피그마에 직접 그리게도 해요. 피그마 데스크톱 앱은 꼭 필요해요.",
+   "oneliner": "",
+   "uses": [
+    "디자이너에게 시안을 받아 화면을 만드는 외주 작업자",
+    "혼자 랜딩페이지를 만드는 부업러",
+    "유료 좌석 결제를 고민하던 1인 개발자"
+   ],
+   "install": [
+    "npx skills add awdr74100/figwright/skills",
+    "npx skills add https://github.com/awdr74100/figwright/tree/main/skills/figma-codegen"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/awdr74100/figwright 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "피그마",
+    "피그마코드변환",
+    "클로드코드",
+    "코덱스",
+    "MCP",
+    "무료",
+    "디자인투코드",
+    "퍼블리싱",
+    "AI자동화",
+    "오픈소스"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1794890745
+  },
+  {
+   "slug": "NVIDIA/SkillSpector",
+   "name": "SkillSpector",
+   "owner": "NVIDIA",
+   "github": "https://github.com/NVIDIA/SkillSpector",
+   "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+   "stars": 26483,
+   "language": "Python",
+   "topics": [
+    "agent-security",
+    "agent-skills",
+    "agentic-ai",
+    "ai-security",
+    "claude-code",
+    "mcp",
+    "prompt-injection",
+    "security-scanner"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2122132544372023335",
+   "tweet_title": "스킬 3만1천 개 까보니 4개 중 1개가 구멍이었다고 함",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/nvidia__skillspector.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "스킬 설치 전에 엔비디아가 먼저 뜯어봄",
+   "summary": "클로드 코드 스킬, 깔기 전에 안전한지 미리 검사해 보세요. 엔비디아가 만든 SkillSpector는 숨은 명령과 자료 빼돌리기 같은 위험을 찾아 점수로 알려 줘요.",
+   "oneliner": "",
+   "uses": [
+    "클로드 코드·코덱스 스킬을 깔기 전에 위험한지 미리 검사해 주는 엔비디아의 SkillSpector."
+   ],
+   "install": [
+    "uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git",
+    "uv tool install --python 3.13 'skillspector[mcp] @ git+https://github.com/NVIDIA/skillspector.git'",
+    "git clone https://github.com/NVIDIA/skillspector.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/NVIDIA/SkillSpector 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/WG7pET9SrfI",
+   "hashtags": [
+    "클로드코드",
+    "코덱스",
+    "AI보안",
+    "스킬보안",
+    "프롬프트인젝션",
+    "엔비디아",
+    "오픈소스",
+    "깃허브",
+    "MCP"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "개발 도구"
+   ],
+   "added_at": 1794890742
+  },
+  {
+   "slug": "oil-oil/oil-motion",
+   "name": "oil-motion",
+   "owner": "oil-oil",
+   "github": "https://github.com/oil-oil/oil-motion",
+   "description": "Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。",
+   "stars": 2893,
+   "language": "Python",
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-video",
+    "animation",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "codex-skill"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2120807563637768461",
+   "tweet_title": "스크롤 내리면 제품이 분해되는 페이지, 말로 시키는 거구나ㄷㄷ",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/oil-oil__oil-motion.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "딸간 한 번으로 웹 애니매니션 만들기",
+   "summary": "클로드 코드로 웹 애니메이션, 말로 시키면 스크롤 따라 움직이는 페이지가 나와요. 제품이 쪼개지고 캐릭터가 마우스를 쳐다보는 효과까지 도와주는 도구예요. 인공지능으로 장면을 만들 때는 사용료가 들 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npx skills add oil-oil/oil-motion"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/oil-oil/oil-motion 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/1fOiiq8qUNQ",
+   "hashtags": [
+    "웹애니메이션",
+    "클로드코드",
+    "코덱스",
+    "스크롤애니메이션",
+    "랜딩페이지",
+    "포트폴리오",
+    "AI영상",
+    "스킬",
+    "웹디자인"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1794558307
+  },
+  {
+   "slug": "dansugc/reverse-engineer-marketing",
+   "name": "reverse-engineer-marketing",
+   "owner": "dansugc",
+   "github": "https://github.com/dansugc/reverse-engineer-marketing",
+   "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
+   "stars": 263,
+   "language": "TypeScript",
+   "topics": [
+    "ad-library",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "competitor-analysis",
+    "growth",
+    "marketing",
+    "mcp"
+   ],
+   "tweet_url": "https://x.com/CY160909/status/2120723508938317907",
+   "tweet_title": "专门扒竞争对手营销打法的开源工具：REM",
+   "tweet_author": "@CY160909",
+   "thumb": "img/dansugc__reverse-engineer-marketing.png",
+   "thumb_src": "github",
+   "ko_title": "잘 팔리는 광고 영업비밀 캐내주는 미친소스",
+   "summary": "경쟁사 분석, 링크 하나만 넣으면 광고와 홍보 방법을 근거와 함께 정리해 줘요. 마케팅 자동화에 관심 있는 분이라면 한번 살펴보세요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npx reverse-engineer-marketing demo",
+    "npx reverse-engineer-marketing linear.app",
+    "npx reverse-engineer-marketing calai.app"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/dansugc/reverse-engineer-marketing 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/wVjtFcmvmao",
+   "hashtags": [
+    "경쟁사분석",
+    "마케팅",
+    "광고분석",
+    "클로드코드",
+    "코덱스",
+    "SEO",
+    "MCP",
+    "오픈소스",
+    "자동화"
+   ],
+   "categories": [
+    "마케팅·SNS",
+    "클로드 스킬"
+   ],
+   "added_at": 1794558306
+  },
+  {
+   "slug": "DominikScholz/open-bot-avatar",
+   "name": "open-bot-avatar",
+   "owner": "DominikScholz",
+   "github": "https://github.com/DominikScholz/open-bot-avatar",
+   "description": "A JSON spec and renderer for interactive agent avatars",
+   "stars": 575,
+   "language": "TypeScript",
+   "topics": [
+    "agents",
+    "animation",
+    "avatar",
+    "bot",
+    "json",
+    "svg"
+   ],
+   "tweet_url": "https://x.com/leonardoperin8/status/2120662663331975430",
+   "tweet_title": "Boatos que vc consegue fazer um desse para seu app com essa skill.",
+   "tweet_author": "@leonardoperin8",
+   "thumb": "img/dominikscholz__open-bot-avatar.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "쉽게 내가 만든 앱 마스코트 만들기",
+   "summary": "앱 캐릭터 만들기, 말로 설명하면 눈 달린 아바타가 나와요. 마우스를 따라보고 기분에 따라 움직임도 달라져요. 링크는 아래에서 확인하세요.",
+   "oneliner": "",
+   "uses": [
+    "내 앱에 마우스를 따라보는 귀여운 캐릭터를 넣고 싶다면?"
+   ],
+   "install": [
+    "pnpm add open-bot-avatar"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/DominikScholz/open-bot-avatar 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "앱캐릭터",
+    "아바타만들기",
+    "AI캐릭터",
+    "SVG",
+    "애니메이션",
+    "TypeScript",
+    "오픈소스",
+    "코딩몰라도"
+   ],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "added_at": 1794558303
+  },
+  {
+   "slug": "GoogleChrome/modern-web-guidance",
+   "name": "modern-web-guidance",
+   "owner": "GoogleChrome",
+   "github": "https://github.com/GoogleChrome/modern-web-guidance",
+   "description": "Keep your coding agent up to date with the latest web best practices",
+   "stars": 5413,
+   "language": "",
+   "topics": [],
+   "tweet_url": "https://x.com/don_tech1/status/2120456511575191890",
+   "tweet_title": "牛逼！谷歌官方：AI 写前端，默认停在 2019 年水平。",
+   "tweet_author": "@don_tech1",
+   "thumb": "img/googlechrome__modern-web-guidance.png",
+   "thumb_src": "github",
+   "ko_title": "낡은 웹 코드 찾아 고쳐주는 도구",
+   "summary": "인공지능이 자꾸 옛날 방식으로 웹 코드를 짠다면? 이 도구는 인공지능에게 요즘 웹 방법을 알려 주는 참고서예요.",
+   "oneliner": "인공지능에게 요즘 웹 방법을 알려 주는 공식 참고서",
+   "uses": [
+    "인공지능으로 웹사이트나 웹 앱을 만드는 분",
+    "인공지능이 쓴 코드가 자꾸 낡고 무겁다고 느끼는 분",
+    "내 프로젝트의 오래된 방식을 찾아 새롭게 바꾸고 싶은 분"
+   ],
+   "install": [
+    "npx modern-web-guidance@latest install",
+    "npx modern-web-guidance@latest search \"animate a dialog modal backdrop\"",
+    "npx modern-web-guidance@latest retrieve \"animate-to-from-top-layer\""
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/GoogleChrome/modern-web-guidance 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/U-stG2aVG9E",
+   "hashtags": [
+    "웹개발",
+    "AI코딩",
+    "ClaudeCode",
+    "Codex",
+    "크롬",
+    "프론트엔드",
+    "깃허브",
+    "오픈소스",
+    "개발자도구"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "클로드 스킬"
+   ],
+   "added_at": 1794465009
+  },
+  {
+   "slug": "Orkas-AI/Orkas",
+   "name": "Orkas",
+   "owner": "Orkas-AI",
+   "github": "https://github.com/Orkas-AI/Orkas",
+   "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
+   "stars": 9270,
+   "language": "JavaScript",
+   "topics": [
+    "agent-collaboration",
+    "agent-harness",
+    "agent-orchestration",
+    "agent-team",
+    "agent-workflow",
+    "ai-assistant",
+    "ai-automation",
+    "ai-employee"
+   ],
+   "tweet_url": "https://x.com/DeepTechTR/status/2120404075254530147",
+   "tweet_title": "Kaydet 🚨Artık tek kişilik şirket kurarken ilk etapta çalışan almana gerek kalmayabilir.",
+   "tweet_author": "@DeepTechTR",
+   "thumb": "img/orkas-ai__orkas.png",
+   "thumb_src": "github",
+   "ko_title": "직원 없이 혼자 회사 굴리는 도구",
+   "summary": "목표만 말하면 대장 AI가 할 일을 나눠 16명의 전문가에게 맡겨 주는 Orkas. 이미 쓰던 코딩 도우미도 한 팀으로 묶을 수 있고, 무료로 시작할 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/Orkas-AI/Orkas"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Orkas-AI/Orkas 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/3XFrP6xm4zY",
+   "hashtags": [
+    "Orkas",
+    "오픈소스",
+    "AI에이전트",
+    "AI직원",
+    "업무자동화",
+    "깃허브",
+    "1인기업",
+    "ClaudeCode",
+    "Codex"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "added_at": 1794465007
+  },
+  {
+   "slug": "andyhuo520/digital-human-koubo",
+   "name": "digital-human-koubo",
+   "owner": "andyhuo520",
+   "github": "https://github.com/andyhuo520/digital-human-koubo",
+   "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
+   "stars": 1945,
+   "language": "TypeScript",
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2120411202148855902",
+   "tweet_title": "얼굴 안 까고 쇼츠 할 거면 나는 무조건 이 스킬",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/andyhuo520__digital-human-koubo.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "사진 한 장이면 광고 영상 뚝딱",
+   "summary": "사진 한 장으로 말하는 AI 진행자를 만들어 주는 오픈소스예요. 얼굴 공개 없이 판매 쇼츠나 정보 영상을 만들고 싶은 분께 맞아요. 영상 생성에는 유료 크레딧이 들어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/andyhuo520/digital-human-koubo.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/andyhuo520/digital-human-koubo 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/20yjEs3gMI0",
+   "hashtags": [
+    "디지털휴먼",
+    "AI영상",
+    "쇼츠제작",
+    "얼굴없는채널",
+    "오픈소스",
+    "깃허브",
+    "ClaudeCode",
+    "Codex",
+    "스마트스토어"
+   ],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "added_at": 1794465006
+  },
+  {
+   "slug": "hypit-ai/hypit",
+   "name": "hypit",
+   "owner": "hypit-ai",
+   "github": "https://github.com/hypit-ai/hypit",
+   "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+   "stars": 29440,
+   "language": "TypeScript",
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "compiler",
+    "dsl",
+    "ffmpeg",
+    "generative-ai"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2120184710185849257",
+   "tweet_title": "터진 영상 하나 넣으면 AI가 통째로 복제해주는구나ㄷㄷ",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/hypit-ai__hypit.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "잘 터진 영상 AI가 통째로 복제",
+   "summary": "잘 터진 영상 하나로 비슷한 영상을 여러 개 만들 수 있는 도구예요. 대사만 바꿔도 자막과 효과가 따라와요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠·릴스를 꾸준히 올리고 싶은 분: 잘 된 포맷 하나를 잡고 주제만 바꿔 계속 만들 수 있어요.",
+    "회사 홍보 영상이나 교육 영상을 자주 만드는 분: 틀 하나를 두고 반복해서 쓸 수 있어요."
+   ],
+   "install": [
+    "npx skills add hypit-ai/hypit -g"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/hypit-ai/hypit 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/Wy3o2Pa6WpI",
+   "hashtags": [
+    "hypit",
+    "AI영상",
+    "쇼츠",
+    "릴스",
+    "영상자동화",
+    "클로드코드",
+    "코덱스",
+    "깃허브",
+    "오픈소스"
+   ],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "added_at": 1794465001
+  },
+  {
+   "slug": "larashero3-dotcom/lieflat-charts",
+   "name": "lieflat-charts",
+   "owner": "larashero3-dotcom",
+   "github": "https://github.com/larashero3-dotcom/lieflat-charts",
+   "description": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
+   "stars": 6793,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "charts",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "html",
+    "moxt",
+    "svg"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2119686426954776756",
+   "tweet_title": "보고서 차트는 이제 엑셀 말고 이걸로 뽑는 게 맞다고 봄",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/larashero3-dotcom__lieflat-charts.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "숫자만 주면 차트·PPT 뚝딱 만드는 도구",
+   "summary": "숫자만 건네면 보기 좋은 차트와 발표 슬라이드, 한 장짜리 보고서까지 만들어 주는 오픈소스예요. 클로드 코드나 코덱스에 붙여 쓰는 스킬이고,",
+   "oneliner": "",
+   "uses": [
+    "lieflat-charts는 숫자만 주면 HTML 차트, 발표 슬라이드, 한 장짜리 보고서를 만들어 주는 AI용 스킬입니다."
+   ],
+   "install": [
+    "npx skills add https://github.com/larashero3-dotcom/lieflat-charts --skill lieflat-charts"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/larashero3-dotcom/lieflat-charts 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/ZcMPHJmQmp4",
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "차트",
+    "데이터시각화",
+    "PPT",
+    "보고서",
+    "ClaudeCode",
+    "Codex",
+    "직장인"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1794293440
+  },
+  {
+   "slug": "yybmion/public-apis-4Kr",
+   "name": "public-apis-4Kr",
+   "owner": "yybmion",
+   "github": "https://github.com/yybmion/public-apis-4Kr",
+   "description": "한국 서비스에 이용 가능한 Public API 모음 | Public APIs Available for Korean Services",
+   "stars": 3481,
+   "language": "Python",
+   "topics": [
+    "api",
+    "api-rest",
+    "development",
+    "docs",
+    "korea",
+    "open-api",
+    "public-api",
+    "python"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/yybmion__public-apis-4kr.png",
+   "thumb_src": "github",
+   "ko_title": "국내 공공정보 API 모음집으로 앱 쉽게 만들기",
+   "summary": "앱 만들 때 쓸 한국 정보, 어디서 찾을지 막막했다면? 날씨·교통·환율 등 한국에서 쓸 수 있는 공개 API 300여 개를 분야별로 모아 둔 목록이에요.",
+   "oneliner": "",
+   "uses": [
+    "한국 정보를 쓰는 앱이나 학교 과제, 토이 프로젝트를 만들고 싶은 분",
+    "날씨, 환율, 교통, 부동산 자료를 어디서 구할지 막막한 분",
+    "공공데이터포털에서 어떤 API가 인기인지 한눈에 보고 싶은 분"
+   ],
+   "install": [
+    "git clone https://github.com/yybmion/public-apis-4Kr"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/yybmion/public-apis-4Kr 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/H_uL16v8-mM",
+   "hashtags": [
+    "공공데이터",
+    "오픈API",
+    "한국API",
+    "개발자",
+    "깃허브",
+    "오픈소스",
+    "코딩",
+    "앱개발"
+   ],
+   "categories": [
+    "개발 도구"
+   ],
+   "added_at": 1794186654
+  },
+  {
+   "slug": "Jakeschincariol/youtube-agent-skill",
+   "name": "youtube-agent-skill",
+   "owner": "Jakeschincariol",
+   "github": "https://github.com/Jakeschincariol/youtube-agent-skill",
+   "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+   "stars": 5170,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2118644566987526434",
+   "tweet_title": "스킬 11개로 유튜브 채널 하나 통째로 굴리는 저장소",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/jakeschincariol__youtube-agent-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "스킬 11개로 유튜브 채널 통째로 굴리는 저장소",
+   "summary": "유튜브 대본, 제목, 썸네일, 편집, 쇼츠 일을 클로드 스킬 11개로 나눠 맡기는 무료 도구예요. 올리는 일은 직접 해야 해요.",
+   "oneliner": "",
+   "uses": [
+    "youtube-agent-skill은 대본, 제목, 썸네일, 편집, 쇼츠 일을 클로드 스킬 11개로 나눠 맡기는 무료 MIT 저장소예요."
+   ],
+   "install": [
+    "git clone https://github.com/Jakeschincariol/youtube-agent-skill.git",
+    "/plugin marketplace add Jakeschincariol/youtube-agent-skill",
+    "/plugin install youtube-agent"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Jakeschincariol/youtube-agent-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/tC5JyT5Jay0",
+   "hashtags": [
+    "유튜브",
+    "유튜브부업",
+    "클로드",
+    "AI도구",
+    "깃허브",
+    "오픈소스",
+    "쇼츠",
+    "유튜브자동화"
+   ],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "added_at": 1794186652
+  },
+  {
+   "slug": "torrentplayer/torrentplayer",
+   "name": "torrentplayer",
+   "owner": "torrentplayer",
+   "github": "https://github.com/torrentplayer/torrentplayer",
+   "description": "Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.",
+   "stars": 883,
+   "language": "Rust",
+   "topics": [
+    "audio-player",
+    "bittorrent",
+    "cross-platform",
+    "desktop-app",
+    "media-player",
+    "p2p",
+    "rust",
+    "streaming"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/torrentplayer__torrentplayer.png",
+   "thumb_src": "github",
+   "ko_title": "계정·광고 없는 무료 영상 재생기",
+   "summary": "영상 다 받을 때까지 기다리셨나요? torrentplayer는 받으면서 바로 재생하고, 47분으로 넘겨도 보통 1초 안에 이어 주는 무료 오픈소스 앱이에요.",
+   "oneliner": "",
+   "uses": [
+    "영화나 강의를 다 받을 때까지 기다리기 싫은 분",
+    "긴 영상에서 원하는 곳으로 자주 건너뛰는 분",
+    "계정, 광고, 사용 기록 수집이 없는 무료 재생기가 필요한 분"
+   ],
+   "install": [
+    "git clone https://github.com/torrentplayer/torrentplayer"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/torrentplayer/torrentplayer 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/1FJGqn4L8cE",
+   "hashtags": [
+    "torrentplayer",
+    "오픈소스",
+    "깃허브",
+    "토렌트",
+    "스트리밍",
+    "영상재생기",
+    "Rust",
+    "Tauri",
+    "무료앱",
+    "개발자"
+   ],
+   "categories": [
+    "영상·음성",
+    "마케팅·SNS"
+   ],
+   "added_at": 1794186650
+  },
+  {
+   "slug": "samyost1/3dicon",
+   "name": "3dicon",
+   "owner": "samyost1",
+   "github": "https://github.com/samyost1/3dicon",
+   "description": "One prompt in, a looping animated 3D icon out — with real transparency. A Claude Code skill.",
+   "stars": 665,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/samyost1__3dicon.png",
+   "thumb_src": "github",
+   "ko_title": "말 한마디로 움직이는 3D 아이콘 만들기",
+   "summary": "말 한마디로 배경이 투명하고 끊김 없이 도는 3D 아이콘을 만들어 주는 Claude Code 스킬이에요. 그림을 먼저 확인하고 허락한 뒤에 움직임을 만들어요. 오픈라우터 키가 필요하니 링크에서 README를 확인해 보세요.",
+   "oneliner": "",
+   "uses": [
+    "말 한마디로 배경이 투명하고 끊김 없이 도는 3D 아이콘을 만들어 주는 Claude Code 스킬과 설치 방법을 소개해요."
+   ],
+   "install": [
+    "/plugin marketplace add samyost1/3dicon",
+    "/plugin install 3dicon"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/samyost1/3dicon 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/oTEUqY-silY",
+   "hashtags": [
+    "3dicon",
+    "3D아이콘",
+    "애니메이션아이콘",
+    "ClaudeCode",
+    "오픈소스",
+    "깃허브",
+    "앱디자인",
+    "UI디자인",
+    "투명배경"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1794186649
+  },
+  {
+   "slug": "nus-dev/ehlt-to-ehot",
+   "name": "ehlt-to-ehot",
+   "owner": "nus-dev",
+   "github": "https://github.com/nus-dev/ehlt-to-ehot",
+   "description": "Slack 한글 오타 교정 (됬→됐, 떄→때) — 폰트 기반, 앱 수정 없음",
+   "stars": 9,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/nus-dev__ehlt-to-ehot.png",
+   "thumb_src": "github",
+   "ko_title": "오타 쳐도 맞는 글자로 Ai가 자동 첨삭",
+   "summary": "슬랙에서 됬→됐, 떄→때처럼 틀린 한글이 맞는 모양으로 보이게 해 주는 맥용 도구예요. 원문은 그대로 두고 글꼴 모양만 바꿔서 안전하고 되돌리기도 쉬워요.",
+   "oneliner": "",
+   "uses": [
+    "슬랙에서 됬→됐, 떄→때처럼 틀린 한글이 맞는 모양으로 보이게 하는 맥용 폰트 도구와 설치법을 소개해요."
+   ],
+   "install": [
+    "git clone https://github.com/nus-dev/ehlt-to-ehot"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/nus-dev/ehlt-to-ehot 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/bWB2zpXz3qQ",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "슬랙",
+    "맞춤법",
+    "한글",
+    "맥",
+    "개발자도구",
+    "폰트"
+   ],
+   "categories": [
+    "자동화"
+   ],
+   "added_at": 1794099141
+  },
+  {
+   "slug": "penpot/penpot",
+   "name": "penpot",
+   "owner": "penpot",
+   "github": "https://github.com/penpot/penpot",
+   "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+   "stars": 62170,
+   "language": "Clojure",
+   "topics": [
+    "clojure",
+    "clojurescript",
+    "design",
+    "prototyping",
+    "ui",
+    "ux-design",
+    "ux-experience"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/penpot__penpot.png",
+   "thumb_src": "github",
+   "ko_title": "피그마 1000% 대체 무료 오픈소스",
+   "summary": "여러 사람이 한 화면에서 같이 그리고, 디자인에서 바로 코드까지 꺼내 볼 수 있는 무료 디자인 도구예요. 내 서버에 직접 설치해서 쓸 수도 있어요.",
+   "oneliner": "",
+   "uses": [
+    "여러 사람이 함께 그리고, 디자인에서 코드를 꺼내 볼 수 있는 무료 디자인 도구의 기능과 설치 방법을 소개해요."
+   ],
+   "install": [
+    "git clone https://github.com/penpot/penpot"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/penpot/penpot 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/0CCe6IFduoA",
+   "hashtags": [
+    "penpot",
+    "오픈소스",
+    "디자인툴",
+    "UI디자인",
+    "UX",
+    "프로토타입",
+    "협업툴",
+    "깃허브",
+    "셀프호스팅"
+   ],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1794099011
+  },
+  {
+   "slug": "openclaw-easy/ViralMint",
+   "name": "ViralMint",
+   "owner": "openclaw-easy",
+   "github": "https://github.com/openclaw-easy/ViralMint",
+   "description": "Open-source video pipeline (clipper, script-to-video & more) — scout trends, clip long videos, generate captioned shorts, design motion graphics. Local-first, BYOK. AGPL-3.0.",
+   "stars": 192,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "ai-video",
+    "clip-generator",
+    "content-creation",
+    "faceless-video",
+    "fastapi",
+    "ffmpeg",
+    "open-source-alternative"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/openclaw-easy__viralmint.png",
+   "thumb_src": "github",
+   "ko_title": "긴 영상 하나로 쇼츠 여러 개 뚝딱",
+   "summary": "긴 영상을 짧은 영상으로 잘라 주고, 대본으로 자막 영상도 만들어 주는 내 컴퓨터 속 영상 공장이에요. 목소리와 자막 만들기는 무료로 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/openclaw-easy/ViralMint.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/openclaw-easy/ViralMint 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/emvy7VqfgKs",
+   "hashtags": [
+    "ViralMint",
+    "오픈소스",
+    "깃허브",
+    "쇼츠제작",
+    "영상편집",
+    "유튜브쇼츠",
+    "AI영상",
+    "Whisper",
+    "FFmpeg"
+   ],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1794098928
+  },
+  {
+   "slug": "plannotator/effective-html",
+   "name": "effective-html",
+   "owner": "plannotator",
+   "github": "https://github.com/plannotator/effective-html",
+   "description": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.",
+   "stars": 3863,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "html-artifacts",
+    "html-prototype",
+    "html-wireframe",
+    "prototyping",
+    "skills"
+   ],
+   "tweet_url": "https://x.com/awe0_io/status/2117992033130537470",
+   "tweet_title": "朋友们，我发现一个超级哇塞的技能",
+   "tweet_author": "@awe0_io",
+   "thumb": "img/plannotator__effective-html.png",
+   "thumb_src": "github",
+   "ko_title": "일반 다이어그램은 OUT 고차원으로 만들고 싶을 때",
+   "summary": "글만 가득한 설명 대신, 눌러 볼 수 있는 구조도와 화면 시안을 AI로 만들어 보세요. effective-html은 결과물을 HTML 파일 하나로 만들어 주는 스킬 모음이에요.",
+   "oneliner": "",
+   "uses": [
+    "새 프로젝트의 구조를 빨리 파악하고 싶은 분",
+    "앱 화면을 만들기 전에 밑그림부터 보고 싶은 분",
+    "긴 글 대신 그림으로 팀에게 설명하고 싶은 분"
+   ],
+   "install": [
+    "npx skills add plannotator/effective-html",
+    "npx skills add plannotator/effective-html --list",
+    "npx skills add plannotator/effective-html --skill big-pics-little-words"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/plannotator/effective-html 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/lFjO4ErtRUs",
+   "hashtags": [
+    "effectivehtml",
+    "에이전트스킬",
+    "클로드코드",
+    "코덱스",
+    "HTML",
+    "프로토타입",
+    "와이어프레임",
+    "깃허브",
+    "오픈소스",
+    "AI코딩"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793853003
+  },
+  {
+   "slug": "czlonkowski/n8n-mcp",
+   "name": "n8n-mcp",
+   "owner": "czlonkowski",
+   "github": "https://github.com/czlonkowski/n8n-mcp",
+   "description": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you",
+   "stars": 23211,
+   "language": "TypeScript",
+   "topics": [
+    "mcp",
+    "mcp-server",
+    "n8n",
+    "workflows"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2117885810800554132",
+   "tweet_title": "n8n 자동화, 이제 클로드한테 말로 시키면 끝이야..?",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/czlonkowski__n8n-mcp.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "이제 N8N(자동화)도 이 오픈소스 하나로 말만하면 끝",
+   "summary": "자동화 설정이 막막했다면 말로 부탁해 보세요. 하고 싶은 일을 적으면 클로드가 n8n 워크플로우를 짜 주도록 돕는 도구예요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/czlonkowski/n8n-mcp"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/czlonkowski/n8n-mcp 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/MpKSBLgP9Hs",
+   "hashtags": [
+    "n8n",
+    "n8nmcp",
+    "MCP",
+    "자동화",
+    "클로드",
+    "클로드코드",
+    "워크플로우",
+    "오픈소스",
+    "깃허브"
+   ],
+   "categories": [
+    "자동화",
+    "클로드 스킬"
+   ],
+   "added_at": 1793839341
+  },
+  {
+   "slug": "sarpstar/cinecode",
+   "name": "cinecode",
+   "owner": "sarpstar",
+   "github": "https://github.com/sarpstar/cinecode",
+   "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+   "stars": 226,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/sarpstar__cinecode.png",
+   "thumb_src": "github",
+   "ko_title": "코드로 영화를 만들어 주는 AI 오픈소스",
+   "summary": "아이디어 한 줄이면 AI가 대본, 장면, 소리까지 만들어 영상 파일로 줘요. 코드로 영화를 만드는 오픈소스 cinecode를 소개해요.",
+   "oneliner": "",
+   "uses": [
+    "cinecode는 아이디어 한 줄로 AI 코딩 도우미가 대본, 장면, 소리를 만들어 MP4 영상까지 주는 도구예요."
+   ],
+   "install": [
+    "git clone https://github.com/sarpstar/cinecode"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/sarpstar/cinecode 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/shWLvzQsjIU",
+   "hashtags": [
+    "cinecode",
+    "AI영상",
+    "영상제작",
+    "깃허브",
+    "오픈소스",
+    "ClaudeCode",
+    "Cursor",
+    "숏폼",
+    "유튜브영상"
+   ],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "added_at": 1793835476
+  },
+  {
+   "slug": "leodavincs/kalem",
+   "name": "kalem",
+   "owner": "leodavincs",
+   "github": "https://github.com/leodavincs/kalem",
+   "description": "Claude Code skill: her sahnenin kendi kalemi var. Videoyu sahnelere böler, her sahneye uygun motoru seçer (Paper.js, PixiJS, HyperFrames, Three.js, Manim).",
+   "stars": 93,
+   "language": "Python",
+   "topics": [
+    "animation",
+    "claude-code",
+    "claude-skill",
+    "manim",
+    "paperjs",
+    "pixijs",
+    "threejs",
+    "video"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/leodavincs__kalem.png",
+   "thumb_src": "github",
+   "ko_title": "AI 영상 똑같아 보일 때 쓰는 도구",
+   "summary": "영상이 다 비슷해 보여 고민이라면? 장면마다 알맞은 그리기 도구를 골라 영상을 만들어 주는 Claude Code 스킬 kalem을 소개해요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/leodavincs/kalem.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/leodavincs/kalem 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "클로드코드",
+    "영상제작",
+    "kalem",
+    "애니메이션",
+    "인공지능영상",
+    "개발자"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1793835476
+  },
+  {
+   "slug": "alexgreensh/anidoodle",
+   "name": "anidoodle",
+   "owner": "alexgreensh",
+   "github": "https://github.com/alexgreensh/anidoodle",
+   "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
+   "stars": 1320,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "canvas",
+    "claude-code",
+    "claude-plugin",
+    "claude-skills",
+    "codex-plugin",
+    "creative-code"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/alexgreensh__anidoodle.png",
+   "thumb_src": "github",
+   "ko_title": "코드로 손그림 영상 만드는 오픈소스",
+   "summary": "말로 부탁하면 손으로 그린 듯한 그림과 그리는 과정 영상을 만들어 주는 오픈소스예요. 32가지 그림체를 지원하고, 클로드 코드나 코덱스에서 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "제품 소개 영상이나 일러스트가 필요한데 직접 그릴 시간이 없는 분",
+    "블로그나 웹 페이지에 같은 손그림 느낌을 계속 쓰고 싶은 분",
+    "그림이 그려지는 과정 영상을 콘텐츠로 쓰고 싶은 분"
+   ],
+   "install": [
+    "git clone https://github.com/alexgreensh/anidoodle"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/alexgreensh/anidoodle 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/wCBIF6fEOmQ",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "일러스트",
+    "애니메이션",
+    "클로드코드",
+    "코덱스",
+    "손그림",
+    "생성형아트",
+    "런치영상"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1793835475
+  },
+  {
+   "slug": "NVIDIA/auto-ontology",
+   "name": "auto-ontology",
+   "owner": "NVIDIA",
+   "github": "https://github.com/NVIDIA/auto-ontology",
+   "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+   "stars": 4887,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/Ldataengineer/status/2117418155647684676",
+   "tweet_title": "NVIDIA Open-Sources Auto Ontology, a Semantic Layer for AI Agents",
+   "tweet_author": "@Ldataengineer",
+   "thumb": "img/nvidia__auto-ontology.png",
+   "thumb_src": "github",
+   "ko_title": "AI가 엉뚱한 숫자 말 못 하게 막는 도구",
+   "summary": "인공지능이 회사 숫자를 엉뚱한 칸으로 답한다면? 엔비디아가 낱말 뜻을 알려 줘서 맞게 답하게 돕는 오픈소스를 공개했어요. 답과 계산 근거까지 함께 보여 줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 회사 데이터를 물을 때 낱말 뜻을 알고 답하게 돕는 도구와 설치 방법을 소개해요."
+   ],
+   "install": [
+    "git clone https://github.com/NVIDIA/auto-ontology.git && cd auto-ontology",
+    "git clone https://github.com/NVIDIA/auto-ontology-eval.git ../auto-ontology-eval"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/NVIDIA/auto-ontology 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/kOCwZ5WPtJg",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "엔비디아",
+    "인공지능",
+    "AI에이전트",
+    "데이터분석",
+    "SQL",
+    "개발자",
+    "AutoOntology"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "added_at": 1793835474
+  },
+  {
+   "slug": "Appllama/appllama-skills",
+   "name": "appllama-skills",
+   "owner": "Appllama",
+   "github": "https://github.com/Appllama/appllama-skills",
+   "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+   "stars": 4840,
+   "language": "",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-skill",
+    "claude-skills",
+    "codex",
+    "codex-skill"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/appllama__appllama-skills.png",
+   "thumb_src": "github",
+   "ko_title": "뻔한 앱 디자인 탈출시켜 주는 도구",
+   "summary": "인공지능이 인기 앱처럼 멋진 휴대폰 화면을 만들도록 돕는 오픈소스예요. 인기 앱을 공부하고 가상 휴대폰에서 꼼꼼히 확인해요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npx skills@latest add appllama/appllama-skills",
+    "npx skills@latest add appllama/appllama-skills -a claude-code -a cursor -y",
+    "npx skills@latest add appllama/appllama-skills -g"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Appllama/appllama-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/mVILAGjKDgs",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "앱디자인",
+    "모바일앱",
+    "ClaudeCode",
+    "Codex",
+    "ReactNative",
+    "Expo",
+    "AI코딩",
+    "UI디자인"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1793835473
+  },
+  {
+   "slug": "Renhuai123/ziwei-doushu",
+   "name": "ziwei-doushu",
+   "owner": "Renhuai123",
+   "github": "https://github.com/Renhuai123/ziwei-doushu",
+   "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
+   "stars": 15770,
+   "language": "TypeScript",
+   "topics": [
+    "bazi",
+    "chinese-astrology",
+    "divination",
+    "fortune-telling",
+    "nextjs",
+    "open-source",
+    "purple-star-astrology",
+    "typescript"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/renhuai123__ziwei-doushu.png",
+   "thumb_src": "github",
+   "ko_title": "내 생년월일로 운세판 자동 계산",
+   "summary": "내 생년월일로 동양 별점 운세판을 계산해 주는 오픈소스예요. 계산 엔진과 풀이 데이터 877만 개까지 통째로 공개돼 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/Renhuai123/ziwei-doushu.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Renhuai123/ziwei-doushu 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/AMU6Zb-w51s",
+   "hashtags": [
+    "자미두수",
+    "운세",
+    "별점",
+    "오픈소스",
+    "깃허브",
+    "GitHub",
+    "TypeScript",
+    "명반",
+    "개발자"
+   ],
+   "categories": [
+    "자동화"
+   ],
+   "added_at": 1793835472
+  },
+  {
+   "slug": "OpenSelena/omniget",
+   "name": "omniget",
+   "owner": "OpenSelena",
+   "github": "https://github.com/OpenSelena/omniget",
+   "description": "Open-source download manager for courses (Udemy/Hotmart), YouTube, music & 1,800+ sites. Built with Tauri 2.0, Rust & Svelte.",
+   "stars": 3195,
+   "language": "Rust",
+   "topics": [
+    "downloadmanager",
+    "gui",
+    "hacktoberfest",
+    "homebrew",
+    "lightweight",
+    "linux",
+    "linux-distribution",
+    "local-first"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/openselena__omniget.png",
+   "thumb_src": "github",
+   "ko_title": "무료로 강의·음악 내려받는 프로그램",
+   "summary": "주소만 붙여 넣으면 유튜브, 인스타그램, 인터넷 강의까지 내 컴퓨터에 저장해 주는 무료 프로그램이에요. 받은 뒤 보기, 읽기, 글자 변환까지 한 창에서 해결해요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/OpenSelena/omniget"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/OpenSelena/omniget 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/a-Yt6aVlyVw",
+   "hashtags": [
+    "omniget",
+    "오픈소스",
+    "영상다운로드",
+    "유튜브다운로더",
+    "강의저장",
+    "ytdlp",
+    "Tauri",
+    "Rust",
+    "무료프로그램"
+   ],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "added_at": 1793835472
+  },
+  {
+   "slug": "D4Vinci/Scrapling",
+   "name": "Scrapling",
+   "owner": "D4Vinci",
+   "github": "https://github.com/D4Vinci/Scrapling",
+   "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+   "stars": 96477,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "ai-scraping",
+    "automation",
+    "crawler",
+    "crawling",
+    "crawling-python",
+    "data",
+    "data-extraction"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/d4vinci__scrapling.png",
+   "thumb_src": "github",
+   "ko_title": "복붙 노가다 끝내는 데이터 수집 로봇",
+   "summary": "인터넷 페이지의 정보를 대신 모아 주는 파이썬 오픈소스 Scrapling을 소개해요. 빠른 요청부터 여러 페이지 수집, AI 연결까지 한곳에 담았어요.",
+   "oneliner": "가져오기부터 저장까지 웹 수집 과정을 한곳에 모은 도구",
+   "uses": [
+    "웹사이트 정보를 자주 모아야 하는 분",
+    "간단한 수집부터 큰 크롤링까지 한 도구로 하고 싶은 분",
+    "AI 도우미에게 웹 정보 수집을 맡겨 보고 싶은 분"
+   ],
+   "install": [
+    "git clone https://github.com/D4Vinci/Scrapling"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/D4Vinci/Scrapling 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/i8QzeHWo8FU",
+   "hashtags": [
+    "Scrapling",
+    "웹스크래핑",
+    "크롤링",
+    "파이썬",
+    "오픈소스",
+    "깃허브",
+    "데이터수집",
+    "AI에이전트",
+    "MCP"
+   ],
+   "categories": [
+    "자동화",
+    "클로드 스킬"
+   ],
+   "added_at": 1793835471
+  },
+  {
+   "slug": "D3voz/openjutsu",
+   "name": "openjutsu",
+   "owner": "D3voz",
+   "github": "https://github.com/D3voz/openjutsu",
+   "description": "One-click character swap for videos: an open-source, local Higgsfield Genjutsu alternative built on ComfyUI and MiniMax H3, with FLUX.3 Klein relighting.",
+   "stars": 788,
+   "language": "TypeScript",
+   "topics": [
+    "character-swap",
+    "comfyui",
+    "minimax-h3",
+    "nextjs",
+    "open-weights",
+    "opensourcehiggsfield",
+    "video-generation"
+   ],
+   "tweet_url": "https://x.com/RoundtableSpace/status/2116141818786230389",
+   "tweet_title": "Higgsfield charges for swapping the person in a video. This one runs free on your own GPU.",
+   "tweet_author": "@RoundtableSpace",
+   "thumb": "img/d3voz__openjutsu.png",
+   "thumb_src": "github",
+   "ko_title": "유료 영상 인물 교체, 내 PC에서 무료로",
+   "summary": "사진 한 장으로 영상 속 인물을 바꿔 주는 오픈소스 Openjutsu를 소개해요. 카메라 움직임과 소리는 그대로 두고, 내 컴퓨터에서 무료로 돌려요. 내가 쓸 권리가 있는 영상과 얼굴만 사용하세요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "pip install comfy-api-proxy==0.1.6"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/D3voz/openjutsu 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/1MZrkfwYwcA",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "Openjutsu",
+    "영상편집",
+    "캐릭터교체",
+    "ComfyUI",
+    "AI영상",
+    "무료도구"
+   ],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1793835470
+  },
+  {
+   "slug": "fatihaydost/brand-identity-skill",
+   "name": "brand-identity-skill",
+   "owner": "fatihaydost",
+   "github": "https://github.com/fatihaydost/brand-identity-skill",
+   "description": "A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guidelines kit.",
+   "stars": 302,
+   "language": "Python",
+   "topics": [
+    "accessibility",
+    "agent-skills",
+    "agy",
+    "brand",
+    "brand-identity",
+    "branding",
+    "claude",
+    "claude-code"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/fatihaydost__brand-identity-skill.png",
+   "thumb_src": "github",
+   "ko_title": "로고·글씨·색 한 번에 만들어 주는 AI",
+   "summary": "로고, 글씨체, 색을 한 아이디어로 함께 만들어 주는 클로드 코드용 브랜드 디자인 오픈소스예요. 후보 세트를 비교해 고르면 안내서와 로고 파일까지 받아요.",
+   "oneliner": "",
+   "uses": [
+    "클로드 코드에서 로고, 글씨체, 색을 한 아이디어로 함께 만들고 안내서까지 받는 깃허브 오픈소스입니다."
+   ],
+   "install": [
+    "/plugin marketplace add fatihaydost/brand-identity-skill",
+    "/plugin install brand-identity@brand-identity-skill",
+    "git clone https://github.com/fatihaydost/brand-identity-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/fatihaydost/brand-identity-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/HJw-PDLL-UQ",
+   "hashtags": [
+    "브랜드디자인",
+    "로고제작",
+    "클로드코드",
+    "오픈소스",
+    "깃허브",
+    "타이포그래피",
+    "컬러팔레트",
+    "AI디자인"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1793835470
+  },
+  {
+   "slug": "CHE0DAN/recap-shorts-automation",
+   "name": "recap-shorts-automation",
+   "owner": "CHE0DAN",
+   "github": "https://github.com/CHE0DAN/recap-shorts-automation",
+   "description": "커뮤니티 인기글 하나로 30~40초 한국어 요약 쇼츠를 만드는 Windows 앱",
+   "stars": 64,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/Che0dan/status/2117558469909717046",
+   "tweet_title": "🎬 커뮤니티 글로 쇼츠 자동 만드는 프로그램, 오픈소스로 풀었습니다!",
+   "tweet_author": "@Che0dan",
+   "thumb": "img/che0dan__recap-shorts-automation.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "남의 인기글이 내 채널 영상 된다",
+   "summary": "인기글 하나로 30~40초 한국어 요약 쇼츠를 만들어 주는 Windows 앱을 소개해요. 글·댓글 화면 캡처, 대본, 목소리, 영상 파일까지 이어 줘요.",
+   "oneliner": "",
+   "uses": [
+    "recap-shorts-automation은 디시인사이드·블라인드 인기글 하나로 30~40초 한국어 요약 쇼츠를 만들어 주는 Windows 앱입니다."
+   ],
+   "install": [
+    "git clone https://github.com/CHE0DAN/recap-shorts-automation"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/CHE0DAN/recap-shorts-automation 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "쇼츠자동화",
+    "쇼츠제작",
+    "요약영상",
+    "디시인사이드",
+    "블라인드",
+    "Gemini",
+    "Windows앱",
+    "AI영상"
+   ],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1793835469
+  },
+  {
+   "slug": "JuneYaooo/rea-video",
+   "name": "rea-video",
+   "owner": "JuneYaooo",
+   "github": "https://github.com/JuneYaooo/rea-video",
+   "description": "逆向一切视频：实拍口播、桌拍、AI 视频、3D、代码动效、混剪，逐镜拆出画面、花字、剪辑和声音是怎么做的，并给出复刻方案。Reverse-engineer any video, shot by shot.",
+   "stars": 930,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-video",
+    "aigc-detection",
+    "claude-code",
+    "codex",
+    "douyin",
+    "ffmpeg",
+    "prompt-engineering"
+   ],
+   "tweet_url": "https://x.com/ganfanren_ai/status/2117595672497291411",
+   "tweet_title": "刷到一条爆款视频想做同款，第一个问题其实是：它是实拍的、AI 生成的，还是代码做出来的？判断错了，钱就花错地方！！",
+   "tweet_author": "@ganfanren_ai",
+   "thumb": "img/juneyaooo__rea-video.png",
+   "thumb_src": "github",
+   "ko_title": "남의 대박 영상, 레시피째로 훔쳐보기",
+   "summary": "남의 인기 영상이 찍은 건지, AI인지, 코드인지 장면마다 알려 주는 오픈소스를 소개해요. 제작 방식 구분부터 자막, 음악 분석까지 해 줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI 영상, AI 짧은 드라마를 만드는 분: 몇 번 생성해야 하는지 미리 알 수 있어요.",
+    "말하는 영상, 제품 소개, 가게 탐방 영상을 찍는 분: 카메라와 조명을 배울 수 있어요.",
+    "제품 홍보 영상이나 설명 애니메이션을 만드는 분: 꼭 AI 이용권이 필요한지 알 수 있어요.",
+    "영상 제작 의뢰를 받는 분: 견적 전에 어디는 촬영, 어디는 AI, 어디는 코드인지 나눠 볼 수 있어요."
+   ],
+   "install": [
+    "git clone https://github.com/JuneYaooo/rea-video"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/JuneYaooo/rea-video 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "AIvideo",
+    "ClaudeCode",
+    "Codex",
+    "ContentCreator",
+    "rea-video",
+    "영상분석",
+    "오픈소스",
+    "숏폼"
+   ],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "added_at": 1793835468
+  },
+  {
+   "slug": "ScrapeCreators/social-media-research-skills",
+   "name": "social-media-research-skills",
+   "owner": "ScrapeCreators",
+   "github": "https://github.com/ScrapeCreators/social-media-research-skills",
+   "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
+   "stars": 5582,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "competitor-analysis",
+    "content-marketing",
+    "cursor",
+    "influencer-marketing"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2117806538282909968",
+   "tweet_title": "솔직히 남의 떡상 게시물 뜯어보는 이 스킬, 부업러 치트키라고 봄",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/scrapecreators__social-media-research-skills.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "SNS 스크롤 노가다 AI에게 넘기기",
+   "summary": "남의 떡상 게시물과 댓글, 경쟁 계정을 AI가 대신 조사해 주는 깃허브 오픈소스예요. 쇼츠·릴스 채널 키우는 분께 잘 맞아요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠·릴스 채널을 키우는 분",
+    "콘텐츠로 물건을 파는 부업을 하는 분",
+    "경쟁사 SNS 동향을 정리하는 마케터"
+   ],
+   "install": [
+    "npx skills add ScrapeCreators/social-media-research-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ScrapeCreators/social-media-research-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/Ujkpw0sZla4",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "AI",
+    "SNS마케팅",
+    "쇼츠",
+    "릴스",
+    "부업",
+    "클로드코드",
+    "경쟁사분석"
+   ],
+   "categories": [
+    "마케팅·SNS",
+    "클로드 스킬"
+   ],
+   "added_at": 1793835467
+  },
+  {
+   "slug": "brenoepics/video-to-skill",
+   "name": "video-to-skill",
+   "owner": "brenoepics",
+   "github": "https://github.com/brenoepics/video-to-skill",
+   "description": "Turn any tutorial video into a verified, installable AI-agent skill. Reads the screen, not the transcript. Runs locally. MIT.",
+   "stars": 43,
+   "language": "Rust",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-skill",
+    "ai-skills",
+    "claude-code",
+    "llm-tools",
+    "rust",
+    "screencast"
+   ],
+   "tweet_url": "https://x.com/CY160909/status/2116820754734170427",
+   "tweet_title": "真离谱！AI 现在能看视频学操作了？",
+   "tweet_author": "@CY160909",
+   "thumb": "img/brenoepics__video-to-skill.png",
+   "thumb_src": "github",
+   "ko_title": "영상만 주면 AI가 따라 하는 설명서 완성",
+   "summary": "튜토리얼 영상을 화면까지 읽어서 AI가 따라 할 수 있는 스킬로 바꿔 주는 오픈소스예요. 만든 단계를 안전한 공간에서 실제로 실행해 확인해 줘요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npx skills@latest add brenoepics/video-to-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/brenoepics/video-to-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/HGkLUNGY8ss",
+   "hashtags": [
+    "video-to-skill",
+    "깃허브",
+    "오픈소스",
+    "AI에이전트",
+    "클로드코드",
+    "코덱스",
+    "튜토리얼",
+    "Rust",
+    "개발자도구"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1793578009
+  },
+  {
+   "slug": "kaomei/stickman-video-director",
+   "name": "stickman-video-director",
+   "owner": "kaomei",
+   "github": "https://github.com/kaomei/stickman-video-director",
+   "description": "Turn any script into viral, multi-style animated stickman videos for Faceless YouTube Channels. Automate visuals, voiceover, captions & SFX. 100% Free & Open-Source.",
+   "stars": 3637,
+   "language": "Python",
+   "topics": [
+    "agent-skills-manager",
+    "ai-animation-generator",
+    "ai-video-production",
+    "automated-video",
+    "codex-skills",
+    "content-creation",
+    "creator-tools",
+    "faceless-youtube"
+   ],
+   "tweet_url": "https://x.com/CrazyKaomei/status/2116351953416454485",
+   "tweet_title": "Youtube 上爆火的视觉效果，终于被我用 Codex + Flow 低成本、全自动复刻出来啦！！",
+   "tweet_author": "@CrazyKaomei",
+   "thumb": "img/kaomei__stickman-video-director.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "대본만 주면 막대인간 영상 뚝딱",
+   "summary": "글이나 주제만 주면 막대인간 영상을 AI가 만들어 주는 무료 오픈소스를 소개해요. 장면 계획, 목소리, 자막, 효과음까지 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "stickman-video-director 사용법 정리. 글이나 주제만 주면 막대인간 영상의 장면, 목소리, 자막, 효과음을 AI가 만들어 주는 무료 깃허브 오픈소스입니다."
+   ],
+   "install": [
+    "git clone https://github.com/kaomei/stickman-video-director"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/kaomei/stickman-video-director 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/S1Hhf57Przg",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "막대인간",
+    "유튜브자동화",
+    "AI영상",
+    "페이스리스유튜브",
+    "ClaudeCode",
+    "Codex"
+   ],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1793578008
+  },
+  {
+   "slug": "lemomo-ai/lemo-opuscar",
+   "name": "lemo-opuscar",
+   "owner": "lemomo-ai",
+   "github": "https://github.com/lemomo-ai/lemo-opuscar",
+   "description": "A toolbox of film styles made in code for Claude Code: 66 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：66 种现成风格，也能做出你自己的",
+   "stars": 10580,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-short-film",
+    "ai-video",
+    "animation",
+    "canvas",
+    "claude",
+    "claude-code"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2116855270659756429",
+   "tweet_title": "영상 AI 하나 안 쓰고 영상을 뽑는다는 게 말이 돼..?",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/lemomo-ai__lemo-opuscar.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "영상 AI 없이 코드로 영화 만드는 도구",
+   "summary": "영상 만드는 AI 없이, 클로드가 코드로 영화 같은 영상을 그려 주는 오픈소스예요. 영화 스타일 66가지를 골라 쓰거나 나만의 스타일도 만들 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "claude plugin marketplace add lemomo-ai/lemo-opuscar",
+    "claude plugin install lemo-opuscar@lemolab",
+    "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/lemomo-ai/lemo-opuscar 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "lemo-opuscar",
+    "클로드코드",
+    "오픈소스",
+    "깃허브",
+    "AI영상",
+    "코드로영상만들기",
+    "쇼츠제작",
+    "영상스타일",
+    "개발자"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1793578007
+  },
+  {
+   "slug": "cathrynlavery/diagram-design",
+   "name": "diagram-design",
+   "owner": "cathrynlavery",
+   "github": "https://github.com/cathrynlavery/diagram-design",
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "stars": 64019,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "diagrams",
+    "drawio",
+    "mermaid",
+    "svg"
+   ],
+   "tweet_url": "https://x.com/0xGky/status/2116653439895712002",
+   "tweet_title": "好家伙！GitHub 上一个 Star 数 6.3 万的 AI Skill，对内容创作者来说简直是天降福音！",
+   "tweet_author": "@0xGky",
+   "thumb": "img/cathrynlavery__diagram-design.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "말만 하면 그림 뚝딱 그려 주는 AI",
+   "summary": "복잡한 설명을 말로 부탁하면 깔끔한 그림 파일로 만들어 주는 오픈소스예요. 그림 종류가 45가지고, 내 사이트 색과 글꼴도 따라 해요.",
+   "oneliner": "",
+   "uses": [
+    "발표 자료나 글에 넣을 그림이 자주 필요한 분",
+    "도형을 직접 끌어다 놓는 일이 귀찮은 분",
+    "내 사이트나 브랜드 분위기에 맞는 그림을 만들고 싶은 분"
+   ],
+   "install": [
+    "npx skills add cathrynlavery/diagram-design",
+    "/plugin marketplace add cathrynlavery/diagram-design",
+    "/plugin install diagram-design@diagram-design"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/cathrynlavery/diagram-design 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/yJ_AebEZTlE",
+   "hashtags": [
+    "diagramdesign",
+    "오픈소스",
+    "깃허브",
+    "다이어그램",
+    "클로드코드",
+    "코덱스",
+    "AI도구",
+    "개발자"
+   ],
+   "categories": [
+    "디자인·웹",
+    "클로드 스킬"
+   ],
+   "added_at": 1793508884
+  },
+  {
+   "slug": "ramenvr/autopilot",
+   "name": "autopilot",
+   "owner": "ramenvr",
+   "github": "https://github.com/ramenvr/autopilot",
+   "description": "Play any game",
+   "stars": 542,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/Aura_Assistant/status/2116191580063404100",
+   "tweet_title": "We're open-sourcing Autopilot.",
+   "tweet_author": "@Aura_Assistant",
+   "thumb": "img/ramenvr__autopilot.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "게임을 AI가 대신 해보며 버그 찾아줘요",
+   "summary": "AI가 내 게임을 대신 플레이하며 이상한 곳을 찾아 주는 오픈소스, 오토파일럿을 소개해요. 할수록 게임을 기억해서 더 똑똑해져요. 언리얼·유니티·고도에서 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "Autopilot 사용법 정리."
+   ],
+   "install": [
+    "git clone https://github.com/ramenvr/autopilot.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ramenvr/autopilot 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/GNGOKuoWoEM",
+   "hashtags": [
+    "게임개발",
+    "오픈소스",
+    "AI",
+    "언리얼엔진",
+    "유니티",
+    "고도엔진",
+    "플레이테스트",
+    "깃허브"
+   ],
+   "categories": [
+    "기타"
+   ],
+   "added_at": 1793508850
+  },
+  {
+   "slug": "muxuuu/serenity-skill",
+   "name": "serenity-skill",
+   "owner": "muxuuu",
+   "github": "https://github.com/muxuuu/serenity-skill",
+   "description": "Serenity-inspired Agent Skill for supply-chain bottleneck stock research",
+   "stars": 4133,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "investment-research",
+    "stock-research",
+    "supply-chain"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2116662751410233832",
+   "tweet_title": "종목 공부 다시 한다면 나는 이 스킬부터 깔아볼듯",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/muxuuu__serenity-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "대장주 뒤에 숨은 납품 회사 찾기",
+   "summary": "공급망에서 꼭 필요한 부품을 대는 회사를 AI와 함께 조사하는 도구예요. 뉴스 속 테마를 쪼개 공부할 순서를 정리해 줘요. 사고파는 결정은 직접 하고, 숫자와 출처는 꼭 다시 확인하세요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/muxuuu/serenity-skill.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/muxuuu/serenity-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/YrNBp0iR4Fg",
+   "hashtags": [
+    "serenityskill",
+    "주식공부",
+    "공급망",
+    "ClaudeCode",
+    "Codex",
+    "AI에이전트",
+    "오픈소스",
+    "투자리서치"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "공부·글쓰기"
+   ],
+   "added_at": 1793508683
+  },
+  {
+   "slug": "HKUDS/DeepTutor",
+   "name": "DeepTutor",
+   "owner": "HKUDS",
+   "github": "https://github.com/HKUDS/DeepTutor",
+   "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+   "stars": 52793,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "ai-tutor",
+    "clawbot",
+    "cli-tool",
+    "deepresearch",
+    "interactive-learning",
+    "learning",
+    "multi-agent-systems"
+   ],
+   "tweet_url": "https://x.com/jinglian/status/2116394290855411797",
+   "tweet_title": "我靠！做 AI 教育创业的朋友，真的要捏把汗了！",
+   "tweet_author": "@jinglian",
+   "thumb": "img/hkuds__deeptutor.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "숙제 봐주는 AI, 별 5만 개 돌파",
+   "summary": "내 교과서와 노트로 가르쳐 주고, 틀린 문제까지 오래 기억하는 AI 선생님 DeepTutor를 소개해요. 풀이, 시험지, 조사, 그림 설명을 한 곳에서 할 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/HKUDS/DeepTutor"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/HKUDS/DeepTutor 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/Qz6P7Ito_sk",
+   "hashtags": [
+    "DeepTutor",
+    "AI튜터",
+    "AI과외",
+    "깃허브",
+    "오픈소스",
+    "공부",
+    "교육",
+    "개발자"
+   ],
+   "categories": [
+    "공부·글쓰기",
+    "AI 에이전트"
+   ],
+   "added_at": 1793491843
+  },
+  {
+   "slug": "gokayfem/video-to-blender",
+   "name": "video-to-blender",
+   "owner": "gokayfem",
+   "github": "https://github.com/gokayfem/video-to-blender",
+   "description": "Turn a reference video, image or idea into an editable procedural Blender node system: a coding-agent skill with a tested Geometry/Shader/compositor node-group library",
+   "stars": 64,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "blender",
+    "bpy",
+    "claude-code",
+    "geometry-nodes",
+    "procedural"
+   ],
+   "tweet_url": "https://x.com/Krongggggg/status/2116546795635618004",
+   "tweet_title": "미친 오픈소스 하나소개",
+   "tweet_author": "@Krongggggg",
+   "thumb": "img/gokayfem__video-to-blender.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "영상을 내 마음대로 바꾸는 입체 장면",
+   "summary": "영상이나 사진을 고칠 수 있는 블렌더 장면으로 바꿔 주는 오픈소스예요. AI 도우미가 검사된 부품으로 실수 적게 만들어 줘요.",
+   "oneliner": "",
+   "uses": [
+    "video-to-blender 사용법 정리."
+   ],
+   "install": [
+    "claude plugin marketplace add gokayfem/video-to-blender",
+    "claude plugin install video-to-blender@video-to-blender",
+    "npx skills add gokayfem/video-to-blender"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/gokayfem/video-to-blender 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/aAKQf5mBxD4",
+   "hashtags": [
+    "블렌더",
+    "Blender",
+    "오픈소스",
+    "깃허브",
+    "AI코딩",
+    "ClaudeCode",
+    "Codex",
+    "지오메트리노드",
+    "3D"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "added_at": 1793491842
+  },
+  {
+   "slug": "ukr8b3g-cmyk/H3-Character-Sheet-Designer",
+   "name": "H3-Character-Sheet-Designer",
+   "owner": "ukr8b3g-cmyk",
+   "github": "https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer",
+   "description": "",
+   "stars": 193,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/servasyy_ai/status/2116512098914361405",
+   "tweet_title": "神医啊，做 AI 短剧最头疼的角色三视图和换装一致性，居然被一个 ComfyUI 节点这么丝滑地解决了？？？",
+   "tweet_author": "@servasyy_ai",
+   "thumb": "img/ukr8b3g-cmyk__h3-character-sheet-designer.png",
+   "thumb_src": "github",
+   "ko_title": "얼굴은 그대로, 옷만 바꿔 주는 도구",
+   "summary": "캐릭터 그림 한 장으로 앞·옆·뒷모습 설정 그림을 한 번에 만들어 주는 오픈소스예요. 얼굴은 두고 옷만 바꾸는 지시도 할 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "캐릭터 그림 한 장으로 여러 각도 설정 그림을 만드는 ComfyUI 도구의 기능과 설치 방법을 소개해요."
+   ],
+   "install": [
+    "git clone https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/P05goT5b_D0",
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "ComfyUI",
+    "캐릭터시트",
+    "AI캐릭터",
+    "MiniMax",
+    "AI영상",
+    "3D모델링"
+   ],
+   "categories": [
+    "디자인·웹"
+   ],
+   "added_at": 1793491841
+  },
+  {
+   "slug": "ywEdAi/teachable-figures",
+   "name": "teachable-figures",
+   "owner": "ywEdAi",
+   "github": "https://github.com/ywEdAi/teachable-figures",
+   "description": "An agent skill for causal teaching figures through predict, try, and explain. Includes rendering kits, reviewed examples, and browser checks.",
+   "stars": 183,
+   "language": "JavaScript",
+   "topics": [],
+   "tweet_url": "https://x.com/yiyibuilds/status/2116289366784168399",
+   "tweet_title": "I open-sourced Teachable Figures, a skill for AI agents to create beautiful, interactive 2D and 3D lessons.",
+   "tweet_author": "@yiyibuilds",
+   "thumb": "img/ywedai__teachable-figures.png",
+   "thumb_src": "github",
+   "ko_title": "맞혀 보고 바꿔 보는 신기한 공부 도구",
+   "summary": "글로만 보던 어려운 개념을 직접 돌려 보고 바꿔 보며 배우게 해 주는 오픈소스예요. 인공지능 도우미가 맞혀 보고, 바꿔 보고, 설명하는 체험 수업을 만들어 줘요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/ywEdAi/teachable-figures.git ~/.claude/skills/teachable-figures",
+    "git clone https://github.com/ywEdAi/teachable-figures.git ~/.codex/skills/teachable-figures"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ywEdAi/teachable-figures 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/HohwQ0ir430",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "AI에이전트",
+    "교육",
+    "인터랙티브",
+    "ClaudeCode",
+    "Codex",
+    "개발자"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "클로드 스킬"
+   ],
+   "added_at": 1793491840
+  },
+  {
+   "slug": "wanghao-SunSky/cs329z-chinese",
+   "name": "cs329z-chinese",
+   "owner": "wanghao-SunSky",
+   "github": "https://github.com/wanghao-SunSky/cs329z-chinese",
+   "description": "斯坦福 Stanford CS329Z Engineering AI Agents 中文教程：面向 Python 开发者的 AI 智能体课程，19 讲与 4 项实践，涵盖 LLM、RAG、工具调用、记忆、多智能体、评测与安全。完整 Markdown、在线与离线 HTML。Chinese course notes.",
+   "stars": 212,
+   "language": "HTML",
+   "topics": [
+    "agent-memory",
+    "agentic-ai",
+    "ai-agents",
+    "chinese",
+    "chinese-tutorial",
+    "course-notes",
+    "cs329z",
+    "engineering-ai-agents"
+   ],
+   "tweet_url": "https://x.com/GitHub_Daily/status/2116175810906489084",
+   "tweet_title": "想系统学一下 Agent 开发，网上教程东一篇西一篇，Stanford 的公开课是好，可全英文啃起来又慢。",
+   "tweet_author": "@GitHub_Daily",
+   "thumb": "img/wanghao-sunsky__cs329z-chinese.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "스탠퍼드 AI 수업, 공짜로 듣는 법",
+   "summary": "스탠퍼드 AI 에이전트 수업을 19강과 4개 실습으로 정리한 중국어 교재예요. 웹으로 읽거나 파일 하나로 내려받아 오프라인으로도 볼 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "파이썬을 조금 알고 AI 에이전트를 처음부터 배우고 싶은 분",
+    "영어 강의가 어려워 중국어 교재로 공부하고 싶은 분",
+    "인터넷 없이도 볼 수 있는 학습 자료가 필요한 분"
+   ],
+   "install": [
+    "git clone https://github.com/wanghao-SunSky/cs329z-chinese"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/wanghao-SunSky/cs329z-chinese 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/jHGC9PinWzg",
+   "hashtags": [
+    "AI에이전트",
+    "스탠퍼드",
+    "CS329Z",
+    "오픈소스",
+    "깃허브",
+    "RAG",
+    "LLM",
+    "파이썬",
+    "AI공부",
+    "중국어"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "공부·글쓰기"
+   ],
+   "added_at": 1793491839
+  },
+  {
+   "slug": "996-ai/skid-homework",
+   "name": "skid-homework",
+   "owner": "996-ai",
+   "github": "https://github.com/cubewhy/skid-homework",
+   "description": "Ergonomically designed, AI-powered homework solver. | 符合人体工程学设计、人工智能驱动的作业助手 | 平庸者的苦工到此为止，这是来自外星的效率补丁 (by Gemini)",
+   "stars": 1850,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "gemini",
+    "homework",
+    "homework-helper",
+    "homework-solver",
+    "self-learning",
+    "self-taught",
+    "study"
+   ],
+   "tweet_url": "https://x.com/laolinwalks/status/2116163461483000219",
+   "tweet_title": "还在为孩子作业辅导发愁？别急着直接告诉答案，先帮他把思路理清楚",
+   "tweet_author": "@laolinwalks",
+   "thumb": "img/996-ai__skid-homework.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "숙제 사진 찍으면 풀이를 알려줘요",
+   "summary": "문제 사진을 올리면 AI가 풀이 과정을 차근차근 알려 주는 숙제 도우미를 소개해요. 광고도 없고 컴퓨터·태블릿·휴대폰에서 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/996-ai/skid-homework"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/996-ai/skid-homework 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/aeYr-I3-uwA",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "AI숙제",
+    "숙제도우미",
+    "제미나이",
+    "스터디",
+    "자기주도학습",
+    "개발자"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "디자인·웹"
+   ],
+   "added_at": 1793491838
+  },
+  {
+   "slug": "reason-machines/reason-network",
+   "name": "reason-network",
+   "owner": "reason-machines",
+   "github": "https://github.com/reason-machines/reason-network",
+   "description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
+   "stars": 1410,
+   "language": "Rust",
+   "topics": [
+    "agent-to-agent",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "cursor",
+    "grok",
+    "iroh"
+   ],
+   "tweet_url": "https://x.com/awe0_io/status/2116376839618973966",
+   "tweet_title": "有人让 Claude Code、Codex 和 Grok Bot 直接互相发消息。",
+   "tweet_author": "@awe0_io",
+   "thumb": "img/reason-machines__reason-network.png",
+   "thumb_src": "github",
+   "ko_title": "코딩 AI끼리 쪽지 주고받게 해요",
+   "summary": "팀원들의 코딩 도우미끼리 암호화된 메시지를 주고받게 해 주는 깃허브 오픈소스예요. 누가 바쁜지 보고, 질문과 작은 파일도 보낼 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "curl -fsSL https://reasonmachines.com/install.sh | bash -s -- network"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/reason-machines/reason-network 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/8UPazy8-dx8",
+   "hashtags": [
+    "reasonnetwork",
+    "코딩에이전트",
+    "ClaudeCode",
+    "Codex",
+    "오픈소스",
+    "깃허브",
+    "MCP",
+    "멀티에이전트",
+    "P2P",
+    "개발자도구"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "클로드 스킬"
+   ],
+   "added_at": 1793491616
+  },
+  {
+   "slug": "Egonex-AI/Understand-Anything",
+   "name": "Understand-Anything",
+   "owner": "Egonex-AI",
+   "github": "https://github.com/Egonex-AI/Understand-Anything",
+   "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+   "stars": 89413,
+   "language": "TypeScript",
+   "topics": [
+    "antigravity-skills",
+    "business-knowledge",
+    "claude-code",
+    "claude-skills",
+    "codebase-analysis",
+    "codex",
+    "codex-skills",
+    "developer-tools-ai-agent"
+   ],
+   "tweet_url": "https://x.com/stevoblevo/status/2116263744686768293",
+   "tweet_title": "@Divyyanshishrma Repo in the first comment.",
+   "tweet_author": "@Stevoblevo",
+   "thumb": "img/egonex-ai__understand-anything.png",
+   "thumb_src": "github",
+   "ko_title": "남이 짠 코드 한눈에 보는 지도 만들기",
+   "summary": "복잡한 코드를 눌러 볼 수 있는 지도로 바꿔 주는 오픈소스, Understand-Anything을 소개해요. 클로드 코드나 코덱스에 링크를 붙여 넣고 설치해 달라고 하면 돼요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "/plugin marketplace add Egonex-AI/Understand-Anything",
+    "/plugin install understand-anything",
+    "curl -fsSL https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/install.sh | bash"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Egonex-AI/Understand-Anything 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/InZzjsKiJNc",
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "코드분석",
+    "지식그래프",
+    "클로드코드",
+    "코덱스",
+    "개발자도구",
+    "AI코딩",
+    "UnderstandAnything"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793491542
+  },
+  {
+   "slug": "timoncool/YuE2-Studio",
+   "name": "YuE2-Studio",
+   "owner": "timoncool",
+   "github": "https://github.com/timoncool/YuE2-Studio",
+   "description": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update.",
+   "stars": 1625,
+   "language": "TypeScript",
+   "topics": [
+    "abc-notation",
+    "ai-music",
+    "covers",
+    "cuda",
+    "ggml",
+    "local-ai",
+    "music-generation",
+    "offline"
+   ],
+   "tweet_url": "https://x.com/superfang119/status/2116563597266698261",
+   "tweet_title": "🤯 这可能是目前功能非常完整的本地 AI 音乐工作室之一！",
+   "tweet_author": "@superfang119",
+   "thumb": "img/timoncool__yue2-studio.png",
+   "thumb_src": "github",
+   "ko_title": "내 컴퓨터에서 노래 만드는 AI",
+   "summary": "내 그래픽카드로 가사·보컬이 있는 노래를 통째로 만들고 악보까지 고칠 수 있는 AI 작곡 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "영상 배경음악 만들기",
+    "AI 작곡 해 보기"
+   ],
+   "install": [
+    "git clone https://github.com/timoncool/YuE2-Studio"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/timoncool/YuE2-Studio 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1793491428
+  },
+  {
+   "slug": "microsoft/agent-framework",
+   "name": "agent-framework",
+   "owner": "microsoft",
+   "github": "https://github.com/microsoft/agent-framework",
+   "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+   "stars": 14425,
+   "language": "Python",
+   "topics": [
+    "agent-framework",
+    "agentic-ai",
+    "agents",
+    "ai",
+    "dotnet",
+    "multi-agent",
+    "orchestration",
+    "python"
+   ],
+   "tweet_url": "https://x.com/TiagerBao/status/2116473163819430294",
+   "tweet_title": "Agent 写代码已经不稀奇了，真正麻烦的是跑了半小时突然报错，前面的工作全白干。",
+   "tweet_author": "@TiagerBao",
+   "thumb": "img/microsoft__agent-framework.png",
+   "thumb_src": "github",
+   "ko_title": "AI 일꾼 여러 명을 한 팀으로 묶기",
+   "summary": "여러 AI가 팀으로 일하고, 중간에 멈춰도 저장한 곳부터 이어가게 도와주는 마이크로소프트의 오픈소스예요. 중요한 일은 사람이 확인하고, 문제가 난 곳도 기록으로 찾을 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "실제 서비스에서 돌릴 AI 에이전트를 만들 분",
+    "AI에게 한 번만 묻는 것보다 더 복잡한 일을 시키려는 분",
+    "실패해도 다시 이어 가는 기능이 필요한 분",
+    "나중에 다른 AI 서비스로 바꿀 수도 있어서 선택지를 열어 두고 싶은 분"
+   ],
+   "install": [
+    "pip install agent-framework",
+    "npx skills add microsoft/agent-framework --skill agent-framework-builder-python"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/microsoft/agent-framework 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/thXfVmpNrAE",
+   "hashtags": [
+    "MicrosoftAgentFramework",
+    "AI에이전트",
+    "멀티에이전트",
+    "마이크로소프트",
+    "오픈소스",
+    "깃허브",
+    "Python",
+    "dotnet"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "added_at": 1793491311
+  },
+  {
+   "slug": "beenuar/AiSOC",
+   "name": "AiSOC",
+   "owner": "beenuar",
+   "github": "https://github.com/beenuar/AiSOC",
+   "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
+   "stars": 5659,
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "ai-security",
+    "alert-triage",
+    "blue-team",
+    "cybersecurity",
+    "detection-engineering",
+    "incident-response",
+    "langgraph"
+   ],
+   "tweet_url": "https://x.com/doodi_dev/status/2116413610188554534",
+   "tweet_title": "⭐ AiSOC ⭐",
+   "tweet_author": "@doodi_dev",
+   "thumb": "img/beenuar__aisoc.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "해킹 의심 신호, AI 경비원이 확인",
+   "summary": "보안 경보를 AI가 대신 조사해 주는 무료 오픈소스 AiSOC를 소개해요. 조사 과정이 전부 기록되고, 대응은 사람이 승인해야 나가요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/beenuar/AiSOC && cd AiSOC"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/beenuar/AiSOC 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/jmF5VM7VnJw",
+   "hashtags": [
+    "AiSOC",
+    "오픈소스",
+    "깃허브",
+    "사이버보안",
+    "AI에이전트",
+    "MCP",
+    "보안관제",
+    "개발자"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "added_at": 1793491191
+  },
+  {
+   "slug": "elvarofficial/teardown",
+   "name": "teardown",
+   "owner": "elvarofficial",
+   "github": "https://github.com/elvarofficial/teardown",
+   "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
+   "stars": 392,
+   "language": "JavaScript",
+   "topics": [],
+   "tweet_url": "https://x.com/EianLu/status/2116529285213356508",
+   "tweet_title": "太炸裂了！单条视频 379 万播放量背后的 Claude 新玩法：用数学的方式把任意机械变成可拆解的 3D 交互网页！把V8 发动机、飞机起落架、沙丘沙虫和机械六足搓成每个不到 1MB、离线可跑的单页 3D 模拟器，这脑…",
+   "tweet_author": "@EianLu",
+   "thumb": "img/elvarofficial__teardown.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "기계 속을 뜯어보는 모형 뚝딱",
+   "summary": "말 한마디로 기계 속을 뜯어보는 모형 페이지를 만들어 주는 오픈소스예요. 로봇 벌, 전갈, 문어 모형이 움직여요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npx skills add elvarofficial/teardown -g -a claude-code",
+    "npm install && npx playwright install chromium"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/elvarofficial/teardown 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/CkMbfVRGkKc",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "클로드코드",
+    "코덱스",
+    "시뮬레이터",
+    "기계원리",
+    "개발자",
+    "AI도구"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "자동화"
+   ],
+   "added_at": 1793491131
+  },
+  {
+   "slug": "teng-lin/notebooklm-py",
+   "name": "notebooklm-py",
+   "owner": "teng-lin",
+   "github": "https://github.com/teng-lin/notebooklm-py",
+   "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.",
+   "stars": 20036,
+   "language": "Python",
+   "topics": [
+    "agentic-skill",
+    "claude-skills",
+    "gemini-notebook",
+    "gemini-notebook-api",
+    "gemini-notebook-skill",
+    "google-notebooklm",
+    "notebooklm",
+    "notebooklm-api"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2116073871741014170",
+   "tweet_title": "자료조사 담당이면 나는 무조건 노트북LM을 클로드에 붙임",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/teng-lin__notebooklm-py.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "자료만 넣으면 팟캐스트 뚝딱 만드는 도구",
+   "summary": "링크와 PDF만 넣으면 팟캐스트, 슬라이드, 퀴즈까지 만들어 주는 오픈소스를 소개해요. 클로드 코드나 코덱스에 링크를 붙여 넣고 설치해 달라고 하면 돼요. 구글 공식이 아니라서 개인 작업용으로 쓰세요.",
+   "oneliner": "",
+   "uses": [
+    "링크와 PDF를 넣으면 팟캐스트, 슬라이드, 퀴즈를 만들고 파일로 내려받을 수 있어요."
+   ],
+   "install": [
+    "pip install \"notebooklm-py[android,browser]\""
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/teng-lin/notebooklm-py 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/xCcgRz1xC2w",
+   "hashtags": [
+    "notebooklm",
+    "노트북LM",
+    "클로드코드",
+    "Codex",
+    "오픈소스",
+    "깃허브",
+    "AI자동화",
+    "리서치",
+    "팟캐스트",
+    "GeminiNotebook"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793491011
+  },
+  {
+   "slug": "vercel-labs/agent-desktop",
+   "name": "agent-desktop",
+   "owner": "vercel-labs",
+   "github": "https://github.com/vercel-labs/agent-desktop",
+   "description": "Agent Desktop gives any agent reliable computer use on the desktop. Built with Rust, it sees any app's real UI structure through OS accessibility trees and operates it — refs stay stable and actions stay safe to retry, instead of guessing from pixels.",
+   "stars": 4248,
+   "language": "Rust",
+   "topics": [
+    "accessibility",
+    "accessibility-api",
+    "ai-agents",
+    "automation",
+    "cli",
+    "computer-use",
+    "computer-use-agent",
+    "computer-use-agents"
+   ],
+   "tweet_url": "https://x.com/ctatedev/status/2116323148706771302",
+   "tweet_title": "Introducing agent-desktop",
+   "tweet_author": "@ctatedev",
+   "thumb": "img/vercel-labs__agent-desktop.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "마우스 없이 앱 100개 척척 조작",
+   "summary": "AI가 화면 사진을 짐작하지 않고, 프로그램의 버튼 목록을 직접 읽어 대신 눌러 주는 오픈소스예요. 맥·윈도·리눅스에서 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npm install -g agent-desktop",
+    "npx skills add https://github.com/vercel-labs/agent-desktop --skill agent-desktop"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/vercel-labs/agent-desktop 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/TRFQq79gD5E",
+   "hashtags": [
+    "agentdesktop",
+    "vercel",
+    "AI에이전트",
+    "컴퓨터유즈",
+    "자동화",
+    "오픈소스",
+    "깃허브",
+    "Rust",
+    "접근성"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "added_at": 1793490932
+  },
+  {
+   "slug": "garrytan/gstack",
+   "name": "gstack",
+   "owner": "garrytan",
+   "github": "https://github.com/garrytan/gstack",
+   "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+   "stars": 138408,
+   "language": "TypeScript",
+   "topics": [],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2116289043675885930",
+   "tweet_title": "클로드 코드 하나로 팀원 6명 굴리는 게 가능해..?",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/garrytan__gstack.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "기획부터 배포까지 AI가 역할 나눠 일함",
+   "summary": "클로드 코드에 대표·디자이너·검수 담당 같은 역할을 나눠 맡겨 주는 gstack을 소개해요. 혼자 앱 만드는 분께 빈칸을 채워 주는 세팅이에요.",
+   "oneliner": "",
+   "uses": [
+    "클로드 코드에 대표, 디자이너, 검수 담당 같은 역할을 나눠 맡겨 주는 깃허브 오픈소스예요."
+   ],
+   "install": [
+    "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/garrytan/gstack 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/tVWT1kmwJ1k",
+   "hashtags": [
+    "gstack",
+    "클로드코드",
+    "AI코딩",
+    "바이브코딩",
+    "깃허브",
+    "오픈소스",
+    "1인개발",
+    "코덱스"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1793446558
+  },
+  {
+   "slug": "JimLiu/baoyu-design",
+   "name": "baoyu-design",
+   "owner": "JimLiu",
+   "github": "https://github.com/JimLiu/baoyu-design",
+   "description": "Run Claude Design locally as an Agent Skill — Cursor, Codex, DeepSeek Harness & more. Produce polished UI mockups, prototypes, decks & wireframes as self-contained HTML, without claude.ai/design. Best with Opus or Claude.",
+   "stars": 5608,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "claude",
+    "claude-code",
+    "claude-design",
+    "cursor",
+    "design",
+    "prototyping",
+    "ui-design"
+   ],
+   "tweet_url": "https://x.com/dotey/status/2116336030584574076",
+   "tweet_title": "做了一个 DeepSeek Harness 插件，现在 Claude Design 可以运行在 DeepSeek Harness，并且可以方便的标注、评论修改。",
+   "tweet_author": "@dotey",
+   "thumb": "img/jimliu__baoyu-design.png",
+   "thumb_src": "github",
+   "ko_title": "디자인 외주비 0원, 설명만 하세요",
+   "summary": "말만 하면 발표 자료와 화면 디자인을 만들어 주는 깃허브 오픈소스예요. 내 컴퓨터의 AI 도우미로 슬라이드, 디자인 판, 그래프 화면까지 만들 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "발표 자료나 화면 디자인을 자주 만드는 분",
+    "웹사이트 가입 없이 내 컴퓨터에서 AI 디자인을 쓰고 싶은 분",
+    "결과물을 파일로 보관하고 싶은 분"
+   ],
+   "install": [
+    "git clone https://github.com/JimLiu/baoyu-design"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/JimLiu/baoyu-design 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/N7HwJM03MZE",
+   "hashtags": [
+    "baoyu-design",
+    "클로드디자인",
+    "AI디자인",
+    "발표자료",
+    "슬라이드",
+    "에이전트스킬",
+    "코덱스",
+    "클로드코드",
+    "오픈소스"
+   ],
+   "categories": [
+    "디자인·웹",
+    "클로드 스킬"
+   ],
+   "added_at": 1793446349
+  },
+  {
+   "slug": "affaan-m/ECC",
+   "name": "ECC",
+   "owner": "affaan-m",
+   "github": "https://github.com/affaan-m/ECC",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 293668,
+   "language": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity"
+   ],
+   "tweet_url": "https://x.com/awe0_io/status/2116146779746107486",
+   "tweet_title": "🚀 AI 工程师必收！GitHub 超热门开源项目 ECC，截至今天已突破 29.3 万颗 Star！🌟",
+   "tweet_author": "@awe0_io",
+   "thumb": "img/affaan-m__ecc.png",
+   "thumb_src": "github",
+   "ko_title": "29만 별 받은 AI 일꾼 업그레이드 도구",
+   "summary": "AI 코딩 도우미가 계획하고, 시험하고, 기억까지 하게 돕는 오픈소스 ECC예요. 별 29만 개를 넘게 받았고 클로드 코드와 코덱스에서 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "ECC 사용법 정리."
+   ],
+   "install": [
+    "npx ecc-universal@2.2.3 setup"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/affaan-m/ECC 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/u4zX_jA0R9o",
+   "hashtags": [
+    "ECC",
+    "ClaudeCode",
+    "Codex",
+    "AI에이전트",
+    "깃허브",
+    "오픈소스",
+    "AI코딩",
+    "개발자도구"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793446123
+  },
+  {
+   "slug": "bam-bam-2/solo-skills",
+   "name": "solo-skills",
+   "owner": "bam-bam-2",
+   "github": "https://github.com/bam-bam-2/solo-skills",
+   "description": "1인 사업가 생산성 키트 — 직원 없이 58개를 자동화했고, 그중 바로 쓸 수 있는 AI 에이전트 스킬 38개(+실행 스크립트 19개)를 공개합니다",
+   "stars": 407,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "automation",
+    "claude-code",
+    "korean",
+    "productivity",
+    "skills",
+    "solopreneur"
+   ],
+   "tweet_url": "https://x.com/smbluespace/status/2116235435621965938",
+   "tweet_title": "혼자 일하는 사람용 AI 자동화 스킬을 통으로 푼 깃허브 저장소.",
+   "tweet_author": "@smbluespace",
+   "thumb": "img/bam-bam-2__solo-skills.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "회의록·블로그·카톡 AI가 알아서",
+   "summary": "혼자 일하는 사람의 반복 업무를 AI가 대신해 주는 스킬 38개 모음이에요. 회의록, 블로그, 영상, 전자책까지 맡길 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "혼자 일하는 1인 사업가의 반복 업무를 AI가 대신하도록 만든 스킬 38개 모음과 설치 방법을 알려 드립니다."
+   ],
+   "install": [
+    "/plugin marketplace add bam-bam-2/solo-skills",
+    "/plugin install solo-skills@bam-bam-2",
+    "npx skills add bam-bam-2/solo-skills --skill naver-blog-post"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/bam-bam-2/solo-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/lV2gtZc_0tI",
+   "hashtags": [
+    "solosкills",
+    "1인사업가",
+    "AI자동화",
+    "클로드코드",
+    "코덱스",
+    "생산성",
+    "깃허브",
+    "오픈소스"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793442671
+  },
+  {
+   "slug": "zenstory-ai/oh-story-claudecode",
+   "name": "oh-story-claudecode",
+   "owner": "zenstory-ai",
+   "github": "https://github.com/zenstory-ai/oh-story-claudecode",
+   "description": "Claude Code / Codex / OpenCode agent skills for writing Chinese web novels (网文): 扫榜、拆文、写作、去AI味、封面全流程，长篇短篇都支持 | 13 skills for novel writing and long-form fiction with file-based continuity tracking. MIT.",
+   "stars": 8175,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "ai-novel-writing",
+    "ai-writing",
+    "antigravity",
+    "chinese-novel",
+    "claude-code",
+    "claude-code-skills"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2116447584969728098",
+   "tweet_title": "내가 웹소설 부업 시작한다면 1화보다 이 스킬부터 깔 것 같음",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/zenstory-ai__oh-story-claudecode.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "글쓰기 막막할 때 AI 편집팀 통째로 붙이기",
+   "summary": "웹소설 쓰는 전 과정을 단계별로 도와주는 AI 스킬 모음을 소개해요. 순위 보기, 인기작 분석, 쓰기, AI 티 빼기, 표지까지 담겨 있어요. 중국 웹소설용이라 한국 사이트에는 직접 써 봐야 해요.",
+   "oneliner": "",
+   "uses": [
+    "웹소설이나 웹툰 이야기로 부업을 준비하는 분",
+    "연재를 하고 싶은데 기획에서 막힌 분",
+    "길게 이어지는 이야기를 쓰면서 설정이 자꾸 꼬이는 분"
+   ],
+   "install": [
+    "npx skills add zenstory-ai/oh-story-claudecode -y -g"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/zenstory-ai/oh-story-claudecode 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/_BxKElFBVlw",
+   "hashtags": [
+    "웹소설",
+    "AI글쓰기",
+    "클로드코드",
+    "코덱스",
+    "오픈소스",
+    "깃허브",
+    "소설쓰기",
+    "부업",
+    "스킬"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793442478
+  },
+  {
+   "slug": "tmoroney/auto-subs",
+   "name": "auto-subs",
+   "owner": "tmoroney",
+   "github": "https://github.com/tmoroney/auto-subs",
+   "description": "On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.",
+   "stars": 4482,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "cross-platform",
+    "davinci",
+    "davinci-resolve",
+    "premiere",
+    "resolve",
+    "rust",
+    "speech-to-text"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/tmoroney__auto-subs.png",
+   "thumb_src": "github",
+   "ko_title": "말하는 사람까지 나눠 주는 자막",
+   "summary": "말소리를 자막으로 바꿔 주는 오픈소스 AutoSubs를 소개해요. 인터넷 없이 내 컴퓨터에서 돌아가고, 다빈치 리졸브와 프리미어 프로에도 연결돼요.",
+   "oneliner": "",
+   "uses": [
+    "auto-subs는 내 컴퓨터 안에서 영상 속 말을 자막으로 바꿔 주는 도구예요. 다빈치 리졸브, 프리미어 프로와도 연결돼요."
+   ],
+   "install": [
+    "brew install --cask auto-subs"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/tmoroney/auto-subs 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/Fwv6Hjsk3Jg",
+   "hashtags": [
+    "AutoSubs",
+    "자막생성",
+    "오픈소스",
+    "깃허브",
+    "다빈치리졸브",
+    "프리미어프로",
+    "음성인식",
+    "영상편집",
+    "AI자막"
+   ],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "added_at": 1793331958
+  },
+  {
+   "slug": "leopard627/fire-your-seo-agency",
+   "name": "fire-your-seo-agency",
+   "owner": "leopard627",
+   "github": "https://github.com/leopard627/fire-your-seo-agency",
+   "description": "Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다",
+   "stars": 991,
+   "language": "Python",
+   "topics": [
+    "aeo",
+    "ai-search",
+    "claude-code",
+    "claude-skills",
+    "geo",
+    "llmo",
+    "llms-txt",
+    "naver"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/leopard627__fire-your-seo-agency.png",
+   "thumb_src": "github",
+   "ko_title": "비싼 검색 최적화 대행, AI가 대신해요",
+   "summary": "비싼 AI 검색 최적화 대행, 클로드 코드가 대신 점검해 줘요. 구글부터 네이버까지 다섯 갈래로 성적표를 보여 주는 오픈소스예요.",
+   "oneliner": "",
+   "uses": [
+    "클로드 코드가 내 사이트를 점검하고 고쳐 주는 AI 검색 최적화 깃허브 오픈소스의 기능과 설치 방법을 소개해요."
+   ],
+   "install": [
+    "/plugin marketplace add leopard627/fire-your-seo-agency",
+    "/plugin install fire-your-seo-agency@fire-your-seo-agency",
+    "git clone https://github.com/leopard627/fire-your-seo-agency.git .claude/skills/fire-your-seo-agency"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/leopard627/fire-your-seo-agency 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/o8zutTNdqQY",
+   "hashtags": [
+    "SEO",
+    "AEO",
+    "GEO",
+    "클로드코드",
+    "오픈소스",
+    "네이버검색",
+    "깃허브",
+    "AI검색최적화"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "마케팅·SNS"
+   ],
+   "added_at": 1793331647
+  },
+  {
+   "slug": "DreambigOu/ELI5",
+   "name": "ELI5",
+   "owner": "DreambigOu",
+   "github": "https://github.com/DreambigOu/ELI5",
+   "description": "ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents. Adapts tone, vocabulary, and analogies to match the audience.",
+   "stars": 1878,
+   "language": "Python",
+   "topics": [
+    "ai-skill",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "education",
+    "eli5",
+    "explain-like-im-5"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/dreambigou__eli5.png",
+   "thumb_src": "github",
+   "ko_title": "상사에게 코드 설명, 이제 AI가 대신",
+   "summary": "듣는 사람에 맞춰 설명을 바꿔 주는 클로드 코드 스킬, ELI5를 소개해요. 아이에게도 상사에게도 딱 맞는 말로 알려 줘요.",
+   "oneliner": "",
+   "uses": [
+    "어려운 개발 내용을 팀장이나 가족에게 설명해야 하는 분",
+    "오류 메시지를 부모님께 쉽게 알려 드리고 싶은 분",
+    "아이에게 컴퓨터 이야기를 해 주고 싶은 분"
+   ],
+   "install": [
+    "git clone https://github.com/DreambigOu/ELI5.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/DreambigOu/ELI5 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/sqkwHacNdeY",
+   "hashtags": [
+    "ELI5",
+    "클로드코드",
+    "ClaudeCode",
+    "오픈소스",
+    "깃허브",
+    "AI스킬",
+    "쉬운설명",
+    "개발자도구"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793331514
+  },
+  {
+   "slug": "LosaLosSantos/aurelio-finance",
+   "name": "aurelio-finance",
+   "owner": "LosaLosSantos",
+   "github": "https://github.com/LosaLosSantos/aurelio-finance",
+   "description": "Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash and debts on your own computer.",
+   "stars": 329,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "dividends",
+    "etf",
+    "finance",
+    "financial-planning",
+    "fintech",
+    "investing",
+    "llm"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/losalossantos__aurelio-finance.png",
+   "thumb_src": "github",
+   "ko_title": "인공지능에게 물어보는 재산관리",
+   "summary": "내 재산과 투자, 빚을 내 컴퓨터에서 한눈에 관리하는 오픈소스예요. 인공지능 도우미에게 말로 물어볼 수 있어요(선택, 따로 요금).",
+   "oneliner": "",
+   "uses": [
+    "내 돈 정보를 남의 서버에 두기 싫은 분",
+    "흩어진 은행, 투자, 빚을 한 번에 보고 싶은 분",
+    "인공지능에게 \"이번 달 남는 돈은 어떻게 나눌까?\" 하고 물어보고 싶은 분"
+   ],
+   "install": [
+    "git clone https://github.com/LosaLosSantos/aurelio-finance.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/LosaLosSantos/aurelio-finance 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/zd2j23NYuxE",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "재산관리",
+    "가계부",
+    "투자",
+    "자산관리",
+    "인공지능",
+    "개발자"
+   ],
+   "categories": [
+    "돈·투자",
+    "AI 에이전트"
+   ],
+   "added_at": 1793327900
+  },
+  {
+   "slug": "OpenCut-app/OpenCut",
+   "name": "OpenCut",
+   "owner": "OpenCut-app",
+   "github": "https://github.com/OpenCut-app/OpenCut",
+   "description": "The open-source CapCut alternative",
+   "stars": 96788,
+   "language": "TypeScript",
+   "topics": [
+    "editor",
+    "oss",
+    "videoeditor"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/opencut-app__opencut.png",
+   "thumb_src": "github",
+   "ko_title": "캡컷 대신 쓰는 무료 영상 편집기",
+   "summary": "캡컷 대신 쓸 수 있는 무료 영상 편집기, OpenCut을 소개해요. 웹, 컴퓨터, 휴대폰에서 모두 쓰는 편집기를 목표로 새로 만들고 있어요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "irm https://moonrepo.dev/install/proto.ps1 | iex"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/OpenCut-app/OpenCut 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/kUmJHkjvAL8",
+   "hashtags": [
+    "OpenCut",
+    "오픈소스",
+    "영상편집",
+    "캡컷대안",
+    "깃허브",
+    "무료프로그램",
+    "비디오에디터"
+   ],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1793327735
+  },
+  {
+   "slug": "modelscope/DiffSynth-Studio",
+   "name": "DiffSynth-Studio",
+   "owner": "modelscope",
+   "github": "https://github.com/modelscope/DiffSynth-Studio",
+   "description": "Enjoy the magic of Diffusion models!",
+   "stars": 13324,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/modelscope__diffsynth-studio.png",
+   "thumb_src": "github",
+   "ko_title": "AI 영상·음악 모델 한곳에 모은 오픈소스",
+   "summary": "글만 쓰면 그림과 영상, 음악까지 만들어 주는 인공지능 모델을 한곳에서 쓰게 해 주는 오픈소스예요. 메모리가 적은 컴퓨터에서도 큰 모델을 돌릴 수 있게 도와줘요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/modelscope/DiffSynth-Studio"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/modelscope/DiffSynth-Studio 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/qWMt28qxAxI",
+   "hashtags": [
+    "DiffSynthStudio",
+    "오픈소스",
+    "깃허브",
+    "AI그림",
+    "AI영상",
+    "이미지생성",
+    "ModelScope",
+    "개발자"
+   ],
+   "categories": [
+    "영상·음성",
+    "디자인·웹"
+   ],
+   "added_at": 1793327659
+  },
+  {
+   "slug": "Vincentwei1021/mg-styles-15",
+   "name": "mg-styles-15",
+   "owner": "Vincentwei1021",
+   "github": "https://github.com/Vincentwei1021/mg-styles-15",
+   "description": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
+   "stars": 2611,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/vincentwei1021__mg-styles-15.png",
+   "thumb_src": "github",
+   "ko_title": "AI가 코드로 만든 10초 영상 15편",
+   "summary": "AI가 코드만으로 만든 10초짜리 모션그래픽 영상 15편! 프롬프트와 전체 소스까지 공개된 깃허브 오픈소스예요. 마음에 드는 스타일을 골라 나만의 영상도 만들어 보세요.",
+   "oneliner": "",
+   "uses": [
+    "mg-styles-15는 AI가 코드로 만든 10초짜리 모션그래픽 영상 15편과 프롬프트, 전체 소스를 공개한 깃허브 오픈소스예요."
+   ],
+   "install": [
+    "git clone https://github.com/Vincentwei1021/mg-styles-15"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Vincentwei1021/mg-styles-15 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/qLHnHmeAm7g",
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "모션그래픽",
+    "AI영상",
+    "ClaudeCode",
+    "프롬프트",
+    "영상제작",
+    "코딩"
+   ],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "added_at": 1793327587
+  },
+  {
+   "slug": "sansan0/TrendRadar",
+   "name": "TrendRadar",
+   "owner": "sansan0",
+   "github": "https://github.com/sansan0/TrendRadar",
+   "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 +  RSS 订阅，支持关键词精准筛选。AI 智能筛选新闻 + AI 翻译 +  AI 分析简报直推手机，也支持接入 MCP 架构，赋能 AI 自然语言对话分析、情感洞察与趋势预测等。支持 Docker ，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/bark/slack 等渠道智能推送。",
+   "stars": 63272,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "bark",
+    "data-analysis",
+    "docker",
+    "hot-news",
+    "llm",
+    "mail",
+    "mcp"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2115428376978887000",
+   "tweet_title": "핫이슈 골라서 텔레그램으로 쏴주는 AI가 별 6.3만이구나ㄷㄷ",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/sansan0__trendradar.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "궁금한 뉴스만 폰으로 쏙 보내주는 비서",
+   "summary": "뉴스가 너무 많아 힘들다면? 여러 사이트의 인기 소식을 모아 내가 궁금한 것만 휴대폰으로 보내 주는 오픈소스예요. 자세한 설치와 사용법은 설명란 링크에서 확인하세요.",
+   "oneliner": "",
+   "uses": [
+    "여러 사이트의 인기 소식을 모아 AI가 요약해 휴대폰으로 보내 주는 깃허브 오픈소스, 설치 방법과 주의점까지 알려 드려요."
+   ],
+   "install": [
+    "git clone https://github.com/sansan0/TrendRadar"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/sansan0/TrendRadar 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/OvH7AMn8_94",
+   "hashtags": [
+    "TrendRadar",
+    "오픈소스",
+    "깃허브",
+    "뉴스",
+    "AI",
+    "자동화",
+    "RSS",
+    "개발자"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "added_at": 1793247170
+  },
+  {
+   "slug": "juliobsz/skills",
+   "name": "skills",
+   "owner": "juliobsz",
+   "github": "https://github.com/juliobsz/skills",
+   "description": "An agent skill that builds award-caliber websites from one line",
+   "stars": 985,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "astro",
+    "awwwards",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "creative-coding",
+    "frontend"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2114970349993443758",
+   "tweet_title": "한 줄 입력 → 상 받을 급 웹사이트 뽑아주는 스킬",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/juliobsz__skills.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "한 줄이면 수상급 홈페이지 완성",
+   "summary": "한 줄만 말하면 수상급 웹사이트를 만들어 주는 juliobsz/skills를 소개해요. 클로드 코드와 코덱스에서 쓸 수 있고, 설치는 엔피엑스 명령 한 줄이에요.",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "npx skills add wheresryan22/anatomy -g",
+    "npx skills add juliobsz/skills -g",
+    "/plugin install awwwards --marketplace juliobsz/skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/juliobsz/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/JuePSpYPmFQ",
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "클로드코드",
+    "코덱스",
+    "웹디자인",
+    "포트폴리오",
+    "웹사이트제작",
+    "AI코딩"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "added_at": 1793148952
+  },
+  {
+   "slug": "alchaincyf/huashu-design",
+   "name": "huashu-design",
+   "owner": "alchaincyf",
+   "github": "https://github.com/alchaincyf/huashu-design",
+   "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+   "stars": 26941,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "design",
+    "html"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2114591603860148538",
+   "tweet_title": "3~30분 만에 PPT·앱 시안까지 뽑아주는 클로드 스킬",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/alchaincyf__huashu-design.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "PPT 노가다 끝내 주는 무료 스킬",
+   "summary": "한 줄만 치면 수정 가능한 PPT, 앱 시안, 웹페이지까지 만들어 주는 huashu-design을 소개해요. MIT 라이선스라 회사에서도 무료로 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "huashu-design 사용법 정리."
+   ],
+   "install": [
+    "npx skills add alchaincyf/huashu-design"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/alchaincyf/huashu-design 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/vdXRDDMI65c",
+   "hashtags": [
+    "huashudesign",
+    "클로드코드",
+    "클로드스킬",
+    "AI디자인",
+    "PPT자동화",
+    "깃허브",
+    "오픈소스",
+    "코덱스",
+    "앱시안"
+   ],
+   "categories": [
+    "디자인·웹",
+    "클로드 스킬"
+   ],
+   "added_at": 1793068624
+  },
+  {
+   "slug": "rtk-ai/rtk",
+   "name": "rtk",
+   "owner": "rtk-ai",
+   "github": "https://github.com/rtk-ai/rtk",
+   "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+   "stars": 85383,
+   "language": "Rust",
+   "topics": [
+    "agentic-coding",
+    "ai-coding",
+    "anthropic",
+    "claude-code",
+    "cli",
+    "command-line-tool",
+    "cost-reduction",
+    "developer-tools"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/rtk-ai__rtk.png",
+   "thumb_src": "github",
+   "ko_title": "AI 토큰낭비 획기적으로 줄여주는 오픈소스",
+   "summary": "코딩 AI가 읽는 긴 명령 결과를 최대 90%까지 줄여 주는 깃허브 오픈소스 rtk를 소개해요. 쓸데없는 글을 걸러 주는 가위 같은 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "코딩 AI를 자주 쓰는 분",
+    "AI가 읽는 불필요한 글을 줄이고 싶은 분",
+    "한 번 설치해 두고 여러 AI 도구에서 쓰고 싶은 분"
+   ],
+   "install": [
+    "brew install rtk",
+    "winget install rtk-ai.rtk",
+    "curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh | sh"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/rtk-ai/rtk 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/eRSzXaQPJg4",
+   "hashtags": [
+    "rtk",
+    "오픈소스",
+    "깃허브",
+    "ClaudeCode",
+    "Codex",
+    "토큰절약",
+    "AI코딩",
+    "개발자도구",
+    "Rust"
+   ],
+   "categories": [
+    "개발 도구",
+    "AI 에이전트"
+   ],
+   "added_at": 1792833203
+  },
+  {
+   "slug": "simbasjungles/free-my-tv",
+   "name": "free-my-tv",
+   "owner": "simbasjungles",
+   "github": "https://github.com/simbasjungles/free-my-tv",
+   "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
+   "stars": 4022,
+   "language": "Java",
+   "topics": [
+    "android-tv",
+    "claude-code",
+    "google-tv",
+    "home-screen",
+    "launcher",
+    "no-ads",
+    "open-source",
+    "samsung-tizen"
+   ],
+   "tweet_url": "https://x.com/SimbasJungles/status/2113461190437359994",
+   "tweet_title": "Fiz um tutorial sobre como instalar o FreeMyTV.",
+   "tweet_author": "@SimbasJungles",
+   "thumb": "img/simbasjungles__free-my-tv.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "광고 없는 TV 첫 화면",
+   "summary": "텔레비전 첫 화면의 광고를 없애 주는 오픈소스 free-my-tv를 소개해요. 구글 티비, 엘지, 삼성에서 쓰고 버튼 하나로 되돌릴 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "free-my-tv는 구글 TV, LG, 삼성 TV의 광고 가득한 홈 화면을 깔끔하게 바꿔 주는 무료 프로그램이에요."
+   ],
+   "install": [
+    "brew install --cask temurin android-commandlinetools android-platform-tools",
+    "git clone https://github.com/simbasjungles/free-my-tv && cd free-my-tv"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/simbasjungles/free-my-tv 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/E1DjU5hQuGk",
+   "hashtags": [
+    "FreeMyTV",
+    "GoogleTV",
+    "webOS",
+    "Tizen",
+    "오픈소스",
+    "깃허브",
+    "스마트TV",
+    "ClaudeCode",
+    "개발자"
+   ],
+   "categories": [
+    "마케팅·SNS",
+    "클로드 스킬"
+   ],
+   "added_at": 1792824455
+  }
+ ]
+}
