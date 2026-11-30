@@ -4,7 +4,7 @@
   const CAT_ORDER = ["클로드 스킬", "AI 에이전트", "자동화", "영상·음성", "디자인·웹", "마케팅·SNS", "공부·글쓰기", "돈·투자", "개발 도구", "기타"];
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const stars = (n) => (n == null ? "" : n >= 1000 ? `★ ${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}천` : `★ ${n}`);
+  const stars = (n) => (n == null ? "" : n >= 10000 ? `★ ${+(n / 10000).toFixed(1)}만` : `★ ${n.toLocaleString("ko-KR")}`);
   const ytId = (u) => (u || "").match(/shorts\/([\w-]+)/)?.[1];
 
   // 검색용 글 묶음 (소문자)
@@ -56,9 +56,11 @@
     $(".tw", el).textContent = c.tweet_title ? `“${c.tweet_title}”` : "";
     $(".name", el).textContent = c.name;
     $(".play", el).hidden = !c.youtube;
+    const st = $(".star", el);
+    if (c.stars != null) st.textContent = stars(c.stars); else st.hidden = true;
     $(".ko", el).textContent = c.ko_title || c.description || "";
     $(".tags", el).innerHTML = c.categories.map((k) => `<span class="tag">${esc(k)}</span>`).join("") +
-      (c.stars ? `<span class="tag lang">${stars(c.stars)}</span>` : "");
+      "";
     $(".card-btn", el).addEventListener("click", () => { location.hash = `#/${c.slug}`; });
     return el;
   }
@@ -87,9 +89,15 @@
         </div>
 
         <div class="d-sec">
-          <h3>🌱 이게 뭔가요?</h3>
-          <p>${esc(c.summary || c.description)}</p>
-          ${c.description && c.summary ? `<p class="en">원래 소개: ${esc(c.description)}</p>` : ""}
+          <h3>🌱 어떤 스킬인가요?</h3>
+          ${c.tweet_body ? `
+          <figure class="tweet">
+            <blockquote class="tweet-body${c.tweet_body.split("\n").length > 9 || c.tweet_body.length > 420 ? " folded" : ""}">${esc(c.tweet_body)}</blockquote>
+            <button class="more" type="button">전체 보기</button>
+            <figcaption>${c.tweet_author ? esc(c.tweet_author) + " · " : ""}${c.tweet_url ? `<a href="${esc(c.tweet_url)}" target="_blank" rel="noopener">원문 트윗 보기</a>` : "원문 트윗"}</figcaption>
+          </figure>` : ""}
+          ${c.summary ? `<p class="easy"><b>쉽게 말하면</b> ${esc(c.summary)}</p>` : ""}
+          ${c.description ? `<p class="en">깃허브 소개: ${esc(c.description)}</p>` : ""}
         </div>
 
         ${c.uses && c.uses.length ? `
@@ -123,12 +131,6 @@
           <iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="레포숲 영상" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         </div>` : ""}
 
-        ${c.tweet_title ? `
-        <div class="d-sec">
-          <h3>🐦 처음 소개한 글</h3>
-          <p class="d-quote">“${esc(c.tweet_title)}”${c.tweet_author ? ` — ${esc(c.tweet_author)}` : ""}</p>
-        </div>` : ""}
-
         <div class="d-sec">
           <h3>🔗 바로 가기</h3>
           <div class="links">
@@ -144,10 +146,16 @@
   }
   function closeDetail() {
     if (dlg.open) dlg.close();
-    document.title = "레포숲 — 쓸 만한 깃허브 오픈소스 모음";
+    document.title = "레포숲 — 요즘 SNS에서 핫한 인기 오픈소스";
   }
   dlg.addEventListener("click", async (e) => {
     if (e.target === dlg || e.target.closest(".close")) { history.pushState("", "", location.pathname + location.search); closeDetail(); return; }
+    const more = e.target.closest(".more");
+    if (more) {
+      const q = more.previousElementSibling;
+      const open = q.classList.toggle("open");
+      more.textContent = open ? "접기" : "전체 보기";
+    }
     const tab = e.target.closest(".tab");
     if (tab) {
       dlg.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", t === tab));
@@ -164,7 +172,7 @@
   });
   dlg.addEventListener("close", () => {
     if (location.hash.startsWith("#/")) history.pushState("", "", location.pathname + location.search);
-    document.title = "레포숲 — 쓸 만한 깃허브 오픈소스 모음";
+    document.title = "레포숲 — 요즘 SNS에서 핫한 인기 오픈소스";
   });
 
   function route() {

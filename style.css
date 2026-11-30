@@ -85,6 +85,8 @@ a { color: var(--green-ink); }
 .over { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 14px; color: #fff; }
 .over .tw { margin: 0 0 4px; font-size: 13px; line-height: 1.4; opacity: .92; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
 .over .name { margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800; letter-spacing: -0.01em; text-shadow: 0 1px 3px rgba(0,0,0,.5); overflow-wrap: anywhere; }
+.star { position: absolute; top: 10px; left: 10px; background: rgba(15,20,17,.82); color: #ffd54a; font-size: 13px; font-weight: 800; padding: 3px 10px; border-radius: 999px; backdrop-filter: blur(4px); }
+.star[hidden] { display: none; }
 .play { position: absolute; top: 10px; right: 10px; background: rgba(230,33,23,.95); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
 .meta { padding: 12px 14px 14px; }
 .meta .ko { margin: 0 0 10px; font-weight: 700; font-size: 16px; line-height: 1.45; }
@@ -119,6 +121,15 @@ dialog::backdrop { background: rgba(8, 20, 12, .6); backdrop-filter: blur(2px); 
 .tabs { display: flex; gap: 6px; margin-bottom: 10px; }
 .tab { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 10px; padding: 7px 12px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .tab[aria-selected="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+.tweet { margin: 0 0 12px; background: var(--chip); border-radius: 14px; padding: 14px 16px 10px; border-left: 4px solid var(--green); }
+.tweet-body { margin: 0; white-space: pre-line; font-size: 15px; line-height: 1.65; }
+.tweet-body.folded { max-height: 15em; overflow: hidden; -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent); mask-image: linear-gradient(180deg, #000 70%, transparent); }
+.tweet-body.open { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.more { display: none; margin-top: 6px; border: 0; background: none; color: var(--green-ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; padding: 0; }
+.tweet-body.folded + .more { display: inline-block; }
+.tweet figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-2); }
+.easy { background: var(--green-soft); border-radius: 12px; padding: 10px 14px; margin-top: 4px !important; }
+.easy b { color: var(--green-ink); margin-right: 4px; }
 .ai-steps { margin: 0; padding-left: 20px; }
 .ai-steps li { margin: 6px 0; }
 .code { display: flex; align-items: stretch; background: var(--code-bg); color: var(--code-ink); border-radius: 12px; margin: 8px 0; overflow: hidden; }
