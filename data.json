@@ -1,6 +1,6 @@
 {
- "updated_at": 1796078443,
- "count": 120,
+ "updated_at": 1796079958,
+ "count": 128,
  "cards": [
   {
    "slug": "CopilotKit/OpenBot",
@@ -1748,6 +1748,100 @@
    "added_at": 1794890748
   },
   {
+   "slug": "ScrapeCreators/social-media-research-skills",
+   "name": "social-media-research-skills",
+   "owner": "ScrapeCreators",
+   "github": "https://github.com/ScrapeCreators/social-media-research-skills",
+   "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
+   "stars": 5582,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "competitor-analysis",
+    "content-marketing",
+    "cursor",
+    "influencer-marketing"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2117806538282909968",
+   "tweet_title": "솔직히 남의 떡상 게시물 뜯어보는 이 스킬, 부업러 치트키라고 봄",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/scrapecreators__social-media-research-skills.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "SNS 스크롤 노가다 AI에게 넘기기",
+   "summary": "남의 떡상 게시물과 댓글, 경쟁 계정을 AI가 대신 조사해 주는 깃허브 오픈소스예요. 쇼츠·릴스 채널 키우는 분께 잘 맞아요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠·릴스 채널을 키우는 분",
+    "콘텐츠로 물건을 파는 부업을 하는 분",
+    "경쟁사 SNS 동향을 정리하는 마케터"
+   ],
+   "install": [
+    "npx skills add ScrapeCreators/social-media-research-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ScrapeCreators/social-media-research-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/Ujkpw0sZla4",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "AI",
+    "SNS마케팅",
+    "쇼츠",
+    "릴스",
+    "부업",
+    "클로드코드",
+    "경쟁사분석"
+   ],
+   "categories": [
+    "마케팅·SNS",
+    "클로드 스킬"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "krillinai/OpenCreator",
+   "name": "OpenCreator",
+   "owner": "krillinai",
+   "github": "https://github.com/krillinai/OpenCreator",
+   "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": "img/krillinai__opencreator.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 콘텐츠 제작 작업실",
+   "summary": "코덱스 같은 AI 도우미에게 대본 쓰기, 그림 만들기, 목소리 입히기, 영상 번역과 편집까지 맡길 수 있는 작업 공간이에요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠·릴스 콘텐츠 만들기",
+    "영상 번역·더빙"
+   ],
+   "install": [
+    "git clone https://github.com/krillinai/OpenCreator"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/krillinai/OpenCreator 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "added_at": 1794890747
+  },
+  {
    "slug": "hexgrad/kokoro",
    "name": "kokoro",
    "owner": "hexgrad",
@@ -1780,6 +1874,260 @@
    "hashtags": [],
    "categories": [
     "영상·음성"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "LearningCircuit/local-deep-research",
+   "name": "local-deep-research",
+   "owner": "LearningCircuit",
+   "github": "https://github.com/LearningCircuit/local-deep-research",
+   "description": "~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": "img/learningcircuit__local-deep-research.png",
+   "thumb_src": "github",
+   "ko_title": "내 컴퓨터에서 돌리는 깊은 조사 AI",
+   "summary": "주제를 주면 웹 검색과 내 문서를 함께 뒤져 자세한 조사 보고서를 만들어 줘요. 내 컴퓨터의 AI 모델로도 돌아가요.",
+   "oneliner": "",
+   "uses": [
+    "시장·주제 조사 보고서",
+    "공부 자료 정리"
+   ],
+   "install": [
+    "git clone https://github.com/LearningCircuit/local-deep-research"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/LearningCircuit/local-deep-research 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "공부·글쓰기",
+    "AI 에이전트"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "black-forest-labs/flux2",
+   "name": "flux2",
+   "owner": "black-forest-labs",
+   "github": "https://github.com/black-forest-labs/flux2",
+   "description": "Official inference repo for FLUX.2 models.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": "img/black-forest-labs__flux2.png",
+   "thumb_src": "github",
+   "ko_title": "그림을 만들고 고치는 AI FLUX.2",
+   "summary": "글로 설명하면 그림을 만들고, 있는 그림을 고쳐 주는 그림 생성 AI예요. 작은 모델은 상업적으로도 쓸 수 있는 라이선스예요.",
+   "oneliner": "",
+   "uses": [
+    "썸네일·SNS 그림 만들기",
+    "광고 이미지"
+   ],
+   "install": [
+    "git clone https://github.com/black-forest-labs/flux2"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/black-forest-labs/flux2 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "ACE-Music/ACE-Step-1.5",
+   "name": "ACE-Step-1.5",
+   "owner": "ACE-Music",
+   "github": "https://github.com/ACE-Music/ACE-Step-1.5",
+   "description": "The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": null,
+   "thumb_src": null,
+   "ko_title": "글로 노래를 만드는 AI",
+   "summary": "글로 설명하면 노래와 반주를 만들고, 노래의 일부만 다시 만들 수도 있어요. 내 컴퓨터에서도 돌릴 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "영상 배경음악 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/ACE-Music/ACE-Step-1.5"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ACE-Music/ACE-Step-1.5 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "YILS-LIN/short-video-factory",
+   "name": "short-video-factory",
+   "owner": "YILS-LIN",
+   "github": "https://github.com/YILS-LIN/short-video-factory",
+   "description": "一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": "img/yils-lin__short-video-factory.png",
+   "thumb_src": "github",
+   "ko_title": "짧은 영상을 한꺼번에 찍어 내는 공장",
+   "summary": "주제와 내 영상 소스를 주면 대본, 목소리, 편집, 자막까지 AI가 해서 짧은 영상을 여러 개 만들어 줘요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠 대량 제작"
+   ],
+   "install": [
+    "git clone https://github.com/YILS-LIN/short-video-factory"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/YILS-LIN/short-video-factory 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "Anil-matcha/AI-Youtube-Shorts-Generator",
+   "name": "AI-Youtube-Shorts-Generator",
+   "owner": "Anil-matcha",
+   "github": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+   "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": "img/anil-matcha__ai-youtube-shorts-generator.png",
+   "thumb_src": "github",
+   "ko_title": "긴 유튜브 영상을 쇼츠로 잘라 주는 AI",
+   "summary": "긴 영상에서 재미있는 부분을 AI가 골라 세로 쇼츠로 자르고 자막까지 붙여 줘요.",
+   "oneliner": "",
+   "uses": [
+    "롱폼을 쇼츠로 재활용"
+   ],
+   "install": [
+    "git clone https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "souzatharsis/podcastfy",
+   "name": "podcastfy",
+   "owner": "souzatharsis",
+   "github": "https://github.com/souzatharsis/podcastfy",
+   "description": "An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": null,
+   "thumb_src": null,
+   "ko_title": "글을 AI 팟캐스트로 바꿔요",
+   "summary": "글, 웹페이지, PDF를 넣으면 두 사람이 대화하는 팟캐스트 음성으로 바꿔 줘요. 여러 나라 말을 지원해요.",
+   "oneliner": "",
+   "uses": [
+    "블로그 글을 오디오로",
+    "공부 자료 듣기"
+   ],
+   "install": [
+    "git clone https://github.com/souzatharsis/podcastfy"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/souzatharsis/podcastfy 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "공부·글쓰기"
+   ],
+   "added_at": 1794890747
+  },
+  {
+   "slug": "langchain-ai/social-media-agent",
+   "name": "social-media-agent",
+   "owner": "langchain-ai",
+   "github": "https://github.com/langchain-ai/social-media-agent",
+   "description": "📲 An agent for sourcing, curating, and scheduling social media posts with human-in-the-loop.",
+   "stars": null,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/rosemoni18/status/2122103359117410564",
+   "tweet_title": "GITHUB IS ACTUALLY INSANE RIGHT NOW.",
+   "tweet_author": "@rosemoni18",
+   "thumb": "img/langchain-ai__social-media-agent.png",
+   "thumb_src": "github",
+   "ko_title": "링크 하나로 SNS 글을 쓰고 예약하는 AI",
+   "summary": "웹 주소를 주면 X와 링크드인에 올릴 글을 AI가 쓰고, 내가 고친 뒤 예약 발행까지 해 줘요.",
+   "oneliner": "",
+   "uses": [
+    "SNS 홍보 글 자동 작성"
+   ],
+   "install": [
+    "git clone https://github.com/langchain-ai/social-media-agent"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/langchain-ai/social-media-agent 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "마케팅·SNS",
+    "자동화"
    ],
    "added_at": 1794890747
   },
@@ -3567,63 +3915,6 @@
     "클로드 스킬"
    ],
    "added_at": 1793835468
-  },
-  {
-   "slug": "ScrapeCreators/social-media-research-skills",
-   "name": "social-media-research-skills",
-   "owner": "ScrapeCreators",
-   "github": "https://github.com/ScrapeCreators/social-media-research-skills",
-   "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
-   "stars": 5582,
-   "language": "Python",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude-code",
-    "claude-skills",
-    "competitor-analysis",
-    "content-marketing",
-    "cursor",
-    "influencer-marketing"
-   ],
-   "tweet_url": "https://x.com/dopamine_crypto/status/2117806538282909968",
-   "tweet_title": "솔직히 남의 떡상 게시물 뜯어보는 이 스킬, 부업러 치트키라고 봄",
-   "tweet_author": "@dopamine_crypto",
-   "thumb": "img/scrapecreators__social-media-research-skills.jpg",
-   "thumb_src": "tweet",
-   "ko_title": "SNS 스크롤 노가다 AI에게 넘기기",
-   "summary": "남의 떡상 게시물과 댓글, 경쟁 계정을 AI가 대신 조사해 주는 깃허브 오픈소스예요. 쇼츠·릴스 채널 키우는 분께 잘 맞아요.",
-   "oneliner": "",
-   "uses": [
-    "쇼츠·릴스 채널을 키우는 분",
-    "콘텐츠로 물건을 파는 부업을 하는 분",
-    "경쟁사 SNS 동향을 정리하는 마케터"
-   ],
-   "install": [
-    "npx skills add ScrapeCreators/social-media-research-skills"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/ScrapeCreators/social-media-research-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": "https://youtube.com/shorts/Ujkpw0sZla4",
-   "hashtags": [
-    "오픈소스",
-    "깃허브",
-    "AI",
-    "SNS마케팅",
-    "쇼츠",
-    "릴스",
-    "부업",
-    "클로드코드",
-    "경쟁사분석"
-   ],
-   "categories": [
-    "마케팅·SNS",
-    "클로드 스킬"
-   ],
-   "added_at": 1793835467
   },
   {
    "slug": "brenoepics/video-to-skill",
