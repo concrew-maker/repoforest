@@ -1,7 +1,49 @@
 {
- "updated_at": 1796254662,
- "count": 138,
+ "updated_at": 1796256256,
+ "count": 139,
  "cards": [
+  {
+   "slug": "showheyohtaki/motion-prompt",
+   "name": "motion-prompt",
+   "owner": "showheyohtaki",
+   "github": "https://github.com/showheyohtaki/motion-prompt",
+   "description": "",
+   "stars": 2678,
+   "language": "JavaScript",
+   "topics": [],
+   "tweet_url": "https://x.com/SilasThorne25/status/2128070922708148542",
+   "tweet_title": "做 AI 视频，运镜不会写怎么办？直接抄这 240 个现成的 🎬🤯",
+   "tweet_author": "@SilasThorne25",
+   "thumb": "img/showheyohtaki__motion-prompt.png",
+   "thumb_src": "github",
+   "ko_title": "운전 몰라도 240개 운경 복붙",
+   "summary": "AI 영상 만들 때 카메라 움직임을 어떻게 써야 할지 막막할 때 보는 무료 갤러리예요. 움직이는 예시를 보고 마음에 드는 장면을 고른 뒤, 프롬프트(명령문)를 그대로 복붙해서 쓰면 돼요.",
+   "oneliner": "",
+   "uses": [
+    "AI 영상 운경 프롬프트 고르기",
+    "움직이는 예시 보고 효과 확인",
+    "Sora·클링·지몽용 문구 복붙",
+    "Muse 스킬로 넣어 자동 추천"
+   ],
+   "install": [
+    "npx skills add showheyohtaki/motion-prompt",
+    "/plugin marketplace add showheyohtaki/motion-prompt",
+    "/plugin install motion-prompt@motion-prompt"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/showheyohtaki/motion-prompt 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "做 AI 视频，运镜不会写怎么办？直接抄这 240 个现成的 🎬🤯\n\n日本开发者开源的 Motion Prompt，GitHub 已经 2,400+ 星了 ⭐ 它把 240 个电影级运镜、动效和摄影风格做成了一个动态画廊，免费开源，打开就能抄作业 ⚡\n\n以前用 AI 生成视频是这样：脑子里有画面，不知道专业镜头词怎么写，提示词乱凑一通，出片僵硬得像 PPT 😵\n\n现在用上它是这样：直接看动态预览挑镜头 👀，复制现成提示词粘贴，或者直接装成 Skill，让 Muse 帮你选 ✅\n\n它到底好在哪 🔥：\n\n1️⃣ 240 个镜头语言全覆盖，推拉摇移、希区柯克变焦、一镜到底、光影动效全都有，每个词条都带直观的动态示例，一眼就能看懂效果 🎥\n\n2️⃣ 提示词直接复制即用，看中哪个运镜点一下复制就行，不用自己翻译专业术语，Muse、Sora、可灵、即梦全通用 📋\n\n3️⃣ 一句话装进 Muse 当副导演 🎬，支持直接装成 Agent Skill，以后写视频脚本连词典都不用翻，Muse 会根据剧情自动给你配最合适的运镜\n\n4️⃣ 纯静态画廊永不过期，不用注册、不用绑卡、不要 API Key，浏览器点开就能用 🆓\n\n在线动态画廊，直接看效果抄提示词 👇\n\nGitHub 开源仓库，直接甩给 Muse 装成 Skill 👇\n\n平时做 AI 视频的建议直接装上，这 240 个运镜够用一整年了 🤓\n#MotionPrompt #AI视频 #运镜 #Sora #可灵 #即梦 #Claude #Muse #开源",
+   "added_at": 1796254607
+  },
   {
    "slug": "0kzh/glisse",
    "name": "glisse",
@@ -26,7 +68,9 @@
     "애플 느낌 데모·랜딩 제작"
    ],
    "install": [
-    "git clone https://github.com/0kzh/glisse"
+    "npm install glisse",
+    "npx skills add 0kzh/glisse",
+    "npm install"
    ],
    "ai_install": [
     "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
@@ -3076,7 +3120,7 @@
     "\"https://github.com/openmagi/korean-legal-doc-drafter 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
     "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
    ],
-   "youtube": null,
+   "youtube": "https://youtube.com/shorts/zpZ9FtM1ZzU",
    "hashtags": [
     "클로드코드",
     "계약서작성",
