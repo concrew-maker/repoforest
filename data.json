@@ -1,7 +1,1439 @@
 {
- "updated_at": 1796256256,
- "count": 139,
+ "updated_at": 1796340457,
+ "count": 168,
  "cards": [
+  {
+   "slug": "alishahryar1/free-claude-code",
+   "name": "free-claude-code",
+   "owner": "alishahryar1",
+   "github": "https://github.com/Alishahryar1/free-claude-code",
+   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "stars": 76170,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/xiaoying_eth/status/2128414944203010090",
+   "tweet_title": "我去，中国版 Claude Code 来了😳",
+   "tweet_author": "@xiaoying_eth",
+   "thumb": "img/alishahryar1__free-claude-code.png",
+   "thumb_src": "github",
+   "ko_title": "클로드 코드 공짜로 쓰는 법",
+   "summary": "클로드 코드 같은 AI 코딩 도구를 무료로 연결해 쓰게 도와주는 오픈소스예요. 터미널, 앱, IDE(개발 프로그램), 휴대폰, 브라우저에서 여러 AI 모델을 한데 묶어 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "클로드 코드 무료 대안 찾을 때",
+    "브라우저·폰에서 AI 코딩 쓸 때",
+    "여러 AI 모델을 한곳에 묶을 때",
+    "IDE와 터미널에 연결해 쓸 때"
+   ],
+   "install": [
+    "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/alishahryar1/free-claude-code 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "자동화"
+   ],
+   "tweet_body": "我去，中国版 Claude Code 来了😳\n\n0 元，白嫖。赶紧存下来",
+   "added_at": 1796339913
+  },
+  {
+   "slug": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "name": "ui-ux-pro-max-skill",
+   "owner": "nextlevelbuilder",
+   "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "stars": 157603,
+   "language": "Python",
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai"
+   ],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/nextlevelbuilder__ui-ux-pro-max-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 템플릿맛 지우는 스킬",
+   "summary": "클로드 코드가 만든 화면이 다 비슷비슷한 느낌일 때 디자인 감각을 더해주는 스킬이에요. 글자 배치, 색 조합, 구성 규칙 같은 UI·UX 기준을 AI에 같이 넣어 더 그럴듯한 웹 화면을 만들게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "웹 화면의 촌스러운 템플릿감 줄이기",
+    "글자·색·컴포넌트 기준 잡아주기",
+    "여러 플랫폼용 UI·UX 방향 정리",
+    "코딩 AI에 디자인 감각 함께 주기"
+   ],
+   "install": [
+    "git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1796339912
+  },
+  {
+   "slug": "phone-harness/phone-harness",
+   "name": "phone-harness",
+   "owner": "phone-harness",
+   "github": "https://github.com/phone-harness/phone-harness",
+   "description": "let your agent control your phone",
+   "stars": 6697,
+   "language": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "automation",
+    "developer-tools",
+    "mobile-ai",
+    "mobile-development"
+   ],
+   "tweet_url": "https://x.com/dapeng667/status/2128318356449092085",
+   "tweet_title": "以前想让 AI 帮你操作手机，不是要越狱，就是要在手机里装一堆东西。现在不用在手机上装任何东西，助手就能直接替你滑、点、打字。",
+   "tweet_author": "@dapeng667",
+   "thumb": "img/phone-harness__phone-harness.png",
+   "thumb_src": "github",
+   "ko_title": "설치 없이 폰 대신 눌러줘요",
+   "summary": "AI 도우미가 내 진짜 휴대폰 화면을 대신 눌러주고, 밀고, 글자까지 입력해 주는 도구예요. 휴대폰에 이것저것 깔지 않아도 연결해서 쓸 수 있고, 화면의 글자도 읽어올 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "메모 앱 열고 문장 대신 입력",
+    "반복되는 앱 실행 순서 맡기기",
+    "휴대폰 화면 글자 읽어오기",
+    "클라우드 폰으로 미리 테스트"
+   ],
+   "install": [
+    "git clone https://github.com/phone-harness/phone-harness"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/phone-harness/phone-harness 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "tweet_body": "以前想让 AI 帮你操作手机，不是要越狱，就是要在手机里装一堆东西。现在不用在手机上装任何东西，助手就能直接替你滑、点、打字。\n\n它叫 Phone Harness，开源不到四个月，GitHub 已经 6600 多星。\n\n说白了，就是让 Claude Code、Codex 这类助手用上你自己的真机。它能在屏幕上滑、点、打字，还能把屏幕上的字读出来。\n\n它能帮你做这些：\n\n用自己的手机直接干活：iPhone 连上电脑自带的手机镜像就能用，安卓手机在 Windows、Mac、Linux 上都能接。\n\n把重复操作交给助手：打开备忘录写一句、把某个 App 的流程走一遍、把屏幕上的内容读回来，这些它都能做。官方演示里，助手能在真正的 iPhone 上把叫车流程点完。\n\n没有真机在手也能先试：可以用他们提供的云端手机，浏览器里看着屏幕，助手在那边替你点。\n\n以后要测 App，或跑手机上那些重复操作，不用再自己盯着屏幕一点点点，把真机连上就能做完。",
+   "added_at": 1796339911
+  },
+  {
+   "slug": "WhiteTowerAI/ohmygame",
+   "name": "ohmygame",
+   "owner": "WhiteTowerAI",
+   "github": "https://github.com/WhiteTowerAI/ohmygame",
+   "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+   "stars": 5086,
+   "language": "TypeScript",
+   "topics": [
+    "ai-coding",
+    "ai-coding-agent",
+    "ai-game-design",
+    "ai-game-dev",
+    "ai-game-development",
+    "ai-image",
+    "ai-video",
+    "canvas"
+   ],
+   "tweet_url": "https://x.com/Jonnyhlkw/status/2128446658942013759",
+   "tweet_title": "卧槽！一个人开游戏工作室的时代到了🤯",
+   "tweet_author": "@Jonnyhlkw",
+   "thumb": "img/whitetowerai__ohmygame.png",
+   "thumb_src": "github",
+   "ko_title": "한줄로 게임 만드는 무료툴",
+   "summary": "게임 아이디어를 한 줄로 말하면 AI가 기획, 그림, 코드까지 한 번에 만들어주는 오픈소스예요. 만든 뒤에는 직접 테스트하고 고치고, 링크로 바로 공유할 수 있게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "게임 아이디어를 빠르게 시제품으로 만들기",
+    "그림·3D·소리까지 한곳에서 제작",
+    "웹게임 링크로 바로 배포해 공유하기",
+    "혼자 게임 만들 때 협업 공백 줄이기"
+   ],
+   "install": [
+    "git clone https://github.com/WhiteTowerAI/ohmygame.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/WhiteTowerAI/ohmygame 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "디자인·웹"
+   ],
+   "tweet_body": "卧槽！一个人开游戏工作室的时代到了🤯\n\nOhMyGame，4,947 星\n一句话说个想法\n一整个游戏给你做出来\n\n1️⃣ 全流程自动化\n描述想法，AI 自动搞定策划、素材、代码，写完还自己试玩、自己修 Bug\n\n2️⃣ 全模态资产\n图片、3D 模型、动画、配音、音效一站式生成\n\n3️⃣ 发布和生态\n一键发布成网页游戏，发个链接就能玩；内置 Godot / Unity / Unreal / Blender 插件，打通 Claude Code、Codex、OpenCode\n\n以前做独立游戏最劝退的是跨工种协作\n现在 AI 直接把一个人武装成了全栈团队☝🤓\n\n开源免费，Apache-2.0\n\n仓库：",
+   "added_at": 1796339910
+  },
+  {
+   "slug": "luka0x12/Lyra",
+   "name": "Lyra",
+   "owner": "luka0x12",
+   "github": "https://github.com/luka0x12/Lyra",
+   "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+   "stars": 504,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/kalipusitkk/status/2128458937691496500",
+   "tweet_title": "セルビアの14歳の少年が、自宅の8GBのRTX 3060 Ti 1枚と、わずか57kWhの電力（電気代約1,800円）だけで、ゼロから対話型AI「Lyra-326M」を作り上げた。",
+   "tweet_author": "@kalipusitkk",
+   "thumb": "img/luka0x12__lyra.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "전기값 1800원 AI 제작기",
+   "summary": "집에 있는 RTX 3060 Ti 그래픽카드 1장으로 대화형 AI를 처음부터 만든 프로젝트예요. 남이 만든 AI를 살짝 고친 게 아니라, 학습 과정부터 채팅 화면까지 전부 직접 짰다는 점이 특히 놀라워요.",
+   "oneliner": "",
+   "uses": [
+    "AI를 처음부터 학습하는 흐름 보기",
+    "적은 장비로 모델 만드는 법 참고",
+    "대화형 AI 튜닝 과정 살펴보기",
+    "터미널 채팅 화면 구현 참고"
+   ],
+   "install": [
+    "git clone https://huggingface.co/luka0x12/Lyra-326M-Instruct",
+    "pip install torch sentencepiece safetensors numpy"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/luka0x12/Lyra 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "セルビアの14歳の少年が、自宅の8GBのRTX 3060 Ti 1枚と、わずか57kWhの電力（電気代約1,800円）だけで、ゼロから対話型AI「Lyra-326M」を作り上げた。\n\n正直、GitHubでこのプロジェクト（luka0x12）を見つけたとき、LLMは莫大な資金と数万枚のGPUを持つ巨大企業にしか作れないという思い込みが一気に覆された。\n\n既存モデルのファインチューニングでも、外部APIのラッパーでもない。Transformerのアーキテクチャ設計からデータローダー、学習モニター、ターミナルのチャット画面に至るまで、すべてを1行目から自分で書き上げ、64億トークンを180時間かけて学習させている。\n\nサーバークラスターもスポンサーもなく、古いコンシューマー向けGPU1枚での挑戦だ。当然ながら開発は失敗の連続だったという。だが彼はそれを隠すどころか、踏んだ9つの致命的なバグを「失敗台帳（Failure Ledger）」としてGitHubに赤裸々に記録している。\n\n学習中にLossが35.2まで跳ね上がり、すべてが崩壊したと絶望したら自作UIの割り算のバグだったこと。\n再開コマンドを叩いたら2万ステップ前に巻き戻り、10時間分の計算が一瞬で消えたこと。\n15億トークン時点では「酔っ払い状態」になり、流暢な文法で「フランスの首都はルクセンブルクだ」と堂々と答えたこと。\n\nそれでも彼は投げ出さず、8GBという極限の制約の中でメモリ衝突や学習ループを一つずつ潰し切り、筋の通った受け答えができるモデルを完成させた。さらに驚くべきことに、全コードをApache-2.0で公開しただけでなく、自分で作った1,000件の人格データセットまで著作権を放棄（CC0）して誰でも使えるようにしている。\n\nLLMの学習に興味がある方は、ぜひ彼のリポジトリにスターをつけてみてほしい。プロジェクトのリンクはこちら👇。\n\nAIの本来の意義は、まさにここにあるのだと思う。知性を一部企業の特権として独占させるのではなく、たった1枚の古いグラボからでも万人の手に解放することだ。",
+   "added_at": 1796339909
+  },
+  {
+   "slug": "Jakeschincariol/instagram-agent-skill",
+   "name": "instagram-agent-skill",
+   "owner": "Jakeschincariol",
+   "github": "https://github.com/Jakeschincariol/instagram-agent-skill",
+   "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+   "stars": 11738,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/bakigulai/status/2128330959749603711",
+   "tweet_title": "Claude'u Instagram yöneticisine dönüştüren 13 farklı Agent Skill geliştirmişler ve açık kaynak olarak paylaşmı…",
+   "tweet_author": "@bakigulai",
+   "thumb": "img/jakeschincariol__instagram-agent-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "인스타 13종 운영 스킬",
+   "summary": "클로드를 인스타그램 운영 도우미처럼 쓰게 해주는 오픈소스예요. 바이럴 리서치부터 릴스 대본, 주간 콘텐츠 계획, 프로필 100점 평가까지 한 번에 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "잘되는 릴스 사례 찾아 분석",
+    "26개 훅 공식으로 대본 쓰기",
+    "프로필을 100점 기준으로 진단",
+    "주간 콘텐츠 캘린더 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/Jakeschincariol/instagram-agent-skill.git",
+    "/plugin marketplace add Jakeschincariol/instagram-agent-skill",
+    "/plugin install instagram-agent"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Jakeschincariol/instagram-agent-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "마케팅·SNS"
+   ],
+   "tweet_body": "Claude'u Instagram yöneticisine dönüştüren 13 farklı Agent Skill geliştirmişler ve açık kaynak olarak paylaşmışlar.\n\nClaude bu yetenekler sayesinde:\n\n- Viral içerikleri araştırabiliyor.\n- Reels senaryoları hazırlayabiliyor.\n- Kaydırmalı gönderiler oluşturabiliyor.\n- Profilinizi 100 üzerinden değerlendirebiliyor.\n- Haftalık içerik takvimi hazırlayabiliyor.\n- Yorumlara ve mesajlara yanıt hazırlayabiliyor.\n- Geçmiş paylaşımlarınızın performansını analiz edebiliyor.\n\nİçerikleri sizin yazım tarzınıza göre hazırlayabiliyor.\n\nProje GitHub'da şimdiden 11 bin yıldızı geçmiş.\n\nYapay zeka hakkında güncel kalmak için",
+   "added_at": 1796339908
+  },
+  {
+   "slug": "addyosmani/agent-skills",
+   "name": "agent-skills",
+   "owner": "addyosmani",
+   "github": "https://github.com/addyosmani/agent-skills",
+   "description": "Production-grade engineering skills for AI coding agents.",
+   "stars": 122436,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "skills"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/addyosmani__agent-skills.png",
+   "thumb_src": "github",
+   "ko_title": "12만 스타 AI 코딩 스킬셋",
+   "summary": "AI 코딩 도구가 개발을 더 잘하게 돕는 공식 작업 습관 묶음이에요. 요구사항 정리부터 설계, 코드 작성, 테스트, 리뷰, 배포까지 순서대로 따라가게 해줘서 혼자 만들 때도 덜 헤매요.",
+   "oneliner": "",
+   "uses": [
+    "요구사항을 쪼개 작업 순서 잡기",
+    "코드 작성 전 설계 흐름 정리",
+    "테스트·리뷰 기준 자동으로 맞추기",
+    "배포 전 품질 점검 루틴 만들기"
+   ],
+   "install": [
+    "npx skills add addyosmani/agent-skills",
+    "npx skills add addyosmani/agent-skills --list",
+    "npx skills add addyosmani/agent-skills --skill code-review-and-quality"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/addyosmani/agent-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "자동화"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google-labs-code/stitch-skills",
+   "name": "stitch-skills",
+   "owner": "google-labs-code",
+   "github": "https://github.com/google-labs-code/stitch-skills",
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "stars": 16101,
+   "language": "TypeScript",
+   "topics": [],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google-labs-code__stitch-skills.png",
+   "thumb_src": "github",
+   "ko_title": "프론트 완성도 확 올리는 1.5만 스타",
+   "summary": "구글의 Stitch MCP 서버와 같이 쓰는 AI 개발 스킬 모음이에요. 특히 화면 디자인과 UI 완성도를 끌어올리는 데 초점을 둬서, 코딩 에이전트가 더 보기 좋은 프론트 화면을 만들게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "프론트 화면 디자인 품질 높일 때",
+    "UI 시안 코드를 더 깔끔히 만들 때",
+    "Claude Code·Cursor와 함께 작업할 때",
+    "반복되는 화면 구현 감 잡을 때"
+   ],
+   "install": [
+    "git clone https://github.com/google-labs-code/stitch-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google-labs-code/stitch-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/skills",
+   "name": "skills",
+   "owner": "google",
+   "github": "https://github.com/google/skills",
+   "description": "Agent Skills for Google products and technologies",
+   "stars": 25539,
+   "language": "Python",
+   "topics": [
+    "google",
+    "googlecloud",
+    "skills"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__skills.png",
+   "thumb_src": "github",
+   "ko_title": "구글클라우드 작업 붙는 AI 스킬팩",
+   "summary": "구글이 만든 AI용 공식 스킬 모음이에요. AI가 Google Cloud와 Firebase 작업을 더 잘 이해하고, 실제 개발 흐름에 맞게 쓰도록 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "구글클라우드 작업 흐름 익히기",
+    "Firebase 관련 작업 연결하기",
+    "AI에게 구글 서비스 문맥 주기",
+    "개발 자동화 스킬 조합하기"
+   ],
+   "install": [
+    "git clone https://github.com/google/skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "genkit-ai/genkit",
+   "name": "genkit",
+   "owner": "genkit-ai",
+   "github": "https://github.com/genkit-ai/genkit",
+   "description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
+   "stars": 6685,
+   "language": "TypeScript",
+   "topics": [
+    "agents",
+    "ai",
+    "embedders",
+    "genkit",
+    "llm",
+    "multimodal",
+    "rag",
+    "vector-database"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/genkit-ai__genkit.png",
+   "thumb_src": "github",
+   "ko_title": "구글 실전용 AI앱 프레임워크",
+   "summary": "구글이 실제 서비스에 쓰는 AI 앱 개발 틀이에요. 자바스크립트, 파이썬, 고, 다트로 에이전트형 앱을 만들 수 있고, 혼자서도 AI 기능을 붙인 서비스를 빠르게 짜는 데 도움돼요.",
+   "oneliner": "",
+   "uses": [
+    "챗봇·AI 도우미 앱 만들기",
+    "검색 연결형 AI 기능 붙이기",
+    "여러 언어로 같은 구조 개발",
+    "구글 클라우드 연동 앱 구성"
+   ],
+   "install": [
+    "git clone https://github.com/genkit-ai/genkit"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/genkit-ai/genkit 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/adk-python",
+   "name": "adk-python",
+   "owner": "google",
+   "github": "https://github.com/google/adk-python",
+   "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+   "stars": 22513,
+   "language": "Python",
+   "topics": [
+    "agent",
+    "agentic",
+    "agentic-ai",
+    "agents",
+    "agents-sdk",
+    "ai",
+    "ai-agents",
+    "aiagentframework"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__adk-python.png",
+   "thumb_src": "github",
+   "ko_title": "에이전트 개발 2.2만 스타 툴킷",
+   "summary": "구글이 만든 파이썬용 AI 에이전트 개발 도구예요. 도구 호출, 작업 흐름 짜기, 성능 평가, 배포까지 한곳에서 다룰 수 있어서 혼자서도 에이전트 앱을 만들기 쉬워져요.",
+   "oneliner": "",
+   "uses": [
+    "도구 연결한 업무용 에이전트 만들기",
+    "여러 단계 작업 흐름 자동화하기",
+    "에이전트 성능 테스트하고 비교하기",
+    "만든 에이전트를 실제 서비스에 배포"
+   ],
+   "install": [
+    "git clone https://github.com/google/adk-python"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/adk-python 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/adk-recipes",
+   "name": "adk-recipes",
+   "owner": "google",
+   "github": "https://github.com/google/adk-recipes",
+   "description": "A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)",
+   "stars": 10740,
+   "language": "Python",
+   "topics": [
+    "adk",
+    "agent-samples",
+    "agents"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__adk-recipes.png",
+   "thumb_src": "github",
+   "ko_title": "0부터 말고 에이전트 템플릿",
+   "summary": "구글의 에이전트 개발 도구(ADK)로 만든 실전 예제 모음이에요. 처음부터 직접 짜지 않고, 만들어진 패턴과 플러그인을 가져와 조금만 바꿔 바로 돌려볼 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "에이전트 예제 골라 빠르게 시작",
+    "업무용 흐름 템플릿 수정해 적용",
+    "플러그인 구조 참고해 기능 추가",
+    "ADK 사용법 익히며 실습하기"
+   ],
+   "install": [
+    "git clone https://github.com/google/adk-recipes"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/adk-recipes 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/agents-cli",
+   "name": "agents-cli",
+   "owner": "google",
+   "github": "https://github.com/google/agents-cli",
+   "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
+   "stars": 6489,
+   "language": "Python",
+   "topics": [
+    "adk",
+    "agent-development-kit",
+    "agents",
+    "coding-agent",
+    "gemini",
+    "gemini-enterprise-agent-platform",
+    "generative-ai",
+    "google-cloud"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__agents-cli.png",
+   "thumb_src": "github",
+   "ko_title": "AI 코딩툴을 배포까지",
+   "summary": "구글이 만든 명령줄 도구예요. 코딩 도우미를 AI 에이전트 제작, 평가, 배포까지 할 줄 아는 실전 도우미로 바꿔줘요. 특히 구글 클라우드에 올리는 작업을 쉽게 이어주는 쪽에 강해요.",
+   "oneliner": "",
+   "uses": [
+    "AI 에이전트 만들고 테스트하기",
+    "구글 클라우드 배포 작업 붙이기",
+    "코딩 도우미에 실전 기능 더하기",
+    "에이전트 성능 평가 흐름 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/google/agents-cli"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/agents-cli 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "GoogleCloudPlatform/agent-starter-pack",
+   "name": "agent-starter-pack",
+   "owner": "GoogleCloudPlatform",
+   "github": "https://github.com/GoogleCloudPlatform/agent-starter-pack",
+   "description": "Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.",
+   "stars": 6588,
+   "language": null,
+   "topics": [
+    "agents",
+    "gcp",
+    "gemini",
+    "genai-agents",
+    "generative-ai",
+    "llmops",
+    "mlops",
+    "observability"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/googlecloudplatform__agent-starter-pack.png",
+   "thumb_src": "github",
+   "ko_title": "몇 달 걸릴 에이전트 배포를 몇 분으로",
+   "summary": "구글 클라우드에 AI 에이전트를 빠르게 올릴 수 있게 만든 시작용 틀이에요. 배포 자동화(CI/CD), 평가, 모니터링까지 기본으로 들어 있어서 처음부터 하나씩 붙이지 않아도 돼요.",
+   "oneliner": "",
+   "uses": [
+    "AI 에이전트 뼈대 빠르게 만들기",
+    "구글 클라우드 배포 흐름 바로 쓰기",
+    "평가·로그 확인 환경 같이 준비",
+    "팀용 운영 구조 미리 갖춰 시작"
+   ],
+   "install": [
+    "git clone https://github.com/GoogleCloudPlatform/agent-starter-pack"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/GoogleCloudPlatform/agent-starter-pack 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/ax",
+   "name": "ax",
+   "owner": "google",
+   "github": "https://github.com/google/ax",
+   "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+   "stars": 15044,
+   "language": "Go",
+   "topics": [],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__ax.png",
+   "thumb_src": "github",
+   "ko_title": "구글 멀티에이전트 엔진",
+   "summary": "구글 AX는 여러 AI 에이전트가 일을 나눠서 같이 움직이게 해주는 실행 도구예요. 혼자 다 시키는 대신, 역할별 AI를 묶어 더 복잡한 작업 흐름을 만들 때 써요.",
+   "oneliner": "",
+   "uses": [
+    "여러 AI에 작업 나눠 실행하기",
+    "역할별 에이전트 순서대로 묶기",
+    "복잡한 자동화 흐름 운영하기",
+    "에이전트 협업 구조 실험하기"
+   ],
+   "install": [
+    "git clone https://github.com/google/ax"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/ax 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/elephant-goldfish-model",
+   "name": "elephant-goldfish-model",
+   "owner": "google",
+   "github": "https://github.com/google/elephant-goldfish-model",
+   "description": "Open-source plugin for designing and reviewing software with agents",
+   "stars": 24724,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "codex-plugin"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__elephant-goldfish-model.png",
+   "thumb_src": "github",
+   "ko_title": "구글식 AI 코드 검토술",
+   "summary": "AI 둘이 역할을 나눠서 소프트웨어 설계와 코드를 점검해 주는 오픈소스예요. 한쪽은 전체 흐름을 기억하며 초안을 만들고, 다른 한쪽은 맥락 없이 일부러 허점을 찾아내는 방식이 핵심이에요.",
+   "oneliner": "",
+   "uses": [
+    "설계안 만든 뒤 허점 찾기",
+    "코드 리뷰 관점 보강하기",
+    "AI 에이전트 개발 흐름 점검",
+    "혼자 개발할 때 2차 검토 붙이기"
+   ],
+   "install": [
+    "git clone https://github.com/google/elephant-goldfish-model"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/elephant-goldfish-model 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google-gemini/gemini-cli",
+   "name": "gemini-cli",
+   "owner": "google-gemini",
+   "github": "https://github.com/google-gemini/gemini-cli",
+   "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+   "stars": 109565,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "cli",
+    "gemini",
+    "gemini-api",
+    "mcp-client",
+    "mcp-server"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google-gemini__gemini-cli.png",
+   "thumb_src": "github",
+   "ko_title": "터미널에 넣는 제미니 에이전트",
+   "summary": "구글 제미니를 웹 채팅창 말고 내 터미널(명령어 창)에서 바로 쓰게 해주는 오픈소스예요. 코드 작업, 자동화, 각종 도구 연결을 한곳에서 다루기 좋아서 개발할 때 손이 덜 가요.",
+   "oneliner": "",
+   "uses": [
+    "터미널에서 AI로 코드 작업하기",
+    "팀용 개발 흐름에 AI 붙이기",
+    "명령어 창에서 도구 연결·자동화",
+    "제미니 기능을 로컬에서 바로 쓰기"
+   ],
+   "install": [
+    "git clone https://github.com/google-gemini/gemini-cli"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google-gemini/gemini-cli 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google-gemini/gemini-api-cli",
+   "name": "gemini-api-cli",
+   "owner": "google-gemini",
+   "github": "https://github.com/google-gemini/gemini-api-cli",
+   "description": "An (experimental) CLI for the Gemini API",
+   "stars": 4848,
+   "language": "Go",
+   "topics": [
+    "gemini",
+    "gemini-api"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google-gemini__gemini-api-cli.png",
+   "thumb_src": "github",
+   "ko_title": "터미널서 멀티모달 AI",
+   "summary": "구글 제미나이 API를 명령어 창에서 바로 써보는 실험용 도구예요. 웹 채팅창 대신 터미널에서 텍스트뿐 아니라 멀티모달 호출도 빠르게 시험해볼 때 잘 맞아요.",
+   "oneliner": "",
+   "uses": [
+    "터미널에서 API 바로 테스트",
+    "멀티모달 호출 빠르게 실험",
+    "개발 흐름에 AI 기능 붙이기",
+    "웹 대신 명령어로 간단 실행"
+   ],
+   "install": [
+    "git clone https://github.com/google-gemini/gemini-api-cli"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google-gemini/gemini-api-cli 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "AI 에이전트"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google-gemini/cookbook",
+   "name": "cookbook",
+   "owner": "google-gemini",
+   "github": "https://github.com/google-gemini/cookbook",
+   "description": "Examples and guides for using the Gemini API",
+   "stars": 18118,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "gemini",
+    "gemini-api"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google-gemini__cookbook.png",
+   "thumb_src": "github",
+   "ko_title": "Gemini API 예제집 1.8만별",
+   "summary": "구글 Gemini API를 쓸 때 바로 참고할 수 있는 공식 예제 모음이에요. 채팅창에서만 쓰는 게 아니라, 코드로 어떻게 붙이고 활용하는지 빠르게 익힐 수 있게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "Gemini API 호출 코드 참고",
+    "기능별 사용법 빠르게 확인",
+    "앱 개발용 샘플 바로 복사",
+    "가이드 보며 테스트 시작"
+   ],
+   "install": [
+    "git clone https://github.com/google-gemini/cookbook"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google-gemini/cookbook 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "AI 에이전트"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google-gemini/gemini-skills",
+   "name": "gemini-skills",
+   "owner": "google-gemini",
+   "github": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "stars": 5049,
+   "language": "Python",
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google-gemini__gemini-skills.png",
+   "thumb_src": "github",
+   "ko_title": "API 실수 줄이는 깃허브 스킬",
+   "summary": "제미니를 그냥 채팅창처럼 쓰는 대신, 개발 작업에 바로 붙여 쓰게 도와주는 공식 스킬 모음이에요. 특히 API 호출, SDK 사용, 모델·에이전트 연결에서 생기는 자잘한 실수를 줄이는 데 도움을 줘요.",
+   "oneliner": "",
+   "uses": [
+    "API 호출 실수 줄이기",
+    "SDK 연결 방식 빠르게 맞추기",
+    "에이전트 상호작용 정리하기",
+    "제미니 개발 흐름 보조하기"
+   ],
+   "install": [
+    "git clone https://github.com/google-gemini/gemini-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google-gemini/gemini-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "AI 에이전트"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "ChromeDevTools/chrome-devtools-mcp",
+   "name": "chrome-devtools-mcp",
+   "owner": "ChromeDevTools",
+   "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools for coding agents",
+   "stars": 60360,
+   "language": "TypeScript",
+   "topics": [
+    "browser",
+    "chrome",
+    "chrome-devtools",
+    "debugging",
+    "devtools",
+    "mcp",
+    "mcp-server",
+    "puppeteer"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/chromedevtools__chrome-devtools-mcp.png",
+   "thumb_src": "github",
+   "ko_title": "브라우저 디버깅 AI한테 맡기기",
+   "summary": "크롬 개발자 도구를 AI 코드 도우미가 직접 쓰게 해주는 도구예요. 브라우저 오류 찾기, 성능 보기, 프론트엔드 테스트 같은 일을 사람이 일일이 누르지 않아도 AI가 대신 처리해요.",
+   "oneliner": "",
+   "uses": [
+    "브라우저 에러 원인 빠르게 찾기",
+    "페이지 성능 병목 직접 점검하기",
+    "프론트엔드 동작 테스트 맡기기",
+    "크롬 개발자 도구를 AI에 연결"
+   ],
+   "install": [
+    "git clone https://github.com/ChromeDevTools/chrome-devtools-mcp"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ChromeDevTools/chrome-devtools-mcp 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "자동화"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "googleapis/mcp-toolbox",
+   "name": "mcp-toolbox",
+   "owner": "googleapis",
+   "github": "https://github.com/googleapis/mcp-toolbox",
+   "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+   "stars": 17052,
+   "language": "Go",
+   "topics": [
+    "agent",
+    "agents",
+    "ai",
+    "bigquery",
+    "clickhouse",
+    "cockroachdb",
+    "database",
+    "elasticsearch"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/googleapis__mcp-toolbox.png",
+   "thumb_src": "github",
+   "ko_title": "AI에 DB 붙이는 무료 툴",
+   "summary": "AI가 데이터베이스를 읽고 쓰게 해주는 오픈소스예요. 구글이 만든 MCP 서버라서, 채팅만 하던 AI를 실제 데이터 작업 도구처럼 쓰고 싶을 때 잘 맞아요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 DB 조회·수정하게 만들기",
+    "사내 데이터 질의 도구 붙이기",
+    "에이전트에 DB 작업 맡기기",
+    "BigQuery 등과 연결해 쓰기"
+   ],
+   "install": [
+    "git clone https://github.com/googleapis/mcp-toolbox"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/googleapis/mcp-toolbox 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/langextract",
+   "name": "langextract",
+   "owner": "google",
+   "github": "https://github.com/google/langextract",
+   "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+   "stars": 39461,
+   "language": "Python",
+   "topics": [
+    "gemini",
+    "gemini-ai",
+    "gemini-api",
+    "gemini-flash",
+    "gemini-pro",
+    "information-extration",
+    "large-language-models",
+    "llm"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__langextract.png",
+   "thumb_src": "github",
+   "ko_title": "잡문서 정리해주는 추출기",
+   "summary": "흩어진 글에서 필요한 정보만 뽑아 표처럼 정리해주는 파이썬 도구예요. 그냥 뽑는 데서 끝나는 게 아니라, 어느 원문에서 나온 정보인지 출처 연결까지 같이 남겨줘요.",
+   "oneliner": "",
+   "uses": [
+    "리뷰·문의글에서 핵심 정보 추출",
+    "보고서·기사에서 항목별 정리",
+    "원문 출처 남기는 데이터 정제",
+    "텍스트 추출 결과를 화면으로 확인"
+   ],
+   "install": [
+    "git clone https://github.com/google/langextract"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/langextract 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "google/mantis",
+   "name": "mantis",
+   "owner": "google",
+   "github": "https://github.com/google/mantis",
+   "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
+   "stars": 2933,
+   "language": "Python",
+   "topics": [
+    "adk",
+    "adk-python",
+    "ai-agents",
+    "antigravity",
+    "antigravity-cli",
+    "application-security",
+    "application-security-tools",
+    "code-review"
+   ],
+   "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
+   "tweet_title": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？",
+   "tweet_author": "@jackluos3lpo",
+   "thumb": "img/google__mantis.png",
+   "thumb_src": "github",
+   "ko_title": "코드 취약점 찾고 고치는 AI",
+   "summary": "구글의 Mantis는 AI 코딩 도구가 코드 속 보안 문제를 스스로 찾고, 다시 재현해 보고, 고치는 데 도움을 주는 도구예요. 특정 개발 환경에 묶이지 않아서 여러 방식의 AI 작업 흐름에 붙여 쓰기 좋아요.",
+   "oneliner": "",
+   "uses": [
+    "코드 취약점 자동 탐지하기",
+    "문제 재현해 진짜 버그인지 확인",
+    "수정안 만들어 코드 리뷰 돕기",
+    "보안 점검 흐름 자동화하기"
+   ],
+   "install": [
+    "git clone https://github.com/google/mantis"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/mantis 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "개발 도구"
+   ],
+   "tweet_body": "离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？\n\n近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万\n很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军\n\n按实际开发场景重新理了一遍，用得上哪个直接拿：\n\n【一、写代码、做前端、接云服务】\n\nagent-skills（12.2 万 Star）\nAddy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流\n\nstitch-skills（1.5 万 Star）\n搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度\n\ngoogle/skills（2.5 万 Star）\n让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包\n\ngenkit（6700 Star）\n谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写\n\n【二、搭 Agent、多机协同、上生产】\n\nadk-python（2.2 万 Star）\nPython 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面\n\nadk-recipes（1.1 万 Star）\n基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑\n\nagents-cli（6500 Star）\n偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估\n\nagent-starter-pack（6600 Star）\n带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）\n\nax（1.5 万 Star）\n专门处理多 Agent 之间的任务拆分与调度执行\n\nelephant-goldfish-model（2.4 万 Star）\n双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病\n\n【三、终端入口 & 官方基础】\n\ngemini-cli（10.9 万 Star）\n偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）\n\ngemini-api-cli（4700 Star）\n实验性质的 CLI，方便在命令行里直接跑多模态调用\n\ncookbook（1.8 万 Star）\n官方代码范例库，查接口写法直接翻这里\n\ngemini-skills（5000 Star）\n专门用来兜底接口调用，减少模型调 API 时的低级报错\n\n【四、浏览器调试、数据库、文本提取与安全】\n\nchrome-devtools-mcp（6 万 Star）\n接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来\n\nmcp-toolbox（1.7 万 Star）\n给 AI 开放数据库读写能力\n\nlangextract（3.9 万 Star）\n把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射\n\nmantis（2900 Star）\n自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案\n\n没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。",
+   "added_at": 1796339907
+  },
+  {
+   "slug": "EL4CTEO/blender-skills",
+   "name": "blender-skills",
+   "owner": "EL4CTEO",
+   "github": "https://github.com/EL4CTEO/blender-skills",
+   "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+   "stars": 3545,
+   "language": "Python",
+   "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "blender",
+    "blender-python",
+    "bpy",
+    "claude-code",
+    "claude-skills"
+   ],
+   "tweet_url": "https://x.com/wanerfu/status/2126893921070694721",
+   "tweet_title": "不会 Blender 也能做 3D 模型了！😍",
+   "tweet_author": "@wanerfu",
+   "thumb": "img/el4cteo__blender-skills.png",
+   "thumb_src": "github",
+   "ko_title": "블렌더 몰라도 3D 뚝딱",
+   "summary": "블렌더를 몰라도 AI에게 말로 시키면 3D 모델과 장면을 만들어 주는 스킬 모음이에요. 모델링부터 재질, 조명, 렌더링까지 복잡한 과정을 AI가 대신 불러서 처리해줘요.",
+   "oneliner": "",
+   "uses": [
+    "말로 설명해 3D 장면 만들기",
+    "모델 재질과 질감 자동 맞추기",
+    "조명 잡고 최종 이미지 뽑기",
+    "애니메이션·내보내기 작업 보조"
+   ],
+   "install": [
+    "/plugin marketplace add EL4CTEO/blender-skills",
+    "/plugin install blender-agent-skills@blender-agent-skills",
+    "npx @el4cteo/blender-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/EL4CTEO/blender-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "tweet_body": "不会 Blender 也能做 3D 模型了！😍\n\nBlender 官方团队把建模、材质、打光、渲染这套流程拆成了 28 个 Skill，\n\n装好之后在 Claude Code 或 Codex 里用大白话描述你想要什么场景或模型，\n\nAI 就会自己调用 Blender 脚本：\n\n- 搭出三维模型\n- 调好材质\n- 完成打光\n- 最后把场景渲染出来\n\n🔗 项目 GitHub：",
+   "added_at": 1796339906
+  },
+  {
+   "slug": "VaneAi888/vane-gpt-image-skills",
+   "name": "vane-gpt-image-skills",
+   "owner": "VaneAi888",
+   "github": "https://github.com/VaneAi888/vane-gpt-image-skills",
+   "description": "GPT Image 2.6 好玩又能用的开源玩法合集，持续更新",
+   "stars": 1712,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/VaneAILab/status/2128426708592443680",
+   "tweet_title": "GPT image 2.6 百变封面 Skill 已开源！！！",
+   "tweet_author": "@VaneAILab",
+   "thumb": "img/vaneai888__vane-gpt-image-skills.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "99가지 표지 뚝딱 만들기",
+   "summary": "사진 한 장으로 다양한 표지 이미지를 만들어주는 오픈소스예요. 사람, 반려동물, 여행, 음식, 제품 사진까지 넣고 번호만 말하면 원하는 스타일로 표지를 뽑아줘요.",
+   "oneliner": "",
+   "uses": [
+    "앨범 속 평범한 사진 표지화",
+    "여행 사진 썸네일 만들기",
+    "음식·제품 홍보 이미지 제작",
+    "어울리는 표지 스타일 추천받기"
+   ],
+   "install": [
+    "git clone https://github.com/VaneAi888/vane-gpt-image-skills.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/VaneAi888/vane-gpt-image-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "마케팅·SNS"
+   ],
+   "tweet_body": "GPT image 2.6 百变封面 Skill 已开源！！！\n这半个月没更新生图 Skill，其实是在憋大招\n99 种封面风格，什么场景都能套\n人像、宠物、旅行、美食、产品等等都能做\n相册里的废片，也能变成精美封面\n报个编号就出图，不知道选哪个就让它推荐\n\n效果在下面👇",
+   "added_at": 1796339905
+  },
+  {
+   "slug": "oil-oil/oil-cover",
+   "name": "oil-cover",
+   "owner": "oil-oil",
+   "github": "https://github.com/oil-oil/oil-cover",
+   "description": "Video cover & thumbnail skill for Claude Code & Codex. 帮你用视频画面做小红书和 B 站封面。",
+   "stars": 335,
+   "language": "Python",
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "bilibili",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "codex-skill",
+    "content-creation"
+   ],
+   "tweet_url": "https://x.com/Soutine_sayno/status/2127999099291013524",
+   "tweet_title": "一边上班一边持续做两百多期视频",
+   "tweet_author": "@Soutine_sayno",
+   "thumb": "img/oil-oil__oil-cover.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "영상 200편 돌린 썸네일 자동화",
+   "summary": "영상 내용을 보고 썸네일(표지 이미지)을 자동으로 만들어주는 도구예요. 영상에서 좋은 장면을 고르고, 제목과 화면 비율까지 맞춰서 한 번에 여러 플랫폼용 표지를 뽑아줘요.",
+   "oneliner": "",
+   "uses": [
+    "유튜브·B급 영상 썸네일 제작",
+    "Bilibili·샤오홍수 표지 한 번에 생성",
+    "영상에서 잘 나온 장면 자동 선택",
+    "여러 화면 비율 표지 동시 만들기"
+   ],
+   "install": [
+    "npx skills add oil-oil/oil-cover"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/oil-oil/oil-cover 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "마케팅·SNS"
+   ],
+   "tweet_body": "一边上班一边持续做两百多期视频\n涨粉十万！！🙀🙀\n原作者@I_am_oil_oil拿出自己的一整套自动化工作流了！\n视频赛道一直是流量最好的赛道！\n把效率提起来还可以冲！\n\n视频自动剪辑工具 Oil Studio：\n\n封面制作 Skill（oil-cover）：\n\n多平台草稿自动发布 Skill（video-publisher）\n一个视频多平台发：\n\nPPT 制作 Skill（oil-slide）：",
+   "added_at": 1796339904
+  },
+  {
+   "slug": "oil-oil/video-publisher-skill",
+   "name": "video-publisher-skill",
+   "owner": "oil-oil",
+   "github": "https://github.com/oil-oil/video-publisher-skill",
+   "description": "将视频、标题和封面准备为经过核验的多平台草稿，支持恢复上传，停在最终发布之前。",
+   "stars": 329,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "codex",
+    "douyin",
+    "video-publishing",
+    "xiaohongshu"
+   ],
+   "tweet_url": "https://x.com/Soutine_sayno/status/2127999099291013524",
+   "tweet_title": "一边上班一边持续做两百多期视频",
+   "tweet_author": "@Soutine_sayno",
+   "thumb": "img/oil-oil__video-publisher-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "영상 하나로 플랫폼 여러곳 업로드",
+   "summary": "영상, 제목, 썸네일을 준비해 두면 여러 플랫폼에 올릴 초안까지 자동으로 만들어주는 도구예요. 업로드가 끊겨도 이어서 다시 올릴 수 있고, 마지막 게시 버튼 직전까지만 진행해서 확인도 쉬워요.",
+   "oneliner": "",
+   "uses": [
+    "영상 1개를 여러 플랫폼용 초안으로 준비",
+    "제목·썸네일까지 묶어 업로드 자동 진행",
+    "업로드 중 끊겨도 이어서 다시 올리기",
+    "최종 발행 직전까지 검수용 초안 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/oil-oil/video-publisher-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/oil-oil/video-publisher-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "마케팅·SNS"
+   ],
+   "tweet_body": "一边上班一边持续做两百多期视频\n涨粉十万！！🙀🙀\n原作者@I_am_oil_oil拿出自己的一整套自动化工作流了！\n视频赛道一直是流量最好的赛道！\n把效率提起来还可以冲！\n\n视频自动剪辑工具 Oil Studio：\n\n封面制作 Skill（oil-cover）：\n\n多平台草稿自动发布 Skill（video-publisher）\n一个视频多平台发：\n\nPPT 制作 Skill（oil-slide）：",
+   "added_at": 1796339904
+  },
+  {
+   "slug": "oil-oil/oil-slide",
+   "name": "oil-slide",
+   "owner": "oil-oil",
+   "github": "https://github.com/oil-oil/oil-slide",
+   "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+   "stars": 200,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "ai-presentation",
+    "ai-slides",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "cursor"
+   ],
+   "tweet_url": "https://x.com/Soutine_sayno/status/2127999099291013524",
+   "tweet_title": "一边上班一边持续做两百多期视频",
+   "tweet_author": "@Soutine_sayno",
+   "thumb": "img/oil-oil__oil-slide.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "영상 200편 버틴 PPT 자동화",
+   "summary": "이 도구는 AI가 발표 자료를 한 번에 만들어주는 도구예요. 먼저 전체 디자인 시안을 이미지로 잡고, 그다음 글자를 직접 고칠 수 있는 PPT와 웹 슬라이드로 다시 만들어줘요.",
+   "oneliner": "",
+   "uses": [
+    "영상용 소개 자료 빠르게 만들기",
+    "초안만으로 발표 PPT 뼈대 만들기",
+    "수정 가능한 PPT 파일로 넘기기",
+    "샤오홍슈용 3대4 카드뉴스 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/oil-oil/oil-slide"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/oil-oil/oil-slide 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "자동화"
+   ],
+   "tweet_body": "一边上班一边持续做两百多期视频\n涨粉十万！！🙀🙀\n原作者@I_am_oil_oil拿出自己的一整套自动化工作流了！\n视频赛道一直是流量最好的赛道！\n把效率提起来还可以冲！\n\n视频自动剪辑工具 Oil Studio：\n\n封面制作 Skill（oil-cover）：\n\n多平台草稿自动发布 Skill（video-publisher）\n一个视频多平台发：\n\nPPT 制作 Skill（oil-slide）：",
+   "added_at": 1796339904
+  },
+  {
+   "slug": "storytold/craft-anything",
+   "name": "craft-anything",
+   "owner": "storytold",
+   "github": "https://github.com/storytold/craft-anything",
+   "description": "Craft Anything: understand how any software works, and craft your own.",
+   "stars": 48070,
+   "language": "Rust",
+   "topics": [],
+   "tweet_url": "https://x.com/RachidSettas/status/2128083003171819826",
+   "tweet_title": "卧槽！GitHub上又出了一个逆天的开源项目！把网站、软件或者小游戏交给它，AI就能自动拆解原版的运行逻辑，从零开发出一套属于你自己的版本！",
+   "tweet_author": "@RachidSettas",
+   "thumb": "img/storytold__craft-anything.png",
+   "thumb_src": "github",
+   "ko_title": "47K 스타, 앱 복제 AI",
+   "summary": "웹사이트나 앱, 게임을 보여주면 AI가 작동 방식과 화면 흐름을 먼저 분석해요. 그다음 비슷한 구조의 새 버전을 코드로 만들고, 원본과 비교하면서 계속 다듬어줘요.",
+   "oneliner": "",
+   "uses": [
+    "좋은 웹서비스 구조 분석할 때",
+    "기존 프로그램 경량판 만들 때",
+    "게임 아이디어 참고작 연구할 때",
+    "오래된 소프트웨어 새로 옮길 때"
+   ],
+   "install": [
+    "git clone https://github.com/storytold/craft-anything && cd craft-anything",
+    "cargo install --path apps/craft-anything-cli"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/storytold/craft-anything 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "卧槽！GitHub上又出了一个逆天的开源项目！把网站、软件或者小游戏交给它，AI就能自动拆解原版的运行逻辑，从零开发出一套属于你自己的版本！\n\n开源仅一个月左右，GitHub已经狂揽47K Stars、9.3K Forks！\n\n这个项目叫 Craft Anything，采用MIT和Apache-2.0双开源协议。\n\n它和普通AI编程工具最大的区别是什么？\n\n以前你想复刻一个产品，需要自己截图、分析功能、研究交互逻辑，再一点点给AI描述需求。\n\n现在它直接把整个流程自动化了！\n\n底层采用纯Rust开发，内置320个分析工具，整个工作流程分为四个环节：\n\n- 自动拆解：分析目标产品的界面布局、功能、交互方式和运行逻辑。\n- 自动开发：调用AI编程Agent，从零生成新的项目代码。\n- 自动对比：将生成的产品与原版逐项进行比较，找出差异。\n- 自动优化：根据检测结果不断修改代码，让产品更加接近预期效果。\n\n相当于给AI装上了一整套产品逆向分析和开发工具！\n\n而且它自带桌面客户端，支持Windows、macOS、Linux，还可以通过CLI和MCP接入AI Agent。\n\n这个项目特别适合用来：\n\n- 研究优秀网站的设计和交互逻辑。\n- 将自己拥有的软件重新开发成轻量版本。\n- 参考成熟游戏的玩法，开发原创小游戏。\n- 将老旧软件迁移到新的技术架构。\n- 快速验证独立开发和SaaS产品创意。\n\n我觉得AI独立开发正在进入一个非常有意思的阶段。\n\n以前看到一个优秀的产品，你只能研究它为什么成功。\n\n现在你可以让AI帮你拆解它的设计思路、研究它的功能逻辑，再结合自己的创意开发出一个全新的产品。\n\n未来真正值钱的能力，可能不再是你能写多少行代码，而是你能发现多少值得重新做一遍的产品！\n\nGitHub：",
+   "added_at": 1796339903
+  },
+  {
+   "slug": "kimlawtech/korean-privacy-terms",
+   "name": "korean-privacy-terms",
+   "owner": "kimlawtech",
+   "github": "https://github.com/kimlawtech/korean-privacy-terms",
+   "description": "한국 법령 기반 개인정보처리방침·이용약관 자동 생성 Claude Code 스킬. 2025.4.21 작성지침 및 2026.3 개정 법령 반영.",
+   "stars": 622,
+   "language": "Go Template",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skill",
+    "korean-law",
+    "legal-tech",
+    "mdx",
+    "nextjs",
+    "privacy-policy"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2128383734063743203",
+   "tweet_title": "솔직히 부업러한텐 이게 제일 실속 있는 스킬이라고 봄",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/kimlawtech__korean-privacy-terms.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "약관 복붙 대신 최신법 초안",
+   "summary": "사이트나 앱 만들 때 귀찮은 개인정보처리방침과 이용약관 초안을 클로드가 뽑아주는 도구예요. 한국 법령 기준으로 2025년 작성지침과 2026년 3월 개정 법령 반영 내용을 담아, 오래된 템플릿 복붙 대신 시작점을 빨리 만들 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "쇼핑몰 회원가입 약관 초안 만들기",
+    "커뮤니티 오픈 전 정책 페이지 준비",
+    "뉴스레터 이메일 수집 안내문 작성",
+    "출시 직전 앱 약관 뼈대 빠르게 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/kimlawtech/korean-privacy-terms.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/kimlawtech/korean-privacy-terms 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "기타"
+   ],
+   "tweet_body": "솔직히 부업러한텐 이게 제일 실속 있는 스킬이라고 봄\n\n자기 사이트나 앱 만들 때 제일 귀찮은 거\n개인정보처리방침이랑 이용약관이잖아\n이걸 한국 법령 기준으로 클로드가 뽑아주는 스킬임\n\n이름은 korean-privacy-terms\n클로드 코드에서 돌아가는 스킬이고 별은 600개\n\n여기서 볼 건 날짜임\n2025년 4월 21일 작성지침이랑\n2026년 3월 개정 법령까지 반영했다고 적어둠\n\n이게 왜 중요하냐면\n보통 약관 만들 때 다들 어떻게 함..?\n비슷한 사이트 약관 긁어와서 이름만 바꿈\n\n근데 그 원본이 몇 년 전 기준이면\n바뀐 법은 하나도 안 들어가 있는 거\n베낀 사람도 그걸 모르고 그냥 올림\n\n그렇다고 월 몇십 버는 사이드 프로젝트에\n약관 하나 때문에 전문가 찾아가기도 애매하고\n해외 템플릿은 애초에 한국 법 기준이 아님\n\n그 애매한 칸을 딱 메워주는 스킬이라 눈에 띔\n\n어디에 써먹냐면\n회원가입 받는 쇼핑몰·커뮤니티 열 때\n뉴스레터용으로 이메일 모으는 페이지 띄울 때\n클로드로 앱 하나 뚝딱 만들고 출시 직전일 때\n\n특히 마지막 경우 요즘 진짜 많을듯\n앱은 하루 만에 만드는데\n약관 페이지는 아무도 안 챙겨서 비어 있음\n\n물론 이건 초안이라고 보는 게 맞음\n내 서비스가 뭘 수집하는지는\n결국 본인이 정확히 알고 넣어야 하니까\n\n그래도 최신 법령 들어간 뼈대가 있으면\n손볼 데만 손보면 돼서 시간은 존나 줄어들 듯\n\n별은 적어도 이게 진짜 알짜임.",
+   "added_at": 1796339902
+  },
   {
    "slug": "showheyohtaki/motion-prompt",
    "name": "motion-prompt",
@@ -254,55 +1686,6 @@
     "디자인·웹"
    ],
    "tweet_body": "내가 홈페이지 만들 일 생기면 /clone-website부터 칠듯\n\n사이트 주소 하나 던져주면\nAI가 그 사이트를 Next.js 앱으로 다시 짜주는 템플릿임\n깃허브 별 3.9만 ㄷㄷ\n\n이름은 ai-website-cloner-template\n클로드 코드 + 오퍼스 5.5 조합이 제일 잘 된다고 써있고\n코덱스, 커서, 오픈코드에서도 돌아감\n\n보통 홈페이지 하나 만들려면\n디자인 잡고 레이아웃 짜고 코드 옮기는 데서 다 막히잖아\n\n이건 \"이렇게 생긴 거\" 하고 주소만 주면\n뼈대를 깔끔한 코드로 먼저 뽑아주는 쪽\n다 만들어진 다음엔 말로 계속 고쳐달라고 하면 됨\n\n이렇게 쓰면 됨\n\n1. 클로드 코드에 세팅 문구 붙여넣기\nREADME에 있는 영어 문구 그대로 넣으면\n어디 둘지 물어보고 받아서 설치, 점검(npm run check)까지 알아서 함\n\n2. 아니면 깃허브 템플릿 버튼으로 내 저장소 만들기\n그 주소를 에이전트한테 주고 받아서 설치해달라고 하면 끝\n\n3. 브라우저 접근 켠 상태로 프로젝트 열기\n/clone-website 뒤에 원하는 사이트 주소 붙여서 실행\n\n4. 완성되면 바꾸고 싶은 거 요청\n버튼 색, 섹션 순서 같은 거 그냥 말로 하면 됨\n\nREADME에 유튜브 데모 영상도 걸려 있어서\n어떻게 돌아가는지는 거기서 바로 보임\n\n써먹을 데는 꽤 뻔함\n부업으로 랜딩페이지·상세페이지 만들어야 하는데 디자인 감 없는 형들,\n가게 홈페이지 갈아엎고 싶은데 외주비가 부담인 사장님들\n\n물론 남의 사이트를 그대로 복사해서 내 거라고 올리면 문제 생길 수 있음\n마음에 드는 구조만 참고해서 뼈대 잡고\n글·사진·브랜드는 내 걸로 싹 갈아끼우는 용도가 맞다고 봄\n\n외주 견적부터 받던 거 생각하면 이건 거의 반칙임.",
-   "added_at": 1796254603
-  },
-  {
-   "slug": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "name": "ui-ux-pro-max-skill",
-   "owner": "nextlevelbuilder",
-   "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "stars": 157603,
-   "language": "Python",
-   "topics": [
-    "ai-skills",
-    "antigravity",
-    "claude",
-    "claude-code",
-    "codex",
-    "command-line",
-    "copilot",
-    "cursor-ai"
-   ],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/nextlevelbuilder__ui-ux-pro-max-skill.jpg",
-   "thumb_src": "tweet",
-   "ko_title": "AI 템플릿맛 지우는 스킬",
-   "summary": "클로드 코드가 만든 화면이 다 비슷비슷한 느낌일 때 디자인 감각을 더해주는 스킬이에요. 글자 배치, 색 조합, 구성 규칙 같은 UI·UX 기준을 AI에 같이 넣어 더 그럴듯한 웹 화면을 만들게 도와줘요.",
-   "oneliner": "",
-   "uses": [
-    "웹 화면의 촌스러운 템플릿감 줄이기",
-    "글자·색·컴포넌트 기준 잡아주기",
-    "여러 플랫폼용 UI·UX 방향 정리",
-    "코딩 AI에 디자인 감각 함께 주기"
-   ],
-   "install": [
-    "git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
    "added_at": 1796254603
   },
   {
@@ -1630,57 +3013,6 @@
    ],
    "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
    "added_at": 1795984464
-  },
-  {
-   "slug": "EL4CTEO/blender-skills",
-   "name": "blender-skills",
-   "owner": "EL4CTEO",
-   "github": "https://github.com/EL4CTEO/blender-skills",
-   "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-   "stars": 3545,
-   "language": "Python",
-   "topics": [
-    "3d",
-    "agent-skills",
-    "ai-agents",
-    "blender",
-    "blender-python",
-    "bpy",
-    "claude-code",
-    "claude-skills"
-   ],
-   "tweet_url": "https://x.com/wanerfu/status/2126893921070694721",
-   "tweet_title": "不会 Blender 也能做 3D 模型了！😍",
-   "tweet_author": "@wanerfu",
-   "thumb": "img/el4cteo__blender-skills.png",
-   "thumb_src": "github",
-   "ko_title": "블렌더 몰라도 3D 뚝딱",
-   "summary": "블렌더를 몰라도 AI에게 말로 시키면 3D 모델과 장면을 만들어 주는 스킬 모음이에요. 모델링부터 재질, 조명, 렌더링까지 복잡한 과정을 AI가 대신 불러서 처리해줘요.",
-   "oneliner": "",
-   "uses": [
-    "말로 설명해 3D 장면 만들기",
-    "모델 재질과 질감 자동 맞추기",
-    "조명 잡고 최종 이미지 뽑기",
-    "애니메이션·내보내기 작업 보조"
-   ],
-   "install": [
-    "/plugin marketplace add EL4CTEO/blender-skills",
-    "/plugin install blender-agent-skills@blender-agent-skills",
-    "npx @el4cteo/blender-skills"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/EL4CTEO/blender-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "클로드 스킬",
-    "영상·음성"
-   ],
-   "tweet_body": "不会 Blender 也能做 3D 模型了！😍\n\nBlender 官方团队把建模、材质、打光、渲染这套流程拆成了 28 个 Skill，\n\n装好之后在 Claude Code 或 Codex 里用大白话描述你想要什么场景或模型，\n\nAI 就会自己调用 Blender 脚本：\n\n- 搭出三维模型\n- 调好材质\n- 完成打光\n- 最后把场景渲染出来\n\n🔗 项目 GitHub：",
-   "added_at": 1795984462
   },
   {
    "slug": "zubair-trabzada/geo-seo-claude",
