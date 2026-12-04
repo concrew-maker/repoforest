@@ -3,88 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>레포숲 — 요즘 SNS에서 핫한 인기 오픈소스</title>
+<title>레포숲 서점 — 요즘 SNS에서 핫한 인기 오픈소스</title>
 <meta name="description" content="요즘 SNS에서 핫하게 올라오는 무료 깃허브 오픈소스만 모아 보여드려요. 어떤 스킬인지, 어떻게 설치하는지 한국어로 쉽게.">
-<meta property="og:title" content="레포숲 — 요즘 SNS에서 핫한 인기 오픈소스">
+<meta property="og:title" content="레포숲 서점 — 요즘 SNS에서 핫한 인기 오픈소스">
 <meta property="og:description" content="요즘 SNS에서 많이 쓰는 무료 깃허브 오픈소스를 한곳에. 설치 방법까지 한국어로 쉽게.">
-<meta property="og:image" content="logo.png">
+<meta property="og:image" content="img/storefront.jpg">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="room-light" aria-hidden="true"></div>
+
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="#" aria-label="레포숲 처음 화면">
-      <img src="logo.png" alt="" width="40" height="40">
-      <span><b>레포숲</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    <a class="brand" href="#" aria-label="레포숲 서점 처음 화면">
+      <img src="logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
     </a>
     <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>
       유튜브 구독
     </a>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <h1>요즘 SNS에서 핫한<br>인기 오픈소스만 모았어요</h1>
-    <p>SNS에서 요즘 핫하게 올라오고, 사람들이 많이 쓰는 깃허브 오픈소스만 모아 보여드려요. <b>무료 위주</b>로 골랐고, 카드를 누르면 <b>어떤 스킬인지</b>, <b>어떻게 설치하는지</b> 쉽게 나옵니다.</p>
-    <ol class="steps">
-      <li><span>1</span>마음에 드는 카드를 눌러요</li>
-      <li><span>2</span>"AI에게 부탁하기" 문장을 복사해요</li>
-      <li><span>3</span>클로드 코드나 코덱스에 붙여 넣으면 끝</li>
-    </ol>
+<main>
+  <section class="hero" aria-label="레포숲 서점">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="sign">REPOSOOP BOOKS · 매일 새 책 입고</p>
+      <h1>요즘 SNS에서 핫한<br>인기 오픈소스만 모았어요</h1>
+      <p class="lead">SNS에서 요즘 핫하게 올라오고, 사람들이 많이 쓰는 깃허브 오픈소스만 모아 보여드려요. <b>무료 위주</b>로 골랐고, 카드를 누르면 <b>어떤 스킬인지</b>, <b>어떻게 설치하는지</b> 쉽게 나옵니다.</p>
+      <ol class="steps">
+        <li><span>1</span>책장에서 마음에 드는 책을 꺼내요</li>
+        <li><span>2</span>펼친 책에서 "AI에게 부탁하기" 문장을 복사해요</li>
+        <li><span>3</span>클로드 코드나 코덱스에 붙여 넣으면 끝</li>
+      </ol>
+      <button class="snow-btn" id="snowBtn" type="button" aria-pressed="false">눈 멈추기</button>
+    </div>
+    </div>
   </section>
 
-  <section class="tools" aria-label="찾기">
+  <section class="desk wrap" aria-label="책 찾기">
     <label class="search">
-      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15zm5.3-2.2L21 21"/></svg>
-      <input id="q" type="search" placeholder="무엇을 하고 싶나요? 예: 자막, 쇼츠, PPT, 크롤링" autocomplete="off">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15zm5.3-2.2L21 21"/></svg>
+      <input id="q" type="search" placeholder="어떤 책을 찾으세요? 예: 자막, 쇼츠, PPT, 크롤링" autocomplete="off">
     </label>
-    <div class="chips" id="cats" role="tablist" aria-label="분류"></div>
+    <nav class="directory" aria-label="서가 안내">
+      <p class="dir-title">서가 안내</p>
+      <div class="chips" id="cats"></div>
+    </nav>
     <div class="row-opts">
-      <label class="toggle"><input type="checkbox" id="onlyVideo"> 레포숲 영상 있는 것만</label>
+      <label class="toggle"><input type="checkbox" id="onlyVideo"> 레포숲 영상 있는 책만</label>
       <span id="count" class="count"></span>
     </div>
   </section>
 
-  <section id="grid" class="grid" aria-live="polite"></section>
-  <p id="empty" class="empty" hidden>찾는 게 없어요. 다른 낱말로 찾아보세요.</p>
+  <div id="store" class="store wrap" aria-live="polite"></div>
+  <p id="empty" class="empty wrap" hidden>찾는 책이 없어요. 다른 낱말로 찾아보세요.</p>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <p>레포숲 · 새 오픈소스는 X에서 리포스트하면 자동으로 올라와요. <span id="updated"></span></p>
+    <p>레포숲 서점 · 새 오픈소스는 X에서 리포스트하면 자동으로 입고돼요. <span id="updated"></span></p>
     <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
   </div>
 </footer>
 
-<dialog id="detail" aria-labelledby="d-title">
-  <div class="d-in" id="d-body"></div>
-</dialog>
+<div id="peek" class="peek" hidden></div>
 
-<template id="tpl-card">
-  <article class="card">
-    <button class="card-btn" type="button">
-      <div class="thumb">
-        <img loading="lazy" alt="">
-        <div class="shade"></div>
-        <div class="over">
-          <p class="tw"></p>
-          <h3 class="name"></h3>
+<div id="reader" class="reader" hidden role="dialog" aria-modal="true" aria-labelledby="r-title">
+  <div class="reader-bg"></div>
+  <button class="close" type="button" aria-label="책 덮기">책 덮기 ✕</button>
+  <div class="stage">
+    <div class="fly">
+      <div class="book">
+        <div class="page page-r" tabindex="-1"></div>
+        <div class="cover">
+          <div class="face front"></div>
+          <div class="face back page page-l"></div>
         </div>
-        <span class="star" title="깃허브 별 수"></span>
-        <span class="play" hidden>▶ 영상</span>
       </div>
-      <div class="meta">
-        <p class="ko"></p>
-        <div class="tags"></div>
-      </div>
-    </button>
-  </article>
-</template>
+    </div>
+  </div>
+</div>
 
 <script src="data.js"></script>
 <script src="app.js"></script>
