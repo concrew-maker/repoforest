@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>맞혀보고 돌려보는 공부툴 — teachable-figures 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="글로만 보면 어려운 개념을 직접 돌려 보고 바꿔 보며 이해하게 해 주는 오픈소스예요. 인공지능 도우미가 2D·3D 화면으로 체험형 설명 자료를 만들어 주고, 예측→실험→설명 순서로 배울 수 있게 도와줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/ywEdAi/teachable-figures/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="맞혀보고 돌려보는 공부툴 — teachable-figures 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="글로만 보면 어려운 개념을 직접 돌려 보고 바꿔 보며 이해하게 해 주는 오픈소스예요. 인공지능 도우미가 2D·3D 화면으로 체험형 설명 자료를 만들어 주고, 예측→실험→설명 순서로 배울 수 있게 도와줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/ywEdAi/teachable-figures/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/ywedai__teachable-figures.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "teachable-figures", "alternateName": "맞혀보고 돌려보는 공부툴", "description": "글로만 보면 어려운 개념을 직접 돌려 보고 바꿔 보며 이해하게 해 주는 오픈소스예요. 인공지능 도우미가 2D·3D 화면으로 체험형 설명 자료를 만들어 주고, 예측→실험→설명 순서로 배울 수 있게 도와줘요.", "codeRepository": "https://github.com/ywEdAi/teachable-figures", "url": "https://concrew-maker.github.io/repoforest/r/ywEdAi/teachable-figures/", "image": "https://concrew-maker.github.io/repoforest/img/ywedai__teachable-figures.png", "keywords": "클로드 스킬, 공부·글쓰기", "programmingLanguage": "JavaScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › teachable-figures</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">ywEdAi /</p>
+    <h1 class="pg-title">teachable-figures</h1>
+    <p class="pg-ko">맞혀보고 돌려보는 공부툴</p>
+    <div class="pg-tags"><span class="tag">클로드 스킬</span><span class="tag">공부·글쓰기</span><span class="tag">★ 338</span><span class="tag">JavaScript</span></div>
+    <div class="pg-img"><img src="../../../img/ywedai__teachable-figures.png" alt="맞혀보고 돌려보는 공부툴 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/ywEdAi/teachable-figures">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>I open-sourced Teachable Figures, a skill for AI agents to create beautiful, interactive 2D and 3D lessons.
+
+Try it here:
+
+It started with something I wanted for my own learning.
+
+I was studying AI model architectures and AI infrastructure. While reading about systems like SGLang, I kept wanting to see what was happening.
+
+Where does the data go? How do the components work together? What changes when I adjust one part of the system?
+
+My first version was a skill to help me understand SGLang through visual, interactive explanations.
+
+Then I discovered Anatomy and iso-figure. Their work on mechanical structures, cutaways, exploded views, and functional isometric objects gave me ideas for how much further this could go.
+
+I combined their rendering approaches with my teaching workflow. That became Teachable Figures.
+
+One question kept coming up as I built it:
+What kind of representation would help someone understand this particular idea?
+
+- For a Transformer, I want to follow the data through the computation and see how a causal mask changes attention weights.
+- For anatomy, I want to rotate a structure, look inside it, and understand where things sit relative to one another.
+- For a mechanical assembly, I want to separate the components and inspect their connections.
+- For historical clothing, I want to understand the overlapping panels, construction, and folds.
+
+Each asks for a different way of showing things.
+
+I also ran into this during iteration. A rotating model still needs a recognizable shape. A garment needs folds that communicate its construction. Choosing the right renderer and source material became part of the teaching workflow.
+
+Learning science helped me think through those choices.
+- Dual coding encouraged me to connect verbal and visual explanations.
+- Spatial and temporal contiguity shaped where explanations appear and how they stay synchronized with changes.
+- Cognitive load shaped what to reveal first and what to leave for later.
+
+The interaction follows a simple learning sequence:
+Predict → try → observe → explain → apply it to a new situation.
+
+Does adding another gear always make the output slower? If a cone’s cross-sectional radius doubles, what happens to its area? Does a rocket lift off whenever its engine produces thrust?
+
+I want learners to make a prediction, change something, and have a result they can reason about.
+
+The current demos explore Transformer attention, chest anatomy, rocket structure and flight, cone cross-sections, a Ming-dynasty robe, and gear ratios. They support Chinese and English and can run offline.
+
+My hope is to make this a tool I can reach for whenever I encounter something I want to understand, and let an AI agent help me build a small, beautiful lesson around it.
+The video shows a few examples.
+
+Try the demos:
+Code and installation:
+
+Thanks to the creators of Anatomy and iso-figure for the work this builds on.
+
+If you try it, I’d love to hear what you’re learning and where the explanation falls short. Stars and contributions are welcome!</blockquote><figcaption>@yiyibuilds · <a href="https://x.com/yiyibuilds/status/2116289366784168399" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 글로만 보면 어려운 개념을 직접 돌려 보고 바꿔 보며 이해하게 해 주는 오픈소스예요. 인공지능 도우미가 2D·3D 화면으로 체험형 설명 자료를 만들어 주고, 예측→실험→설명 순서로 배울 수 있게 도와줘요.</p>
+      <p class="en">깃허브 소개: An agent skill for causal teaching figures through predict, try, and explain. Includes rendering kits, reviewed examples, and browser checks.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>AI 구조를 눈으로 설명할 때</li><li>인체·기계 구조를 돌려 볼 때</li><li>로켓·도형 변화를 실험할 때</li><li>체험형 수업 자료 만들 때</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/ywEdAi/teachable-figures 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/ywEdAi/teachable-figures 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/ywEdAi/teachable-figures.git ~/.claude/skills/teachable-figures</code><button class="copy" type="button" data-copy="git clone https://github.com/ywEdAi/teachable-figures.git ~/.claude/skills/teachable-figures">복사</button></div><div class="code "><code>git clone https://github.com/ywEdAi/teachable-figures.git ~/.codex/skills/teachable-figures</code><button class="copy" type="button" data-copy="git clone https://github.com/ywEdAi/teachable-figures.git ~/.codex/skills/teachable-figures">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/HohwQ0ir430" title="맞혀보고 돌려보는 공부툴 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/ywEdAi/teachable-figures" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/yiyibuilds/status/2116289366784168399" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/HohwQ0ir430" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>명령어 하나로 영상 100개 — hypit 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="잘 터진 영상 하나를 넣으면 AI가 자막, 화면 전환, B롤, 효과 흐름까지 분석해서 비슷한 영상으로 다시 만들어주는 도구예요. 대사 단어 기준으로 편집을 맞춰서 말만 바꿔도 자막과 효과가 같이 따라오고, 템플릿이나 말 설명만으로도 처음부터 짜줄 수 있어요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/hypit-ai/hypit/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="명령어 하나로 영상 100개 — hypit 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="잘 터진 영상 하나를 넣으면 AI가 자막, 화면 전환, B롤, 효과 흐름까지 분석해서 비슷한 영상으로 다시 만들어주는 도구예요. 대사 단어 기준으로 편집을 맞춰서 말만 바꿔도 자막과 효과가 같이 따라오고, 템플릿이나 말 설명만으로도 처음부터 짜줄 수 있어요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/hypit-ai/hypit/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/hypit-ai__hypit.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "hypit", "alternateName": "명령어 하나로 영상 100개", "description": "잘 터진 영상 하나를 넣으면 AI가 자막, 화면 전환, B롤, 효과 흐름까지 분석해서 비슷한 영상으로 다시 만들어주는 도구예요. 대사 단어 기준으로 편집을 맞춰서 말만 바꿔도 자막과 효과가 같이 따라오고, 템플릿이나 말 설명만으로도 처음부터 짜줄 수 있어요.", "codeRepository": "https://github.com/hypit-ai/hypit", "url": "https://concrew-maker.github.io/repoforest/r/hypit-ai/hypit/", "image": "https://concrew-maker.github.io/repoforest/img/hypit-ai__hypit.jpg", "keywords": "영상·음성, 자동화, agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai", "programmingLanguage": "TypeScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › hypit</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">hypit-ai /</p>
+    <h1 class="pg-title">hypit</h1>
+    <p class="pg-ko">명령어 하나로 영상 100개</p>
+    <div class="pg-tags"><span class="tag">영상·음성</span><span class="tag">자동화</span><span class="tag">★ 3.2만</span><span class="tag">TypeScript</span></div>
+    <div class="pg-img"><img src="../../../img/hypit-ai__hypit.jpg" alt="명령어 하나로 영상 100개 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/hypit-ai/hypit">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>터진 영상 하나 넣으면 AI가 통째로 복제해주는구나ㄷㄷ
+
+자막, 화면 전환, B롤, 효과까지
+그 영상 만든 흐름을 그대로 뜯어서 재현해줌
+
+hypit이라는 스킬인데 깃허브 별이 2.8만 개임
+소개 문구부터 &quot;명령어 하나에 변형 100개&quot; 이러고 있음
+
+클로드 코드 같은 AI 에이전트한테
+영상 만드는 언어랑 작업 틀을 쥐여주는 거라고 보면 됨
+
+특이한 게 편집을 초 단위가 아니라
+대사 단어 기준으로 맞춘다는 거
+그래서 대사만 갈아 끼워도 자막·효과가 같이 따라오는 듯
+
+복제만 되는 것도 아님
+템플릿에서 시작해도 되고
+&quot;이런 영상 만들고 싶어&quot; 말로 설명하면 처음부터 짜준다고 함
+
+이렇게 쓰면 됨
+1. 스킬 설치
+npx skills add hypit-ai/hypit -g 한 줄 치면 끝
+
+2. 처음 쓸 때 실행 파일 준비
+에이전트가 필요한 프로그램 있는지 알아서 확인하고
+없으면 준비하는 것까지 도와줌
+
+3. 모델 연결
+공식 추천 서비스(HypiHub)를 써도 되고
+내 API나 로컬 모델도 됨
+서비스 이름이랑 API 문서만 알려주면 연결해준다고
+
+4. 영상 던지기
+참고할 영상 넣으면 그대로 작업 흐름으로 바꿔줌
+
+예시로 올라온 게 웃김
+20초짜리 축구 선수 티어 영상인데
+복제본 3개 중에 나레이터를 바나나 고양이로 바꾼 거,
+순위를 아예 뒤집은 버전까지 있음 ㅋㅋ
+
+돈 얘기도 해야지
+hypit 자체는 무료인데
+에이전트랑 모델 서비스 요금은 따로 나감
+
+근데 생성 모델은 선택이라서
+자막, 모션그래픽, 코드로 그린 화면만으로
+생성 비용 없이 완성본 뽑는 것도 된다고 함
+이게 개쩌는 부분이라고 봄
+
+써먹을 데는 쇼츠·릴스로 부업하는 형들
+잘 된 영상 포맷 하나 잡아서
+주제만 바꿔 계속 찍어내는 쪽이랑 딱 맞음
+(남의 영상 얼굴·대사 그대로 쓰는 건 당연히 조심해야 하고)
+
+직장인이면 회사 홍보 쇼츠나 사내 교육 영상
+매번 외주 맡기던 거 틀 하나로 돌려볼 만함
+
+이러면 앞으로 쇼츠는 누가 먼저 많이 찍어내냐 싸움 되는 거 아님..?</blockquote><figcaption>@dopamine_crypto · <a href="https://x.com/dopamine_crypto/status/2120184710185849257" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 잘 터진 영상 하나를 넣으면 AI가 자막, 화면 전환, B롤, 효과 흐름까지 분석해서 비슷한 영상으로 다시 만들어주는 도구예요. 대사 단어 기준으로 편집을 맞춰서 말만 바꿔도 자막과 효과가 같이 따라오고, 템플릿이나 말 설명만으로도 처음부터 짜줄 수 있어요.</p>
+      <p class="en">깃허브 소개: Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>쇼츠 포맷 잡고 주제만 바꿔 찍기</li><li>회사 홍보 영상 틀 재활용하기</li><li>교육 영상 자막·효과 함께 바꾸기</li><li>참고 영상 넣고 비슷한 흐름 만들기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/hypit-ai/hypit 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/hypit-ai/hypit 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>npx skills add hypit-ai/hypit -g</code><button class="copy" type="button" data-copy="npx skills add hypit-ai/hypit -g">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/Wy3o2Pa6WpI" title="명령어 하나로 영상 100개 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dopamine_crypto/status/2120184710185849257" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/Wy3o2Pa6WpI" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

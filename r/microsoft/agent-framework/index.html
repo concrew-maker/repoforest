@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>멈춘 AI 이어서 돌리는 틀 — agent-framework 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="AI가 일을 하다가 중간에 멈추면 앞선 작업이 날아가는 게 큰 문제예요. 이 도구는 여러 AI를 팀처럼 묶어 움직이고, 중간 저장 뒤 이어서 실행하고, 중요한 단계는 사람이 확인하게 도와줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/microsoft/agent-framework/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="멈춘 AI 이어서 돌리는 틀 — agent-framework 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="AI가 일을 하다가 중간에 멈추면 앞선 작업이 날아가는 게 큰 문제예요. 이 도구는 여러 AI를 팀처럼 묶어 움직이고, 중간 저장 뒤 이어서 실행하고, 중요한 단계는 사람이 확인하게 도와줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/microsoft/agent-framework/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/microsoft__agent-framework.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "agent-framework", "alternateName": "멈춘 AI 이어서 돌리는 틀", "description": "AI가 일을 하다가 중간에 멈추면 앞선 작업이 날아가는 게 큰 문제예요. 이 도구는 여러 AI를 팀처럼 묶어 움직이고, 중간 저장 뒤 이어서 실행하고, 중요한 단계는 사람이 확인하게 도와줘요.", "codeRepository": "https://github.com/microsoft/agent-framework", "url": "https://concrew-maker.github.io/repoforest/r/microsoft/agent-framework/", "image": "https://concrew-maker.github.io/repoforest/img/microsoft__agent-framework.png", "keywords": "AI 에이전트, 개발 도구, agent-framework, agentic-ai, agents, ai, dotnet, multi-agent, orchestration, python", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › agent-framework</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">microsoft /</p>
+    <h1 class="pg-title">agent-framework</h1>
+    <p class="pg-ko">멈춘 AI 이어서 돌리는 틀</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">개발 도구</span><span class="tag">★ 16</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/microsoft__agent-framework.png" alt="멈춘 AI 이어서 돌리는 틀 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/microsoft/agent-framework">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>Agent 写代码已经不稀奇了，真正麻烦的是跑了半小时突然报错，前面的工作全白干。
+
+微软开源的 Agent Framework 已经超过 1.4 万 Star，重点就是解决 Agent 在实际生产环境中的可靠性问题。
+
+几个核心功能：
+
+-多 Agent 编排：支持串行、并行、任务交接和群组协作
+-断点恢复：通过 Checkpoint 保存状态，支持恢复执行
+-人工审批：关键操作暂停，确认后继续
+-可观测性：集成 OpenTelemetry，追踪执行过程和错误
+-多模型支持：兼容 OpenAI、Azure OpenAI 等服务
+
+支持 Python 和 .NET，MIT 开源。
+
+现在 Agent 最大的问题不只是能不能完成任务，而是失败后能不能恢复、出了问题能不能定位。
+
+你用 Agent 开发时，最头疼的是它做错事，还是做到一半突然卡住？
+
+#agent #AI #Microsoft #OpenSource</blockquote><figcaption>@TiagerBao · <a href="https://x.com/TiagerBao/status/2116473163819430294" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> AI가 일을 하다가 중간에 멈추면 앞선 작업이 날아가는 게 큰 문제예요. 이 도구는 여러 AI를 팀처럼 묶어 움직이고, 중간 저장 뒤 이어서 실행하고, 중요한 단계는 사람이 확인하게 도와줘요.</p>
+      <p class="en">깃허브 소개: A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>여러 AI를 순서·병렬로 묶기</li><li>멈춘 작업 저장 후 이어 실행</li><li>중요 작업 전에 사람 승인 받기</li><li>오류 기록 추적으로 원인 찾기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/microsoft/agent-framework 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/microsoft/agent-framework 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>pip install agent-framework</code><button class="copy" type="button" data-copy="pip install agent-framework">복사</button></div><div class="code "><code>npx skills add microsoft/agent-framework --skill agent-framework-builder-python</code><button class="copy" type="button" data-copy="npx skills add microsoft/agent-framework --skill agent-framework-builder-python">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/thXfVmpNrAE" title="멈춘 AI 이어서 돌리는 틀 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/microsoft/agent-framework" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/TiagerBao/status/2116473163819430294" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/thXfVmpNrAE" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

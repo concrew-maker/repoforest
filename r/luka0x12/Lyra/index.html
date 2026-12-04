@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>전기값 1800원 AI 제작기 — Lyra 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="집에 있는 RTX 3060 Ti 그래픽카드 1장으로 대화형 AI를 처음부터 만든 프로젝트예요. 남이 만든 AI를 살짝 고친 게 아니라, 학습 과정부터 채팅 화면까지 전부 직접 짰다는 점이 특히 놀라워요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/luka0x12/Lyra/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="전기값 1800원 AI 제작기 — Lyra 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="집에 있는 RTX 3060 Ti 그래픽카드 1장으로 대화형 AI를 처음부터 만든 프로젝트예요. 남이 만든 AI를 살짝 고친 게 아니라, 학습 과정부터 채팅 화면까지 전부 직접 짰다는 점이 특히 놀라워요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/luka0x12/Lyra/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/luka0x12__lyra.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Lyra", "alternateName": "전기값 1800원 AI 제작기", "description": "집에 있는 RTX 3060 Ti 그래픽카드 1장으로 대화형 AI를 처음부터 만든 프로젝트예요. 남이 만든 AI를 살짝 고친 게 아니라, 학습 과정부터 채팅 화면까지 전부 직접 짰다는 점이 특히 놀라워요.", "codeRepository": "https://github.com/luka0x12/Lyra", "url": "https://concrew-maker.github.io/repoforest/r/luka0x12/Lyra/", "image": "https://concrew-maker.github.io/repoforest/img/luka0x12__lyra.jpg", "keywords": "AI 에이전트, 개발 도구", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › Lyra</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">luka0x12 /</p>
+    <h1 class="pg-title">Lyra</h1>
+    <p class="pg-ko">전기값 1800원 AI 제작기</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">개발 도구</span><span class="tag">★ 504</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/luka0x12__lyra.jpg" alt="전기값 1800원 AI 제작기 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/luka0x12/Lyra">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>セルビアの14歳の少年が、自宅の8GBのRTX 3060 Ti 1枚と、わずか57kWhの電力（電気代約1,800円）だけで、ゼロから対話型AI「Lyra-326M」を作り上げた。
+
+正直、GitHubでこのプロジェクト（luka0x12）を見つけたとき、LLMは莫大な資金と数万枚のGPUを持つ巨大企業にしか作れないという思い込みが一気に覆された。
+
+既存モデルのファインチューニングでも、外部APIのラッパーでもない。Transformerのアーキテクチャ設計からデータローダー、学習モニター、ターミナルのチャット画面に至るまで、すべてを1行目から自分で書き上げ、64億トークンを180時間かけて学習させている。
+
+サーバークラスターもスポンサーもなく、古いコンシューマー向けGPU1枚での挑戦だ。当然ながら開発は失敗の連続だったという。だが彼はそれを隠すどころか、踏んだ9つの致命的なバグを「失敗台帳（Failure Ledger）」としてGitHubに赤裸々に記録している。
+
+学習中にLossが35.2まで跳ね上がり、すべてが崩壊したと絶望したら自作UIの割り算のバグだったこと。
+再開コマンドを叩いたら2万ステップ前に巻き戻り、10時間分の計算が一瞬で消えたこと。
+15億トークン時点では「酔っ払い状態」になり、流暢な文法で「フランスの首都はルクセンブルクだ」と堂々と答えたこと。
+
+それでも彼は投げ出さず、8GBという極限の制約の中でメモリ衝突や学習ループを一つずつ潰し切り、筋の通った受け答えができるモデルを完成させた。さらに驚くべきことに、全コードをApache-2.0で公開しただけでなく、自分で作った1,000件の人格データセットまで著作権を放棄（CC0）して誰でも使えるようにしている。
+
+LLMの学習に興味がある方は、ぜひ彼のリポジトリにスターをつけてみてほしい。プロジェクトのリンクはこちら👇。
+
+AIの本来の意義は、まさにここにあるのだと思う。知性を一部企業の特権として独占させるのではなく、たった1枚の古いグラボからでも万人の手に解放することだ。</blockquote><figcaption>@kalipusitkk · <a href="https://x.com/kalipusitkk/status/2128458937691496500" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 집에 있는 RTX 3060 Ti 그래픽카드 1장으로 대화형 AI를 처음부터 만든 프로젝트예요. 남이 만든 AI를 살짝 고친 게 아니라, 학습 과정부터 채팅 화면까지 전부 직접 짰다는 점이 특히 놀라워요.</p>
+      <p class="en">깃허브 소개: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>AI를 처음부터 학습하는 흐름 보기</li><li>적은 장비로 모델 만드는 법 참고</li><li>대화형 AI 튜닝 과정 살펴보기</li><li>터미널 채팅 화면 구현 참고</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/luka0x12/Lyra 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/luka0x12/Lyra 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://huggingface.co/luka0x12/Lyra-326M-Instruct</code><button class="copy" type="button" data-copy="git clone https://huggingface.co/luka0x12/Lyra-326M-Instruct">복사</button></div><div class="code "><code>pip install torch sentencepiece safetensors numpy</code><button class="copy" type="button" data-copy="pip install torch sentencepiece safetensors numpy">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/luka0x12/Lyra" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/kalipusitkk/status/2128458937691496500" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

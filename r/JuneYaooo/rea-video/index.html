@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>8컷 영상을 3번에 복제 — rea-video 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="이건 대박 영상이 어떻게 만들어졌는지 장면마다 거꾸로 뜯어보는 도구예요. 실사로 찍은 건지, AI로 만든 건지, 코드로 만든 건지 구분해 주고 그대로 다시 만드는 방법까지 알려줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/JuneYaooo/rea-video/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="8컷 영상을 3번에 복제 — rea-video 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="이건 대박 영상이 어떻게 만들어졌는지 장면마다 거꾸로 뜯어보는 도구예요. 실사로 찍은 건지, AI로 만든 건지, 코드로 만든 건지 구분해 주고 그대로 다시 만드는 방법까지 알려줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/JuneYaooo/rea-video/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/juneyaooo__rea-video.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "rea-video", "alternateName": "8컷 영상을 3번에 복제", "description": "이건 대박 영상이 어떻게 만들어졌는지 장면마다 거꾸로 뜯어보는 도구예요. 실사로 찍은 건지, AI로 만든 건지, 코드로 만든 건지 구분해 주고 그대로 다시 만드는 방법까지 알려줘요.", "codeRepository": "https://github.com/JuneYaooo/rea-video", "url": "https://concrew-maker.github.io/repoforest/r/JuneYaooo/rea-video/", "image": "https://concrew-maker.github.io/repoforest/img/juneyaooo__rea-video.png", "keywords": "영상·음성, AI 에이전트, agent-skills, ai-video, aigc-detection, claude-code, codex, douyin, ffmpeg, prompt-engineering", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › rea-video</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">JuneYaooo /</p>
+    <h1 class="pg-title">rea-video</h1>
+    <p class="pg-ko">8컷 영상을 3번에 복제</p>
+    <div class="pg-tags"><span class="tag">영상·음성</span><span class="tag">AI 에이전트</span><span class="tag">★ 1.5만</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/juneyaooo__rea-video.png" alt="8컷 영상을 3번에 복제 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/JuneYaooo/rea-video">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>刷到一条爆款视频想做同款，第一个问题其实是：它是实拍的、AI 生成的，还是代码做出来的？判断错了，钱就花错地方！！
+rea-video 是给 Claude Code、Codex 这类 agent 用的视频逆向工具，逐个镜头拆出画面、花字、剪辑和声音是怎么做的，再给你复刻方案。
+
+哪类账号、什么痛点、用哪个功能解决：
+· AI 视频号、AI 短剧号：痛点是不知道对标视频用了几次生成、哪个模型，只能一镜一镜盲跑。它会判断每个镜头是不是 AI，反推提示词，再合并成几次生成。README 的例子：一条换了产品重做的 AI 版 TikTok，8 个镜头可以合并成 3 次生成
+· 真人口播、带货、探店号：痛点是看不出对标几个机位、怎么打的光。它拆出拍摄场次、机位、景别、运镜、布光（12 种方案，附器材）和调色
+· 做产品宣传片、科普动画的：痛点是以为一定要买视频模型额度。README 的例子：一条 70 秒的宣传片 83% 是代码动效，写一个 Remotion 工程就能做，不需要视频模型
+· 接视频定制单的：报价前先拆一遍，哪些要实拍、哪些用 AI、哪些写代码，成本心里有数。还能导出 SRT/ASS 字幕，标出配乐 BPM 和音效落点
+
+上手：在 Claude Code 或 Codex 里说一句
+安装 ，然后拆解这条视频：/path/to/video.mp4
+电脑上要有 ffmpeg 和 Python 3.10 以上。只用本地工具是离线、免费的；配一个能看视频的模型（Gemini、豆包都行）会更准，按各家用量计费。
+
+注意：
+· README 里的准确率是作者自己的测试集（调参 15 条、留出 16 条、公众号转码 10 条）：原始文件只用工具 98% 以上，平台下载的压缩视频只用工具是 88.6%，配上看图模型才回到 99% 以上。换成你的视频不一定一样
+· 作者写明：它是用来学结构和做法的，别直接搬运别人的画面、音乐、角色和肖像，投放要遵守平台的 AI 内容标识规则
+
+项目地址：
+代码公开、免费可用，但仓库没有放开源许可证。按惯例，没有许可证就是作者保留所有权利，自己学习研究没问题，商用前最好先联系作者拿授权。
+
+#AIvideo #ClaudeCode #Codex #ContentCreator</blockquote><figcaption>@ganfanren_ai · <a href="https://x.com/ganfanren_ai/status/2117595672497291411" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 이건 대박 영상이 어떻게 만들어졌는지 장면마다 거꾸로 뜯어보는 도구예요. 실사로 찍은 건지, AI로 만든 건지, 코드로 만든 건지 구분해 주고 그대로 다시 만드는 방법까지 알려줘요.</p>
+      <p class="en">깃허브 소개: 逆向一切视频：实拍口播、桌拍、AI 视频、3D、代码动效、混剪，逐镜拆出画面、花字、剪辑和声音是怎么做的，并给出复刻方案。Reverse-engineer any video, shot by shot.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>대박 숏폼의 제작 방식 구분</li><li>AI 영상 생성 횟수와 프롬프트 추정</li><li>실사 영상의 구도·조명 분석</li><li>자막·음악·효과음 포인트 정리</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/JuneYaooo/rea-video 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/JuneYaooo/rea-video 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/JuneYaooo/rea-video</code><button class="copy" type="button" data-copy="git clone https://github.com/JuneYaooo/rea-video">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/ganfanren_ai/status/2117595672497291411" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

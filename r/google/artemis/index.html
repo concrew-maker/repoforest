@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>앱 검사 99% 맡기는 구글툴 — artemis 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="구글 아르테미스는 말을 알아듣고 안드로이드 폰을 사람처럼 직접 움직여 주는 자동화 도구예요. 앱을 켜는 정도가 아니라 여러 단계 작업을 끝까지 돌려주고, 중간 기록도 남겨서 어디서 꼬였는지 찾기 쉬워요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/google/artemis/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="앱 검사 99% 맡기는 구글툴 — artemis 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="구글 아르테미스는 말을 알아듣고 안드로이드 폰을 사람처럼 직접 움직여 주는 자동화 도구예요. 앱을 켜는 정도가 아니라 여러 단계 작업을 끝까지 돌려주고, 중간 기록도 남겨서 어디서 꼬였는지 찾기 쉬워요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/google/artemis/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/google__artemis.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "artemis", "alternateName": "앱 검사 99% 맡기는 구글툴", "description": "구글 아르테미스는 말을 알아듣고 안드로이드 폰을 사람처럼 직접 움직여 주는 자동화 도구예요. 앱을 켜는 정도가 아니라 여러 단계 작업을 끝까지 돌려주고, 중간 기록도 남겨서 어디서 꼬였는지 찾기 쉬워요.", "codeRepository": "https://github.com/google/artemis", "url": "https://concrew-maker.github.io/repoforest/r/google/artemis/", "image": "https://concrew-maker.github.io/repoforest/img/google__artemis.jpg", "keywords": "자동화, 개발 도구, ai-agents, android, google, test-automation, testing", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › artemis</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">google /</p>
+    <h1 class="pg-title">artemis</h1>
+    <p class="pg-ko">앱 검사 99% 맡기는 구글툴</p>
+    <div class="pg-tags"><span class="tag">자동화</span><span class="tag">개발 도구</span><span class="tag">★ 1.8만</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/google__artemis.jpg" alt="앱 검사 99% 맡기는 구글툴 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/google/artemis">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>내가 앱 QA 담당이면 99% 찍은 구글 아르테미스부터 깔듯
+
+말로 &quot;이거 해줘&quot; 하면 안드로이드 폰 작업을
+처음부터 끝까지 알아서 돌려주는 도구임
+
+만든 곳이 구글이고 깃허브 별 1.7만 개
+안드로이드 자동화 시험인 AndroidWorld 벤치마크에서
+성공률 99% 넘겼다고 써둠 ㄷㄷ
+
+이름은 ARTEMIS
+설명을 쉬운 말로 풀면 대충 이럼
+
+우리말로 지시를 던지면
+그걸 실제 폰에서 돌아가는 자동화로 바꿔줌
+
+앱 하나 켜고 끝나는 수준이 아니라
+여러 단계로 이어지는 작업 흐름을
+처음부터 끝까지 통째로 자동화한다는 거
+
+돌리는 동안 로그도 같이 남겨줌
+이게 은근 중요한게
+중간에 멈추면 어디서 꼬였는지 바로 볼 수 있으니까
+
+그리고 클로드 코드에 바로 붙음
+코덱스, 안티그래비티 같은 AI 코딩 도구랑도
+매끄럽게 연결된다고 함
+
+그러니까 클로드한테 앱 코드 짜게 하고
+그 앱이 폰에서 진짜 돌아가는지까지
+한 흐름 안에서 시킬 수 있는 그림임
+
+설명 첫 줄부터 &#x27;믿을 수 있는&#x27; 자동화라는 말을
+굳이 박아둔 것도
+99%라는 숫자에 자신 있어서인듯
+
+써먹을 데는 앱 만들어서 굴리는 부업러,
+바이브코딩으로 앱 하나 찍어보는 형들
+
+업데이트할 때마다 버튼 하나하나 눌러보던
+그 지겨운 확인 작업을 말로 넘길 수 있으면
+퇴근 후 시간이 꽤 남을듯
+
+(QA 하는 형들 입장에선 좀 무서운 숫자이긴 함..)
+
+구글이 99% 들고 나온 거면 깔아볼 가치는 충분함.</blockquote><figcaption>@dopamine_crypto · <a href="https://x.com/dopamine_crypto/status/2122359049274683638" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 구글 아르테미스는 말을 알아듣고 안드로이드 폰을 사람처럼 직접 움직여 주는 자동화 도구예요. 앱을 켜는 정도가 아니라 여러 단계 작업을 끝까지 돌려주고, 중간 기록도 남겨서 어디서 꼬였는지 찾기 쉬워요.</p>
+      <p class="en">깃허브 소개: ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>업데이트 뒤 버튼 점검 자동화</li><li>앱 실행부터 끝 테스트 맡기기</li><li>여러 앱 오가는 작업 한 번에</li><li>클로드 코드와 폰 테스트 연결</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/google/artemis 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/google/artemis 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/google/artemis.git &amp;&amp; cd artemis</code><button class="copy" type="button" data-copy="git clone https://github.com/google/artemis.git &amp;&amp; cd artemis">복사</button></div><div class="code "><code>git clone https://github.com/google/artemis.git</code><button class="copy" type="button" data-copy="git clone https://github.com/google/artemis.git">복사</button></div><div class="code "><code>uv add &quot;artemis-client @ git+https://github.com/google/artemis.git#subdirectory=packages/artemis-client&quot;</code><button class="copy" type="button" data-copy="uv add &quot;artemis-client @ git+https://github.com/google/artemis.git#subdirectory=packages/artemis-client&quot;">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/Tj4kj7fB_0k" title="앱 검사 99% 맡기는 구글툴 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/google/artemis" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dopamine_crypto/status/2122359049274683638" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/Tj4kj7fB_0k" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

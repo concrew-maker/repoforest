@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>잡문서 정리해주는 추출기 — langextract 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="흩어진 글에서 필요한 정보만 뽑아 표처럼 정리해주는 파이썬 도구예요. 그냥 뽑는 데서 끝나는 게 아니라, 어느 원문에서 나온 정보인지 출처 연결까지 같이 남겨줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/google/langextract/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="잡문서 정리해주는 추출기 — langextract 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="흩어진 글에서 필요한 정보만 뽑아 표처럼 정리해주는 파이썬 도구예요. 그냥 뽑는 데서 끝나는 게 아니라, 어느 원문에서 나온 정보인지 출처 연결까지 같이 남겨줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/google/langextract/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/google__langextract.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "langextract", "alternateName": "잡문서 정리해주는 추출기", "description": "흩어진 글에서 필요한 정보만 뽑아 표처럼 정리해주는 파이썬 도구예요. 그냥 뽑는 데서 끝나는 게 아니라, 어느 원문에서 나온 정보인지 출처 연결까지 같이 남겨줘요.", "codeRepository": "https://github.com/google/langextract", "url": "https://concrew-maker.github.io/repoforest/r/google/langextract/", "image": "https://concrew-maker.github.io/repoforest/img/google__langextract.png", "keywords": "자동화, 개발 도구, gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro, information-extration, large-language-models, llm", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › langextract</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">google /</p>
+    <h1 class="pg-title">langextract</h1>
+    <p class="pg-ko">잡문서 정리해주는 추출기</p>
+    <div class="pg-tags"><span class="tag">자동화</span><span class="tag">개발 도구</span><span class="tag">★ 3.9만</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/google__langextract.png" alt="잡문서 정리해주는 추출기 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/google/langextract">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>离谱到家了，谷歌这是打算把整个软件工程部门直接开源白送吗？
+
+近 20 个官方和工程师亲手攒的核心仓库，总 Star 直接飙破 54 万
+很多人还在把 Gemini 当网页聊天框用，配齐这套军火库直接就能单人成军
+
+按实际开发场景重新理了一遍，用得上哪个直接拿：
+
+【一、写代码、做前端、接云服务】
+
+agent-skills（12.2 万 Star）
+Addy Osmani 维护的工程技能集，覆盖从需求拆解、架构设计到代码审查的完整研发流
+
+stitch-skills（1.5 万 Star）
+搭配 Google Stitch MCP 使用，重点拉高前端页面和 UI 的视觉完成度
+
+google/skills（2.5 万 Star）
+让 AI 熟悉 Google Cloud 和 Firebase 操作的官方技能包
+
+genkit（6700 Star）
+谷歌内部自研的跨语言 AI 开发框架，JS、Python、Go、Dart 都能写
+
+【二、搭 Agent、多机协同、上生产】
+
+adk-python（2.2 万 Star）
+Python 版 Agent 开发套件，工具调用、流程编排和效果评测都在里面
+
+adk-recipes（1.1 万 Star）
+基于 ADK 写好的实战模板库，懒得从零搭直接改改就能跑
+
+agents-cli（6500 Star）
+偏生产环境的命令行工具，可配合 Claude Code、Codex、Antigravity 做云端部署和评估
+
+agent-starter-pack（6600 Star）
+带 CI/CD 和可观测性的脚手架（功能已合并进 agents-cli，新项目直接用上面那个）
+
+ax（1.5 万 Star）
+专门处理多 Agent 之间的任务拆分与调度执行
+
+elephant-goldfish-model（2.4 万 Star）
+双角色对抗思路：一个保留全局记忆出方案，另一个无上下文专门挑毛病
+
+【三、终端入口 &amp; 官方基础】
+
+gemini-cli（10.9 万 Star）
+偏团队和企业场景的官方终端工具（个人日常写代码用 Antigravity CLI 会更轻便）
+
+gemini-api-cli（4700 Star）
+实验性质的 CLI，方便在命令行里直接跑多模态调用
+
+cookbook（1.8 万 Star）
+官方代码范例库，查接口写法直接翻这里
+
+gemini-skills（5000 Star）
+专门用来兜底接口调用，减少模型调 API 时的低级报错
+
+【四、浏览器调试、数据库、文本提取与安全】
+
+chrome-devtools-mcp（6 万 Star）
+接管浏览器调试，查报错、看性能、跑前端测试都可以交给 AI 自己来
+
+mcp-toolbox（1.7 万 Star）
+给 AI 开放数据库读写能力
+
+langextract（3.9 万 Star）
+把非结构化的杂乱文本洗成规范数据，同时保留原文出处映射
+
+mantis（2900 Star）
+自动化安全工具，负责扫代码漏洞、复现验证并生成修复方案
+
+没必要全装，看自己平时写前端、搭 Agent 还是搞自动化，挑两三个塞进工作流里就够用了。</blockquote><figcaption>@jackluos3lpo · <a href="https://x.com/jackluos3lpo/status/2128044576112038355" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 흩어진 글에서 필요한 정보만 뽑아 표처럼 정리해주는 파이썬 도구예요. 그냥 뽑는 데서 끝나는 게 아니라, 어느 원문에서 나온 정보인지 출처 연결까지 같이 남겨줘요.</p>
+      <p class="en">깃허브 소개: A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>리뷰·문의글에서 핵심 정보 추출</li><li>보고서·기사에서 항목별 정리</li><li>원문 출처 남기는 데이터 정제</li><li>텍스트 추출 결과를 화면으로 확인</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/google/langextract 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/google/langextract 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/google/langextract</code><button class="copy" type="button" data-copy="git clone https://github.com/google/langextract">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/google/langextract" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/jackluos3lpo/status/2128044576112038355" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>별 5만 숙제 봐주는 AI — DeepTutor 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="내 교과서, 강의 자료, 개인 노트를 넣으면 그 자료 기준으로 가르쳐 주는 AI 개인 선생님이에요. 문제 풀이부터 시험지 만들기, 조사, 그림 설명까지 한곳에서 하고, 학습 기록과 틀린 문제도 오래 기억해요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/HKUDS/DeepTutor/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="별 5만 숙제 봐주는 AI — DeepTutor 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="내 교과서, 강의 자료, 개인 노트를 넣으면 그 자료 기준으로 가르쳐 주는 AI 개인 선생님이에요. 문제 풀이부터 시험지 만들기, 조사, 그림 설명까지 한곳에서 하고, 학습 기록과 틀린 문제도 오래 기억해요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/HKUDS/DeepTutor/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/hkuds__deeptutor.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "DeepTutor", "alternateName": "별 5만 숙제 봐주는 AI", "description": "내 교과서, 강의 자료, 개인 노트를 넣으면 그 자료 기준으로 가르쳐 주는 AI 개인 선생님이에요. 문제 풀이부터 시험지 만들기, 조사, 그림 설명까지 한곳에서 하고, 학습 기록과 틀린 문제도 오래 기억해요.", "codeRepository": "https://github.com/HKUDS/DeepTutor", "url": "https://concrew-maker.github.io/repoforest/r/HKUDS/DeepTutor/", "image": "https://concrew-maker.github.io/repoforest/img/hkuds__deeptutor.jpg", "keywords": "공부·글쓰기, AI 에이전트, ai-agents, ai-tutor, clawbot, cli-tool, deepresearch, interactive-learning, learning, multi-agent-systems", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › DeepTutor</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">HKUDS /</p>
+    <h1 class="pg-title">DeepTutor</h1>
+    <p class="pg-ko">별 5만 숙제 봐주는 AI</p>
+    <div class="pg-tags"><span class="tag">공부·글쓰기</span><span class="tag">AI 에이전트</span><span class="tag">★ 6.5만</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/hkuds__deeptutor.jpg" alt="별 5만 숙제 봐주는 AI 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/HKUDS/DeepTutor">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>我靠！做 AI 教育创业的朋友，真的要捏把汗了！
+昨天分享了清华狂揽 4.2 万 Star 的 OpenMAIC，今天又来一个更猛的王炸。
+
+🔥 「香港大学数据智能实验室」开源了全能 AI 私教：DeepTutor。
+目前 GitHub 已经突破 5 万+ Star！
+
+它的初衷是做陪伴学生长期学习的 AI 伙伴，实现教育的「千人千面」。
+意外的是，除了大学生，它正疯狂涌入 K12 家庭！
+
+让 AI 代替家长全自动辅导作业，不仅解放双手，连亲子关系都跟着改善了
+
+👇 它凭什么这么火？
+
+你可以把课本、讲义、私人笔记全部丢给它，它会完全围绕你的专属资料上课。
+
+🔹 讲题辅导
+🔹 出测试卷
+🔹 做深度研究
+🔹 画可视化图表
+
+所有操作，全在一个沉浸式工作区里一站式搞定！
+
+⚡ 最狠的杀手锏：它有「长期记忆」
+
+不管怎么新建窗口，学习进度和历史错题都能无缝接上！更硬核的是它一目了然的【三层记忆结构】：
+
+1️⃣ 原始记录：完整保留说的每句话
+2️⃣ 场景要点：提炼每个知识点的核心
+3️⃣ 整体画像：为你量身定制的能力评估
+
+所有记忆都能随时打开查看，还能手动修改调优。
+
+📌 开源地址，老师、家长、还有学生们赶紧码住：</blockquote><figcaption>@jinglian · <a href="https://x.com/jinglian/status/2116394290855411797" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 내 교과서, 강의 자료, 개인 노트를 넣으면 그 자료 기준으로 가르쳐 주는 AI 개인 선생님이에요. 문제 풀이부터 시험지 만들기, 조사, 그림 설명까지 한곳에서 하고, 학습 기록과 틀린 문제도 오래 기억해요.</p>
+      <p class="en">깃허브 소개: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>교과서 넣고 맞춤 풀이 받기</li><li>숙제 보조와 오답 이어서 관리</li><li>내 자료로 시험지 만들어 보기</li><li>조사 내용과 그래프 함께 정리</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/HKUDS/DeepTutor 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/HKUDS/DeepTutor 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/HKUDS/DeepTutor</code><button class="copy" type="button" data-copy="git clone https://github.com/HKUDS/DeepTutor">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/Qz6P7Ito_sk" title="별 5만 숙제 봐주는 AI 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/HKUDS/DeepTutor" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/jinglian/status/2116394290855411797" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/Qz6P7Ito_sk" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

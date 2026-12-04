@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>링크만 넣고 팟캐스트까지 — notebooklm-py 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="구글 노트북LM을 클로드 같은 AI 도구에서 명령어로 다루게 해주는 오픈소스예요. 링크나 PDF를 한꺼번에 넣으면 팟캐스트, 슬라이드, 마인드맵 같은 결과물을 만들고 파일로 내려받기까지 해줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/teng-lin/notebooklm-py/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="링크만 넣고 팟캐스트까지 — notebooklm-py 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="구글 노트북LM을 클로드 같은 AI 도구에서 명령어로 다루게 해주는 오픈소스예요. 링크나 PDF를 한꺼번에 넣으면 팟캐스트, 슬라이드, 마인드맵 같은 결과물을 만들고 파일로 내려받기까지 해줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/teng-lin/notebooklm-py/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/teng-lin__notebooklm-py.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "notebooklm-py", "alternateName": "링크만 넣고 팟캐스트까지", "description": "구글 노트북LM을 클로드 같은 AI 도구에서 명령어로 다루게 해주는 오픈소스예요. 링크나 PDF를 한꺼번에 넣으면 팟캐스트, 슬라이드, 마인드맵 같은 결과물을 만들고 파일로 내려받기까지 해줘요.", "codeRepository": "https://github.com/teng-lin/notebooklm-py", "url": "https://concrew-maker.github.io/repoforest/r/teng-lin/notebooklm-py/", "image": "https://concrew-maker.github.io/repoforest/img/teng-lin__notebooklm-py.jpg", "keywords": "클로드 스킬, 공부·글쓰기, agentic-skill, claude-skills, gemini-notebook, gemini-notebook-api, gemini-notebook-skill, google-notebooklm, notebooklm, notebooklm-api", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › notebooklm-py</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">teng-lin /</p>
+    <h1 class="pg-title">notebooklm-py</h1>
+    <p class="pg-ko">링크만 넣고 팟캐스트까지</p>
+    <div class="pg-tags"><span class="tag">클로드 스킬</span><span class="tag">공부·글쓰기</span><span class="tag">★ 2만</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/teng-lin__notebooklm-py.jpg" alt="링크만 넣고 팟캐스트까지 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/teng-lin/notebooklm-py">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>자료조사 담당이면 나는 무조건 노트북LM을 클로드에 붙임
+
+링크랑 PDF 몰아넣으면
+팟캐스트, 슬라이드, 마인드맵까지 뽑고 파일로 한 번에 내려받는 스킬임
+
+이름은 notebooklm-py
+깃허브 별 2.0만 개
+
+구글 노트북LM을 클로드 코드 같은 AI 도구에서
+명령어로 부릴 수 있게 해주는 거
+참고로 노트북LM은 올해 7월에 이름이 Gemini Notebook으로 바뀜
+링크는 알아서 넘어가고 이 스킬도 그대로 돌아간다고 함
+
+할 수 있는 거 대충 보면,
+
+URL, PDF, 유튜브, 구글 드라이브 자료를 한꺼번에 집어넣기
+웹·드라이브 검색 돌려서 나온 자료 자동으로 추가하기
+
+결과물 종류가 꽤 많음
+음성 요약(팟캐스트), 영상, 슬라이드, 퀴즈, 플래시카드
+인포그래픽, 데이터 표, 마인드맵, 학습 가이드까지
+
+만든 건 MP3, MP4, PDF, PNG, CSV, 마크다운 같은 파일로 받거나
+구글 문서·시트로 바로 내보낼 수 있음
+
+제일 눈에 띄는 건
+웹 화면에서는 안 해주는 걸 해준다는 거
+결과물 일괄 다운로드나 퀴즈·플래시카드 내보내기 같은 거 ㄷㄷ
+
+이렇게 쓰면 됨
+1. 파이썬 패키지 notebooklm-py 받기
+PyPI에 같은 이름으로 올라와 있음
+
+2. 터미널에 notebooklm skill install
+클로드 코드 스킬 폴더에 등록해줌
+
+3. 아니면 npx skills add로 찾아서 깔아도 됨
+
+대신 주의할 점도 확실함
+구글 공식이 아니라 커뮤니티가 만든 거고
+공개 안 된 구글 API를 쓰는 방식이라 언제든 막힐 수 있다고 README에 박혀 있음
+많이 돌리면 속도 제한도 걸리고
+그래서 회사 핵심 업무보다는 개인 작업이나 시험용이 맞다고 함
+
+써먹을 데는 많음
+매주 업계 기사 모아서 정리하는 직장인이나
+유튜브 몇 개 보고 블로그·뉴스레터 쓰는 부업러면
+자료 넣고 결과물 뽑는 반복 작업이 확 줄어들듯
+
+주간 리서치 맡는 형들은 이번 주 기사 링크 5개 넣고 음성 요약 하나 뽑는 것부터 해보셈</blockquote><figcaption>@dopamine_crypto · <a href="https://x.com/dopamine_crypto/status/2116073871741014170" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 구글 노트북LM을 클로드 같은 AI 도구에서 명령어로 다루게 해주는 오픈소스예요. 링크나 PDF를 한꺼번에 넣으면 팟캐스트, 슬라이드, 마인드맵 같은 결과물을 만들고 파일로 내려받기까지 해줘요.</p>
+      <p class="en">깃허브 소개: Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook&#x27;s features—including capabilities the web UI doesn&#x27;t expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>기사 링크 모아 주간 요약 만들기</li><li>PDF 넣고 슬라이드 초안 뽑기</li><li>유튜브 자료로 퀴즈 제작하기</li><li>마인드맵·플래시카드 저장</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/teng-lin/notebooklm-py 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/teng-lin/notebooklm-py 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>pip install &quot;notebooklm-py[android,browser]&quot;</code><button class="copy" type="button" data-copy="pip install &quot;notebooklm-py[android,browser]&quot;">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/xCcgRz1xC2w" title="링크만 넣고 팟캐스트까지 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/teng-lin/notebooklm-py" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dopamine_crypto/status/2116073871741014170" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/xCcgRz1xC2w" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

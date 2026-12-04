@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>13시점 캐릭터 시트 뚝딱 — H3-Character-Sheet-Designer 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="캐릭터 그림 1장으로 앞·옆·뒷모습 같은 설정 그림을 한 번에 만드는 도구예요. 얼굴은 그대로 두고 옷만 바꾸거나, 상반신 그림에 신발 같은 빠진 부분을 채워 넣는 식으로도 쓸 수 있어요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/ukr8b3g-cmyk/H3-Character-Sheet-Designer/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="13시점 캐릭터 시트 뚝딱 — H3-Character-Sheet-Designer 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="캐릭터 그림 1장으로 앞·옆·뒷모습 같은 설정 그림을 한 번에 만드는 도구예요. 얼굴은 그대로 두고 옷만 바꾸거나, 상반신 그림에 신발 같은 빠진 부분을 채워 넣는 식으로도 쓸 수 있어요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/ukr8b3g-cmyk/H3-Character-Sheet-Designer/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/ukr8b3g-cmyk__h3-character-sheet-designer.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "H3-Character-Sheet-Designer", "alternateName": "13시점 캐릭터 시트 뚝딱", "description": "캐릭터 그림 1장으로 앞·옆·뒷모습 같은 설정 그림을 한 번에 만드는 도구예요. 얼굴은 그대로 두고 옷만 바꾸거나, 상반신 그림에 신발 같은 빠진 부분을 채워 넣는 식으로도 쓸 수 있어요.", "codeRepository": "https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer", "url": "https://concrew-maker.github.io/repoforest/r/ukr8b3g-cmyk/H3-Character-Sheet-Designer/", "image": "https://concrew-maker.github.io/repoforest/img/ukr8b3g-cmyk__h3-character-sheet-designer.png", "keywords": "디자인·웹, 영상·음성", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › H3-Character-Sheet-Designer</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">ukr8b3g-cmyk /</p>
+    <h1 class="pg-title">H3-Character-Sheet-Designer</h1>
+    <p class="pg-ko">13시점 캐릭터 시트 뚝딱</p>
+    <div class="pg-tags"><span class="tag">디자인·웹</span><span class="tag">영상·음성</span><span class="tag">★ 610</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/ukr8b3g-cmyk__h3-character-sheet-designer.png" alt="13시점 캐릭터 시트 뚝딱 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/ukr8b3g-cmyk/H3-Character-Sheet-Designer">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>神医啊，做 AI 短剧最头疼的角色三视图和换装一致性，居然被一个 ComfyUI 节点这么丝滑地解决了？？？
+
+刚刚扒了下源码，思路太巧妙了——不训 LoRA、不装额外依赖，直接调 MiniMax H3 原生多图参考跑 5 帧，取第 1 帧当高清设定图
+
+1张角色主图 + 3张部位参考图 + 8个身体部位独立微调 + 最多13个视角同屏直出
+
+想锁死五官只换外套，或者半身图补全身鞋履，直接分槽位喂图写句短英文就行😅
+
+实测两个避坑点：
+1、Layout 白模引导默认关掉（OFF），不然容易把身材比例带偏
+2、日常选 5~7 个核心视角最稳，13 视角全开偶尔会漏特写框
+
+做 AI 影视、漫剧、3D 建模的，这个节点必装：</blockquote><figcaption>@servasyy_ai · <a href="https://x.com/servasyy_ai/status/2116512098914361405" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 캐릭터 그림 1장으로 앞·옆·뒷모습 같은 설정 그림을 한 번에 만드는 도구예요. 얼굴은 그대로 두고 옷만 바꾸거나, 상반신 그림에 신발 같은 빠진 부분을 채워 넣는 식으로도 쓸 수 있어요.</p>
+      
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>캐릭터 3면도 한 번에 만들기</li><li>얼굴 고정하고 의상만 바꾸기</li><li>상반신 그림을 전신으로 보완</li><li>영상·만화용 시점별 설정 통일</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer.git</code><button class="copy" type="button" data-copy="git clone https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer.git">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/P05goT5b_D0" title="13시점 캐릭터 시트 뚝딱 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/servasyy_ai/status/2116512098914361405" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/P05goT5b_D0" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

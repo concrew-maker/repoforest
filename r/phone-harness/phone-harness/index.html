@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>설치 없이 폰 대신 눌러줘요 — phone-harness 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="AI 도우미가 내 진짜 휴대폰 화면을 대신 눌러주고, 밀고, 글자까지 입력해 주는 도구예요. 휴대폰에 이것저것 깔지 않아도 연결해서 쓸 수 있고, 화면의 글자도 읽어올 수 있어요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/phone-harness/phone-harness/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="설치 없이 폰 대신 눌러줘요 — phone-harness 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="AI 도우미가 내 진짜 휴대폰 화면을 대신 눌러주고, 밀고, 글자까지 입력해 주는 도구예요. 휴대폰에 이것저것 깔지 않아도 연결해서 쓸 수 있고, 화면의 글자도 읽어올 수 있어요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/phone-harness/phone-harness/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/phone-harness__phone-harness.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "phone-harness", "alternateName": "설치 없이 폰 대신 눌러줘요", "description": "AI 도우미가 내 진짜 휴대폰 화면을 대신 눌러주고, 밀고, 글자까지 입력해 주는 도구예요. 휴대폰에 이것저것 깔지 않아도 연결해서 쓸 수 있고, 화면의 글자도 읽어올 수 있어요.", "codeRepository": "https://github.com/phone-harness/phone-harness", "url": "https://concrew-maker.github.io/repoforest/r/phone-harness/phone-harness/", "image": "https://concrew-maker.github.io/repoforest/img/phone-harness__phone-harness.png", "keywords": "AI 에이전트, 자동화, agent, ai, automation, developer-tools, mobile-ai, mobile-development", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › phone-harness</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">phone-harness /</p>
+    <h1 class="pg-title">phone-harness</h1>
+    <p class="pg-ko">설치 없이 폰 대신 눌러줘요</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">자동화</span><span class="tag">★ 6,697</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/phone-harness__phone-harness.png" alt="설치 없이 폰 대신 눌러줘요 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/phone-harness/phone-harness">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>以前想让 AI 帮你操作手机，不是要越狱，就是要在手机里装一堆东西。现在不用在手机上装任何东西，助手就能直接替你滑、点、打字。
+
+它叫 Phone Harness，开源不到四个月，GitHub 已经 6600 多星。
+
+说白了，就是让 Claude Code、Codex 这类助手用上你自己的真机。它能在屏幕上滑、点、打字，还能把屏幕上的字读出来。
+
+它能帮你做这些：
+
+用自己的手机直接干活：iPhone 连上电脑自带的手机镜像就能用，安卓手机在 Windows、Mac、Linux 上都能接。
+
+把重复操作交给助手：打开备忘录写一句、把某个 App 的流程走一遍、把屏幕上的内容读回来，这些它都能做。官方演示里，助手能在真正的 iPhone 上把叫车流程点完。
+
+没有真机在手也能先试：可以用他们提供的云端手机，浏览器里看着屏幕，助手在那边替你点。
+
+以后要测 App，或跑手机上那些重复操作，不用再自己盯着屏幕一点点点，把真机连上就能做完。</blockquote><figcaption>@dapeng667 · <a href="https://x.com/dapeng667/status/2128318356449092085" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> AI 도우미가 내 진짜 휴대폰 화면을 대신 눌러주고, 밀고, 글자까지 입력해 주는 도구예요. 휴대폰에 이것저것 깔지 않아도 연결해서 쓸 수 있고, 화면의 글자도 읽어올 수 있어요.</p>
+      <p class="en">깃허브 소개: let your agent control your phone</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>메모 앱 열고 문장 대신 입력</li><li>반복되는 앱 실행 순서 맡기기</li><li>휴대폰 화면 글자 읽어오기</li><li>클라우드 폰으로 미리 테스트</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/phone-harness/phone-harness 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/phone-harness/phone-harness 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/phone-harness/phone-harness</code><button class="copy" type="button" data-copy="git clone https://github.com/phone-harness/phone-harness">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/phone-harness/phone-harness" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dapeng667/status/2128318356449092085" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

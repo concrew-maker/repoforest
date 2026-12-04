@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>별 2.3만 말로 짜는 자동화 — n8n-mcp 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="n8n 자동화가 어려웠다면, 하고 싶은 일을 말로 적어서 클로드에게 맡기게 도와주는 도구예요. 메일 정리나 알림 같은 반복 업무 흐름을 n8n 워크플로우로 짜기 쉽게 해줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/czlonkowski/n8n-mcp/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="별 2.3만 말로 짜는 자동화 — n8n-mcp 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="n8n 자동화가 어려웠다면, 하고 싶은 일을 말로 적어서 클로드에게 맡기게 도와주는 도구예요. 메일 정리나 알림 같은 반복 업무 흐름을 n8n 워크플로우로 짜기 쉽게 해줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/czlonkowski/n8n-mcp/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/czlonkowski__n8n-mcp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "n8n-mcp", "alternateName": "별 2.3만 말로 짜는 자동화", "description": "n8n 자동화가 어려웠다면, 하고 싶은 일을 말로 적어서 클로드에게 맡기게 도와주는 도구예요. 메일 정리나 알림 같은 반복 업무 흐름을 n8n 워크플로우로 짜기 쉽게 해줘요.", "codeRepository": "https://github.com/czlonkowski/n8n-mcp", "url": "https://concrew-maker.github.io/repoforest/r/czlonkowski/n8n-mcp/", "image": "https://concrew-maker.github.io/repoforest/img/czlonkowski__n8n-mcp.jpg", "keywords": "자동화, 클로드 스킬, mcp, mcp-server, n8n, workflows", "programmingLanguage": "TypeScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › n8n-mcp</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">czlonkowski /</p>
+    <h1 class="pg-title">n8n-mcp</h1>
+    <p class="pg-ko">별 2.3만 말로 짜는 자동화</p>
+    <div class="pg-tags"><span class="tag">자동화</span><span class="tag">클로드 스킬</span><span class="tag">★ 2.3만</span><span class="tag">TypeScript</span></div>
+    <div class="pg-img"><img src="../../../img/czlonkowski__n8n-mcp.jpg" alt="별 2.3만 말로 짜는 자동화 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/czlonkowski/n8n-mcp">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>n8n 자동화, 이제 클로드한테 말로 시키면 끝이야..?
+
+n8n 워크플로우를 클로드가 대신 짜주는 도구가 있음
+깃허브 별 2.3만 개 ㄷㄷ
+
+이름은 n8n-mcp
+엄밀히는 스킬보다 MCP(클로드에 외부 도구 꽂는 연결 장치)인데
+하는 일 보면 같이 묶어서 봐도 될듯
+
+먼저 n8n이 뭐냐면
+&quot;메일 오면 시트에 정리하고 메신저로 알림&quot; 같은 걸
+블록 이어 붙여서 자동으로 돌리는 툴임
+
+오픈소스라 회사에서도, 부업러들도 많이 씀
+근데 이게 생각보다 어려움
+
+블록 종류도 많고 설정 칸도 많아서
+처음 켜면 뭘 눌러야 할지 막막하다는 사람 많잖아
+강의까지 팔리는 이유가 그거고
+
+이 MCP는 그 막막한 부분을 클로드한테 넘기는 거
+원하는 흐름을 말하면
+클로드가 n8n 워크플로우를 짜주는 방식임
+
+붙일 수 있는 데도 꽤 넓음
+클로드 데스크톱, 클로드 코드는 물론이고
+윈드서프, 커서 같은 코딩 툴에서도 된다고 적혀 있음
+
+어디에 써먹냐면
+매주 손으로 하는 보고용 숫자 모으기나
+문의 메일 분류 같은 반복 업무
+
+부업러면 주문 들어올 때 알림 받기,
+글 올라가면 시트에 기록 같은 거 생각해볼만 함
+
+별 2.3만이면 자동화 쪽에선 이미 꽤 검증된 편이라고 봄
+
+한 가지는 알고 가야 함
+클로드가 짜준다 해도 n8n 자체는 따로 돌아가야 하고
+만든 흐름이 제대로 도는지는 결국 본인이 확인해야 함
+
+자동화 처음인 형들은 매일 반복하는 업무 하나를 한 문장으로 적어서 그대로 던져보는 것부터 해보셈</blockquote><figcaption>@dopamine_crypto · <a href="https://x.com/dopamine_crypto/status/2117885810800554132" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> n8n 자동화가 어려웠다면, 하고 싶은 일을 말로 적어서 클로드에게 맡기게 도와주는 도구예요. 메일 정리나 알림 같은 반복 업무 흐름을 n8n 워크플로우로 짜기 쉽게 해줘요.</p>
+      <p class="en">깃허브 소개: A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>메일 오면 시트에 자동 정리</li><li>문의 메일 분류 흐름 만들기</li><li>주간 보고 숫자 모으기 자동화</li><li>주문·새 글 등록 알림 받기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/czlonkowski/n8n-mcp 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/czlonkowski/n8n-mcp 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/czlonkowski/n8n-mcp</code><button class="copy" type="button" data-copy="git clone https://github.com/czlonkowski/n8n-mcp">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/MpKSBLgP9Hs" title="별 2.3만 말로 짜는 자동화 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/czlonkowski/n8n-mcp" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dopamine_crypto/status/2117885810800554132" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/MpKSBLgP9Hs" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

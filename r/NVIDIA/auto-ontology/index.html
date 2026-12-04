@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>AI 엉뚱한 매출 답변 막는법 — auto-ontology 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="회사 숫자를 AI가 빨리 답해도, 기준이 다른 칸을 집으면 틀린 답이 돼요. 이 도구는 AI와 데이터베이스 사이에서 낱말 뜻과 공식 기준을 알려 줘서, 답과 함께 어떤 계산을 했는지도 보여줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/NVIDIA/auto-ontology/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="AI 엉뚱한 매출 답변 막는법 — auto-ontology 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="회사 숫자를 AI가 빨리 답해도, 기준이 다른 칸을 집으면 틀린 답이 돼요. 이 도구는 AI와 데이터베이스 사이에서 낱말 뜻과 공식 기준을 알려 줘서, 답과 함께 어떤 계산을 했는지도 보여줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/NVIDIA/auto-ontology/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/nvidia__auto-ontology.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "auto-ontology", "alternateName": "AI 엉뚱한 매출 답변 막는법", "description": "회사 숫자를 AI가 빨리 답해도, 기준이 다른 칸을 집으면 틀린 답이 돼요. 이 도구는 AI와 데이터베이스 사이에서 낱말 뜻과 공식 기준을 알려 줘서, 답과 함께 어떤 계산을 했는지도 보여줘요.", "codeRepository": "https://github.com/NVIDIA/auto-ontology", "url": "https://concrew-maker.github.io/repoforest/r/NVIDIA/auto-ontology/", "image": "https://concrew-maker.github.io/repoforest/img/nvidia__auto-ontology.png", "keywords": "AI 에이전트, 개발 도구", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › auto-ontology</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">NVIDIA /</p>
+    <h1 class="pg-title">auto-ontology</h1>
+    <p class="pg-ko">AI 엉뚱한 매출 답변 막는법</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">개발 도구</span><span class="tag">★ 1.8만</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/nvidia__auto-ontology.png" alt="AI 엉뚱한 매출 답변 막는법 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/NVIDIA/auto-ontology">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>NVIDIA Open-Sources Auto Ontology, a Semantic Layer for AI Agents
+
+Your boss asks the AI agent: &quot;What was revenue last quarter?&quot;
+
+It answers in 3 seconds. Clean number. Nice chart.
+
+But it used the wrong &quot;revenue&quot; column. 𝗡𝗼𝗯𝗼𝗱𝘆 𝗻𝗼𝘁𝗶𝗰𝗲𝘀.
+
+That&#x27;s the problem NVIDIA&#x27;s new open-source library, Auto Ontology, goes after. Its README puts it plainly:
+
+&quot;…𝘢 𝘳𝘦𝘷𝘦𝘯𝘶𝘦 𝘮𝘦𝘵𝘳𝘪𝘤 𝘢𝘯𝘴𝘸𝘦𝘳𝘦𝘥 𝘧𝘢𝘴𝘵𝘦𝘳 𝘪𝘴 𝘸𝘰𝘳𝘵𝘩 𝘯𝘰𝘵𝘩𝘪𝘯𝘨 𝘪𝘧 𝘵𝘩𝘦 𝘯𝘶𝘮𝘣𝘦𝘳 𝘪𝘴 𝘸𝘳𝘰𝘯𝘨.&quot;
+
+𝗪𝗵𝗮𝘁 𝗶𝘁 𝗶𝘀:
+
+A &quot;context layer&quot; that sits between an AI agent and your database. It tells the agent where the data lives, what each field means, and whether to use it.
+
+𝗛𝗼𝘄 𝗶𝘁 𝘄𝗼𝗿𝗸𝘀, 𝘀𝘁𝗲𝗽 𝗯𝘆 𝘀𝘁𝗲𝗽:
+
+• 𝗗𝗶𝘀𝗰𝗼𝘃𝗲𝗿: it reads your database metadata and drafts an ontology, a map of business terms like &quot;active customer&quot;
+• 𝗚𝗿𝗼𝘂𝗻𝗱: agents use those terms instead of guessing from raw table names
+• 𝗩𝗮𝗹𝗶𝗱𝗮𝘁𝗲: it checks generated SQL against certified definitions
+• 𝗘𝘅𝗽𝗼𝘀𝗲: agents reach it through MCP, a CLI or an API
+• 𝗟𝗲𝗮𝗿𝗻: certified corrections go back into the map
+
+𝗙𝗼𝗿 𝘂𝘀𝗲𝗿𝘀:
+
+Ask a question, get 𝘁𝗵𝗲 𝗮𝗻𝘀𝘄𝗲𝗿, 𝘁𝗵𝗲 𝗦𝗤𝗟 𝗶𝘁 𝗿𝗮𝗻, 𝗮𝗻𝗱 𝘁𝗵𝗲 𝗿𝗼𝘄𝘀. You can check the work, not just trust it.
+
+𝗙𝗼𝗿 𝗯𝘂𝗶𝗹𝗱𝗲𝗿𝘀:
+
+• Apache 2.0, runs with Docker Compose or Helm
+• Works with Databricks, Postgres, Snowflake and DuckDB
+• Defaults to NVIDIA&#x27;s Nemotron models, but 𝗮𝗻𝘆 𝗢𝗽𝗲𝗻𝗔𝗜-𝗰𝗼𝗺𝗽𝗮𝘁𝗶𝗯𝗹𝗲 𝗲𝗻𝗱𝗽𝗼𝗶𝗻𝘁 𝘄𝗼𝗿𝗸𝘀
+• The MCP server has 𝟵 𝗿𝗲𝗮𝗱-𝗼𝗻𝗹𝘆 𝘁𝗼𝗼𝗹𝘀. There is deliberately no tool to browse raw tables, so agents must go through the business terms
+
+𝗜𝘁 𝗯𝘂𝗶𝗹𝗱𝘀 𝗼𝗻 𝗲𝗮𝗿𝗹𝗶𝗲𝗿 𝘄𝗼𝗿𝗸:
+
+• Cube and dbt MetricFlow: semantic layers you write by hand in code
+• Wren AI: an open semantic layer for AI agents, with a context layer built partly by agents
+• Snowflake&#x27;s Semantic View Autopilot: also drafts semantic models with AI, but only for Snowflake
+
+What&#x27;s different here: 𝗼𝗽𝗲𝗻 𝘀𝗼𝘂𝗿𝗰𝗲, 𝘄𝗼𝗿𝗸𝘀 𝗮𝗰𝗿𝗼𝘀𝘀 𝗳𝗼𝘂𝗿 𝗱𝗮𝘁𝗮𝗯𝗮𝘀𝗲𝘀, 𝗮𝗻𝗱 𝗯𝘂𝗶𝗹𝘁 𝗳𝗼𝗿 𝗮𝗴𝗲𝗻𝘁𝘀 𝘁𝗵𝗿𝗼𝘂𝗴𝗵 𝗠𝗖𝗣.
+
+𝗧𝗵𝗲 𝗵𝗼𝗻𝗲𝘀𝘁 𝗽𝗮𝗿𝘁:
+
+• 𝗧𝗵𝗲 &quot;𝟵𝟬% 𝗳𝗮𝘀𝘁𝗲𝗿&quot; 𝗰𝗹𝗮𝗶𝗺 𝗶𝘀 𝗡𝗩𝗜𝗗𝗜𝗔&#x27;𝘀 𝗼𝘄𝗻 𝘁𝗲𝘀𝘁𝗶𝗻𝗴, with no baseline published
+• 𝗡𝗼 𝗮𝗰𝗰𝘂𝗿𝗮𝗰𝘆 𝘀𝗰𝗼𝗿𝗲𝘀 𝗮𝗿𝗲 𝗽𝘂𝗯𝗹𝗶𝘀𝗵𝗲𝗱. NVIDIA ships an eval harness (BIRD, 1,534 questions) but no results
+• That harness was tested with 𝗖𝗹𝗮𝘂𝗱𝗲 𝗢𝗽𝘂𝘀 𝟰.𝟴, 𝗻𝗼𝘁 𝗡𝗲𝗺𝗼𝘁𝗿𝗼𝗻
+• 𝗪𝗶𝘁𝗵𝗼𝘂𝘁 𝗛𝗮𝘀𝗵𝗶𝗖𝗼𝗿𝗽 𝗩𝗮𝘂𝗹𝘁, 𝗱𝗮𝘁𝗮𝗯𝗮𝘀𝗲 𝗽𝗮𝘀𝘀𝘄𝗼𝗿𝗱𝘀 𝗮𝗿𝗲 𝘀𝘁𝗼𝗿𝗲𝗱 𝘂𝗻𝗲𝗻𝗰𝗿𝘆𝗽𝘁𝗲𝗱 in Postgres (per the README)
+• It&#x27;s young: 𝗮𝗯𝗼𝘂𝘁 𝟳𝟱𝟬 𝗚𝗶𝘁𝗛𝘂𝗯 𝘀𝘁𝗮𝗿𝘀, and NVIDIA isn&#x27;t accepting outside contributions
+
+𝗧𝗵𝗲 𝗯𝗶𝗴𝗴𝗲𝗿 𝗽𝗼𝗶𝗻𝘁: the hard part of AI analytics isn&#x27;t writing SQL. 𝗜𝘁&#x27;𝘀 𝗮𝗴𝗿𝗲𝗲𝗶𝗻𝗴 𝗼𝗻 𝘄𝗵𝗮𝘁 𝘁𝗵𝗲 𝘄𝗼𝗿𝗱𝘀 𝗺𝗲𝗮𝗻.
+GitHub:
+Links in reply 👇</blockquote><figcaption>@Ldataengineer · <a href="https://x.com/Ldataengineer/status/2117418155647684676" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 회사 숫자를 AI가 빨리 답해도, 기준이 다른 칸을 집으면 틀린 답이 돼요. 이 도구는 AI와 데이터베이스 사이에서 낱말 뜻과 공식 기준을 알려 줘서, 답과 함께 어떤 계산을 했는지도 보여줘요.</p>
+      <p class="en">깃허브 소개: Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>매출·활성고객 기준 맞춰 답변</li><li>AI가 만든 SQL 결과 검증</li><li>답과 사용한 행까지 함께 확인</li><li>여러 DB 뜻 차이 정리해 연결</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/NVIDIA/auto-ontology 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/NVIDIA/auto-ontology 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/NVIDIA/auto-ontology.git &amp;&amp; cd auto-ontology</code><button class="copy" type="button" data-copy="git clone https://github.com/NVIDIA/auto-ontology.git &amp;&amp; cd auto-ontology">복사</button></div><div class="code "><code>git clone https://github.com/NVIDIA/auto-ontology-eval.git ../auto-ontology-eval</code><button class="copy" type="button" data-copy="git clone https://github.com/NVIDIA/auto-ontology-eval.git ../auto-ontology-eval">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    <section class="ch"><h2><i>4장</i>레포숲 영상으로 보기</h2><iframe class="yt-frame" src="https://www.youtube-nocookie.com/embed/kOCwZ5WPtJg" title="AI 엉뚱한 매출 답변 막는법 레포숲 영상" loading="lazy" allowfullscreen></iframe></section>
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/NVIDIA/auto-ontology" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/Ldataengineer/status/2117418155647684676" target="_blank" rel="noopener">원문 트윗 보기</a>
+        <a class="link yt" href="https://youtube.com/shorts/kOCwZ5WPtJg" target="_blank" rel="noopener">유튜브에서 보기</a>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

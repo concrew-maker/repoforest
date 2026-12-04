@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>별 3.1만 클로드 비서 — nanoclaw 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="텔레그램, 슬랙, 지메일 같은 곳에 클로드 비서를 붙여 쓰는 도구예요. 메신저나 메일에서 바로 일을 시킬 수 있고, 기억 기능과 예약 작업도 돼요. 내 컴퓨터 안의 분리된 상자에서 돌아가게 만들어서 비교적 안전하게 쓰기 좋게 했어요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/nanocoai/nanoclaw/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="별 3.1만 클로드 비서 — nanoclaw 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="텔레그램, 슬랙, 지메일 같은 곳에 클로드 비서를 붙여 쓰는 도구예요. 메신저나 메일에서 바로 일을 시킬 수 있고, 기억 기능과 예약 작업도 돼요. 내 컴퓨터 안의 분리된 상자에서 돌아가게 만들어서 비교적 안전하게 쓰기 좋게 했어요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/nanocoai/nanoclaw/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/nanocoai__nanoclaw.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "nanoclaw", "alternateName": "별 3.1만 클로드 비서", "description": "텔레그램, 슬랙, 지메일 같은 곳에 클로드 비서를 붙여 쓰는 도구예요. 메신저나 메일에서 바로 일을 시킬 수 있고, 기억 기능과 예약 작업도 돼요. 내 컴퓨터 안의 분리된 상자에서 돌아가게 만들어서 비교적 안전하게 쓰기 좋게 했어요.", "codeRepository": "https://github.com/nanocoai/nanoclaw", "url": "https://concrew-maker.github.io/repoforest/r/nanocoai/nanoclaw/", "image": "https://concrew-maker.github.io/repoforest/img/nanocoai__nanoclaw.jpg", "keywords": "AI 에이전트, 자동화, ai-agents, ai-assistant, claude-code, claude-skills, codex, cursor, docker, openclaw", "programmingLanguage": "TypeScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › nanoclaw</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">nanocoai /</p>
+    <h1 class="pg-title">nanoclaw</h1>
+    <p class="pg-ko">별 3.1만 클로드 비서</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">자동화</span><span class="tag">★ 3.1만</span><span class="tag">TypeScript</span></div>
+    <div class="pg-img"><img src="../../../img/nanocoai__nanoclaw.jpg" alt="별 3.1만 클로드 비서 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/nanocoai/nanoclaw">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>별 3.1만 받은 텔레그램·지메일 클로드 비서 nanoclaw
+
+내 텔레그램, 슬랙, 지메일에
+클로드를 비서로 붙여두는 도구임
+
+올해 1월 말에 올라왔는데 벌써 별 3.1만 ㄷㄷ
+
+뭘 해주냐면
+왓츠앱, 텔레그램, 슬랙, 디스코드, 지메일 같은
+메신저·메일 앱이랑 연결해서 거기서 바로 AI한테 일 시키는 거
+
+여기에 기억 기능이 붙어 있고
+정해둔 시간에 알아서 도는 예약 작업도 됨
+한 번 말해둔 걸 매번 다시 설명 안 해도 된다는 얘기
+
+그리고 앤트로픽이 만든 Agents SDK 위에서 바로 돈다고 함
+클로드 만든 회사 도구 위에 얹은 거라
+클로드 쓰는 형들한텐 궁합이 맞을듯
+
+저장소에서 내세운 포인트는 두 개
+
+1. 가벼움
+OpenClaw라는 비슷한 도구가 있는데
+그걸 더 가볍게 만든 대체품이라고 소개함
+
+2. 보안
+컨테이너 안에서 돌아감
+(컨테이너는 쉽게 말하면 내 컴퓨터랑 분리된 작은 상자)
+AI가 뭘 하든 그 상자 밖은 못 건드리게 막아두는 방식
+
+어디에 써먹냐면
+메일 확인이나 정해진 시간 알림처럼
+매일 반복되는 잡일을 메신저 하나로 넘기고 싶은 직장인
+
+텔레그램이나 디스코드로
+커뮤니티 굴리는 부업러한테도 꽤 끌릴듯
+
+내가 보기엔 보안 쪽이 제일 중요한 부분임
+메신저랑 메일은 회사 얘기, 돈 얘기가 다 오가는 곳이잖아
+거기에 AI를 붙이면서 아무 데나 손대게 두면 그게 젤 무서운 거
+
+물론 기억이랑 예약까지 되는 만큼
+어떤 계정을 연결할지는 좀 신중해야겠지
+
+비서 붙이면서 울타리부터 친 거, 이건 제대로 만들었네.</blockquote><figcaption>@dopamine_crypto · <a href="https://x.com/dopamine_crypto/status/2123295208481935439" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 텔레그램, 슬랙, 지메일 같은 곳에 클로드 비서를 붙여 쓰는 도구예요. 메신저나 메일에서 바로 일을 시킬 수 있고, 기억 기능과 예약 작업도 돼요. 내 컴퓨터 안의 분리된 상자에서 돌아가게 만들어서 비교적 안전하게 쓰기 좋게 했어요.</p>
+      <p class="en">깃허브 소개: Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>텔레그램에서 AI에게 업무 지시</li><li>지메일 확인·정리 같은 반복 작업</li><li>정해진 시간마다 알림·예약 실행</li><li>디스코드·슬랙 커뮤니티 관리 보조</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/nanocoai/nanoclaw 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/nanocoai/nanoclaw 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/nanocoai/nanoclaw.git</code><button class="copy" type="button" data-copy="git clone https://github.com/nanocoai/nanoclaw.git">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/nanocoai/nanoclaw" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dopamine_crypto/status/2123295208481935439" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

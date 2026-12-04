@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>가사 넣으면 악보째 노래 완성 — YuE2-Studio 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="내 컴퓨터에서 가사와 스타일만 넣어 통째로 노래를 만드는 AI 음악 작업실이에요. 그냥 MP3만 뽑는 게 아니라 먼저 멜로디와 화음 악보를 만들고, 그 악보를 다시 고치면서 다른 버전으로 불러볼 수 있어요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/timoncool/YuE2-Studio/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="가사 넣으면 악보째 노래 완성 — YuE2-Studio 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="내 컴퓨터에서 가사와 스타일만 넣어 통째로 노래를 만드는 AI 음악 작업실이에요. 그냥 MP3만 뽑는 게 아니라 먼저 멜로디와 화음 악보를 만들고, 그 악보를 다시 고치면서 다른 버전으로 불러볼 수 있어요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/timoncool/YuE2-Studio/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/timoncool__yue2-studio.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "YuE2-Studio", "alternateName": "가사 넣으면 악보째 노래 완성", "description": "내 컴퓨터에서 가사와 스타일만 넣어 통째로 노래를 만드는 AI 음악 작업실이에요. 그냥 MP3만 뽑는 게 아니라 먼저 멜로디와 화음 악보를 만들고, 그 악보를 다시 고치면서 다른 버전으로 불러볼 수 있어요.", "codeRepository": "https://github.com/timoncool/YuE2-Studio", "url": "https://concrew-maker.github.io/repoforest/r/timoncool/YuE2-Studio/", "image": "https://concrew-maker.github.io/repoforest/img/timoncool__yue2-studio.png", "keywords": "영상·음성, abc-notation, ai-music, covers, cuda, ggml, local-ai, music-generation, offline", "programmingLanguage": "TypeScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › YuE2-Studio</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">timoncool /</p>
+    <h1 class="pg-title">YuE2-Studio</h1>
+    <p class="pg-ko">가사 넣으면 악보째 노래 완성</p>
+    <div class="pg-tags"><span class="tag">영상·음성</span><span class="tag">★ 2,672</span><span class="tag">TypeScript</span></div>
+    <div class="pg-img"><img src="../../../img/timoncool__yue2-studio.png" alt="가사 넣으면 악보째 노래 완성 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/timoncool/YuE2-Studio">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>🤯 这可能是目前功能非常完整的本地 AI 音乐工作室之一！
+
+YuE2 Studio：把 AI 作曲、演唱、乐谱编辑和音频后期全部装进一个桌面软件。
+
+最有意思的是，它不是简单地输入提示词，然后吐出一段 MP3。
+
+🎼 先作曲，再演唱
+输入音乐风格和歌词，AI 先生成旋律与和弦乐谱，再根据乐谱演唱成完整歌曲。
+🎤 歌曲可以反复修改
+可以直接编辑音符、节奏、调性，保留原来的作曲结构，重新生成不同演唱版本。
+
+🎧 不只是生成
+→ 人声、鼓、贝斯、吉他、钢琴等 6 轨分离
+→ 音频转 MIDI
+→ 歌曲翻唱与旋律提取
+→ 自定义 LoRA 训练
+→ 降噪、人声处理、VST3 插件和母带处理
+→ 自动生成带卡拉 OK 歌词的音乐视频
+🤖 还能让 AI Agent 操作
+内置 MCP Server，可以连接 Claude Code、Codex 等 Agent，让 AI 帮你控制音乐工作室。
+
+最重要的是：
+Windows 本地运行，一个桌面程序即可启动，不需要自己配置 Python 或 Node.js 运行环境。
+NVIDIA 显卡建议 6GB 显存起步。
+如果你一直想做自己的 AI 音乐制作流水线，这个项目值得研究。
+🔗 GitHub：
+
+🎵 项目演示：
+
+注意：工作室本身是 MIT 许可，但 YuE2 模型权重采用 CC BY-NC 4.0 及个人创作者授权条款，企业商业使用需要另行取得许可。
+
+#YuE2Studio #AI音乐 #开源AI #ComfyUI #Codex #本地部署</blockquote><figcaption>@superfang119 · <a href="https://x.com/superfang119/status/2116563597266698261" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 내 컴퓨터에서 가사와 스타일만 넣어 통째로 노래를 만드는 AI 음악 작업실이에요. 그냥 MP3만 뽑는 게 아니라 먼저 멜로디와 화음 악보를 만들고, 그 악보를 다시 고치면서 다른 버전으로 불러볼 수 있어요.</p>
+      <p class="en">깃허브 소개: Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>가사 넣고 보컬곡 통째 생성</li><li>악보 수정해 다른 버전 재생성</li><li>보컬·드럼 등 6트랙 분리</li><li>가라오케 가사 영상 자동 제작</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/timoncool/YuE2-Studio 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/timoncool/YuE2-Studio 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/timoncool/YuE2-Studio</code><button class="copy" type="button" data-copy="git clone https://github.com/timoncool/YuE2-Studio">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/timoncool/YuE2-Studio" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/superfang119/status/2116563597266698261" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>
