@@ -1,5 +1,5 @@
 {
- "updated_at": 1796346258,
+ "updated_at": 1796349846,
  "count": 169,
  "cards": [
   {
@@ -9,7 +9,7 @@
    "github": "https://github.com/sindresorhus/awesome",
    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
    "stars": 547112,
-   "language": null,
+   "language": "",
    "topics": [
     "awesome",
     "awesome-list",
@@ -40,7 +40,16 @@
     "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
    ],
    "youtube": null,
-   "hashtags": [],
+   "hashtags": [
+    "깃허브",
+    "오픈소스",
+    "코딩공부",
+    "개발자료",
+    "무료자료",
+    "awesome",
+    "AI",
+    "바이브코딩"
+   ],
    "categories": [
     "공부·글쓰기",
     "개발 도구"
@@ -80,7 +89,16 @@
     "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
    ],
    "youtube": null,
-   "hashtags": [],
+   "hashtags": [
+    "클로드코드",
+    "무료AI",
+    "코딩AI",
+    "코덱스",
+    "오픈소스",
+    "깃허브",
+    "AI코딩",
+    "바이브코딩"
+   ],
    "categories": [
     "개발 도구",
     "자동화"
@@ -186,7 +204,16 @@
     "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
    ],
    "youtube": null,
-   "hashtags": [],
+   "hashtags": [
+    "클로드코드",
+    "폰자동화",
+    "업무자동화",
+    "AI자동화",
+    "안드로이드",
+    "아이폰",
+    "깃허브",
+    "오픈소스"
+   ],
    "categories": [
     "AI 에이전트",
     "자동화"
@@ -235,7 +262,17 @@
     "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
    ],
    "youtube": null,
-   "hashtags": [],
+   "hashtags": [
+    "AI게임만들기",
+    "게임만들기",
+    "코딩몰라도",
+    "클로드코드",
+    "코덱스",
+    "오픈소스",
+    "깃허브",
+    "바이브코딩",
+    "인디게임"
+   ],
    "categories": [
     "AI 에이전트",
     "디자인·웹"
@@ -276,7 +313,16 @@
     "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
    ],
    "youtube": null,
-   "hashtags": [],
+   "hashtags": [
+    "인공지능",
+    "AI공부",
+    "LLM",
+    "Lyra",
+    "깃허브",
+    "오픈소스",
+    "트랜스포머",
+    "RTX3060Ti"
+   ],
    "categories": [
     "AI 에이전트",
     "개발 도구"
