@@ -335,6 +335,47 @@
     const d = new Date(DATA.updated_at * 1000);
     $("#updated").textContent = `마지막 입고 ${d.getFullYear()}.${d.getMonth() + 1}.${d.getDate()}`;
   }
+  /* 배경음악: 브라우저가 소리 자동 재생을 막아서, 방문자가 처음 누르거나 키를 칠 때 잔잔하게 켠다.
+     한 번 끄면 기억해서 다음에도 켜지 않는다. */
+  const bgm = $("#bgm"), bgmBtn = $("#bgmBtn"), BGM_VOL = 0.22, BGM_KEY = "reposoop-bgm";
+  let fadeT;
+  const fadeTo = (to, ms, done) => {
+    clearInterval(fadeT);
+    const from = bgm.volume, t0 = performance.now();
+    fadeT = setInterval(() => {
+      const k = Math.min(1, (performance.now() - t0) / ms);
+      bgm.volume = from + (to - from) * k;
+      if (k === 1) { clearInterval(fadeT); done && done(); }
+    }, 40);
+  };
+  const showBgm = (on) => {
+    bgmBtn.setAttribute("aria-pressed", String(on));
+    bgmBtn.setAttribute("aria-label", on ? "배경음악 끄기" : "배경음악 켜기");
+    bgmBtn.querySelector(".bgm-txt").textContent = on ? "음악 끄기" : "음악 켜기";
+  };
+  const playBgm = () => {
+    bgm.volume = 0;
+    return bgm.play().then(() => { showBgm(true); fadeTo(BGM_VOL, 2500); return true; }).catch(() => { showBgm(false); return false; });
+  };
+  const stopBgm = () => { showBgm(false); fadeTo(0, 600, () => bgm.pause()); };
+  bgmBtn.addEventListener("click", () => {
+    if (bgm.paused || bgmBtn.getAttribute("aria-pressed") === "false") { localStorage.setItem(BGM_KEY, "on"); playBgm(); }
+    else { localStorage.setItem(BGM_KEY, "off"); stopBgm(); }
+  });
+  const FIRST = ["click", "keydown", "touchend"];
+  const unhook = () => FIRST.forEach((t) => removeEventListener(t, firstTouch, true));
+  function firstTouch(ev) {
+    if (localStorage.getItem(BGM_KEY) === "off" || (ev.target.closest && ev.target.closest("#bgmBtn"))) return unhook();
+    if (bgm.paused) playBgm().then((ok) => ok && unhook());
+  }
+  FIRST.forEach((t) => addEventListener(t, firstTouch, true));
+  // 들어오자마자 켜 보고, 브라우저가 막으면 처음 누를 때 켠다
+  if (localStorage.getItem(BGM_KEY) !== "off") playBgm().then((ok) => ok && unhook());
+  document.addEventListener("visibilitychange", () => {
+    if (bgmBtn.getAttribute("aria-pressed") !== "true") return;
+    if (document.hidden) bgm.pause(); else bgm.play().catch(() => {});
+  });
+
   renderCats();
   render();
   route();

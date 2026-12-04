@@ -22,7 +22,7 @@
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="style.css?v=20261204b">
+<link rel="stylesheet" href="style.css?v=20261204m">
 </head>
 <body>
 <div class="room-light" aria-hidden="true"></div>
@@ -86,6 +86,11 @@
   </div>
 </footer>
 
+<button class="bgm-btn" id="bgmBtn" type="button" aria-pressed="false" aria-label="배경음악 켜기">
+  <span class="bgm-ico" aria-hidden="true"><i></i><i></i><i></i></span><span class="bgm-txt">음악 켜기</span>
+</button>
+<audio id="bgm" src="audio/bgm.mp3" loop preload="auto"></audio>
+
 <div id="peek" class="peek" hidden></div>
 
 <div id="reader" class="reader" hidden role="dialog" aria-modal="true" aria-labelledby="r-title">
@@ -105,6 +110,6 @@
 </div>
 
 <script src="data.js"></script>
-<script src="app.js?v=20261204"></script>
+<script src="app.js?v=20261204n"></script>
 </body>
 </html>
