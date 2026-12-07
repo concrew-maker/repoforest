@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>30번 재뽑기 끝내는 AI영상툴 — comfyui-motion-previs-studio 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="AI 영상 만들 때 카메라가 자꾸 엉뚱하게 움직여서 같은 장면을 계속 다시 뽑게 되잖아요. 이건 3D 무대에서 인물과 카메라 움직임을 먼저 맞춰 보고, 마음에 들면 ComfyUI로 넘겨 최종 영상을 만드는 무료 도구예요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/navarisun1982/comfyui-motion-previs-studio/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="30번 재뽑기 끝내는 AI영상툴 — comfyui-motion-previs-studio 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="AI 영상 만들 때 카메라가 자꾸 엉뚱하게 움직여서 같은 장면을 계속 다시 뽑게 되잖아요. 이건 3D 무대에서 인물과 카메라 움직임을 먼저 맞춰 보고, 마음에 들면 ComfyUI로 넘겨 최종 영상을 만드는 무료 도구예요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/navarisun1982/comfyui-motion-previs-studio/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/navarisun1982__comfyui-motion-previs-studio.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204m">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "comfyui-motion-previs-studio", "alternateName": "30번 재뽑기 끝내는 AI영상툴", "description": "AI 영상 만들 때 카메라가 자꾸 엉뚱하게 움직여서 같은 장면을 계속 다시 뽑게 되잖아요. 이건 3D 무대에서 인물과 카메라 움직임을 먼저 맞춰 보고, 마음에 들면 ComfyUI로 넘겨 최종 영상을 만드는 무료 도구예요.", "codeRepository": "https://github.com/navarisun1982/comfyui-motion-previs-studio", "url": "https://concrew-maker.github.io/repoforest/r/navarisun1982/comfyui-motion-previs-studio/", "image": "https://concrew-maker.github.io/repoforest/img/navarisun1982__comfyui-motion-previs-studio.jpg", "keywords": "영상·음성, 디자인·웹", "programmingLanguage": "TypeScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › comfyui-motion-previs-studio</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">navarisun1982 /</p>
+    <h1 class="pg-title">comfyui-motion-previs-studio</h1>
+    <p class="pg-ko">30번 재뽑기 끝내는 AI영상툴</p>
+    <div class="pg-tags"><span class="tag">영상·음성</span><span class="tag">디자인·웹</span><span class="tag">★ 75</span><span class="tag">TypeScript</span></div>
+    <div class="pg-img"><img src="../../../img/navarisun1982__comfyui-motion-previs-studio.jpg" alt="30번 재뽑기 끝내는 AI영상툴 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/navarisun1982/comfyui-motion-previs-studio">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>⭐ ComfyUI Motion Previs Studio ⭐
+
+1. 개발자 navarisun1982가 AI 영상을 만들기 전에 3D로 장면을 미리 짜 보는 오픈소스 도구를 공개함. 유료 서비스 Higgsfield 3D-Jutsu를 대신하려고 만들었다고 함
+
+2. 글로만 시키면 카메라가 엉뚱하게 움직여서 같은 프롬프트로 30번씩 다시 뽑는 일이 생김. 이 도구는 3D 무대에서 카메라와 인물 움직임을 먼저 맞춰 보는 방식이고, 미리보기는 초당 60장으로 바로 보여줌. 미리보기에는 크레딧이 들지 않음
+
+3. 3D 캐릭터·소품·배경 200개 이상, 걷기·뛰기·싸우기·앉기 같은 동작 20개 이상 들어 있음. 1초 24장 타임라인으로 타이밍을 맞추고 14mm~135mm 영화 렌즈로 화면을 잡음. 관절을 직접 돌리거나 캐릭터 손에 칼 같은 소품을 쥐여줄 수도 있음. 사진이나 글로 3D 모델을 만들면 뼈대도 자동으로 넣어줌
+
+4. 30초 이하 실제 영상을 올리면 여러 사람의 움직임과 카메라 움직임을 뽑아서 3D 무대로 옮겨줌. 장면이 마음에 들면 &#x27;Render in ComfyUI&#x27; 버튼 하나로 형태·색·거리·자세 정보를 넘기고, LTX·MiniMax H3 같은 모델로 최종 영상을 만듦
+
+5. MIT 무료, ComfyUI 워크플로 7개 포함, 스타 65개. 내 컴퓨터에 ComfyUI가 있어야 하고, 최종 영상을 만드는 속도는 고른 모델과 GPU에 따라 다름
+
+마음에 드는 장면 나올 때까지 프롬프트 다시 돌리면서 크레딧 태우던 사람한테 좋을 듯
+
+1. Developer navarisun1982 open-sourced a tool for planning AI video shots in 3D before you generate them. It&#x27;s built as a replacement for the paid Higgsfield 3D-Jutsu
+
+2. With text prompts alone, the camera often goes the wrong way, so people end up re-rolling the same prompt 30 times. Here you block out the camera and character movement on a 3D stage first, with a live preview at 60 FPS. The preview costs no credits
+
+3. Comes with 200+ 3D characters, props, and environments and 20+ motions like walk, run, fight, and sit. You set timing on a 24fps timeline and frame shots with 14mm–135mm cinema lenses. You can also rotate joints by hand or put a prop like a sword in a character&#x27;s hand. Make a 3D model from an image or text and it adds a skeleton for you automatically
+
+4. Upload a real video up to 30 seconds long and it pulls out each person&#x27;s movement plus the camera motion, then puts them on the 3D stage. When the shot looks right, one &#x27;Render in ComfyUI&#x27; click sends shape, color, depth, and pose passes to models like LTX or MiniMax H3 to make the final video
+
+5. Free under MIT, includes 7 ComfyUI workflows, 65 stars. You need ComfyUI on your own machine, and how fast the final video renders depends on the model and GPU you use
+
+Great if you&#x27;ve been burning credits re-rolling prompts until the shot finally looks right
+
+#AI #ComfyUI #AIVideo #3DAnimation #OpenSource</blockquote><figcaption>@doodi_dev · <a href="https://x.com/doodi_dev/status/2129459573404868709" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> AI 영상 만들 때 카메라가 자꾸 엉뚱하게 움직여서 같은 장면을 계속 다시 뽑게 되잖아요. 이건 3D 무대에서 인물과 카메라 움직임을 먼저 맞춰 보고, 마음에 들면 ComfyUI로 넘겨 최종 영상을 만드는 무료 도구예요.</p>
+      <p class="en">깃허브 소개: Open-source 3D camera, character &amp; motion previs studio replacing Higgsfield 3D-Jutsu for AI video.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>카메라 구도를 3D로 미리 잡기</li><li>인물 동선·액션 타이밍 맞추기</li><li>실사 영상 움직임을 3D로 옮기기</li><li>유료 3D-Jutsu 대신 무료로 쓰기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/navarisun1982/comfyui-motion-previs-studio 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/navarisun1982/comfyui-motion-previs-studio 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/navarisun1982/comfyui-motion-previs-studio</code><button class="copy" type="button" data-copy="git clone https://github.com/navarisun1982/comfyui-motion-previs-studio">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/navarisun1982/comfyui-motion-previs-studio" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/doodi_dev/status/2129459573404868709" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

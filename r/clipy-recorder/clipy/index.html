@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>스크린샷 노가다 끝내는 녹화툴 — clipy 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="화면을 녹화하면서 말로 설명하면, 내 말과 클릭한 곳, 중요한 장면 캡처를 한 번에 정리해 주는 도구예요. 유튜브 링크를 붙여서 영상 내용을 물어보면, 몇 분 몇 초인지 근거까지 달아서 클로드 같은 AI가 답해 줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/clipy-recorder/clipy/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="스크린샷 노가다 끝내는 녹화툴 — clipy 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="화면을 녹화하면서 말로 설명하면, 내 말과 클릭한 곳, 중요한 장면 캡처를 한 번에 정리해 주는 도구예요. 유튜브 링크를 붙여서 영상 내용을 물어보면, 몇 분 몇 초인지 근거까지 달아서 클로드 같은 AI가 답해 줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/clipy-recorder/clipy/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/clipy-recorder__clipy.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204m">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "clipy", "alternateName": "스크린샷 노가다 끝내는 녹화툴", "description": "화면을 녹화하면서 말로 설명하면, 내 말과 클릭한 곳, 중요한 장면 캡처를 한 번에 정리해 주는 도구예요. 유튜브 링크를 붙여서 영상 내용을 물어보면, 몇 분 몇 초인지 근거까지 달아서 클로드 같은 AI가 답해 줘요.", "codeRepository": "https://github.com/clipy-recorder/clipy", "url": "https://concrew-maker.github.io/repoforest/r/clipy-recorder/clipy/", "image": "https://concrew-maker.github.io/repoforest/img/clipy-recorder__clipy.jpg", "keywords": "AI 에이전트, 영상·음성, agent-readable, ai-agents, ai-screen-recorder, arec, claude-code, claude-code-plugin, codex, cursor", "programmingLanguage": "Rust"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › clipy</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">clipy-recorder /</p>
+    <h1 class="pg-title">clipy</h1>
+    <p class="pg-ko">스크린샷 노가다 끝내는 녹화툴</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">영상·음성</span><span class="tag">★ 2,042</span><span class="tag">Rust</span></div>
+    <div class="pg-img"><img src="../../../img/clipy-recorder__clipy.jpg" alt="스크린샷 노가다 끝내는 녹화툴 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/clipy-recorder/clipy">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>클로드한테 유튜브 영상을 통째로 보여 주는 명령어가 생겼음
+
+/watch 뒤에 유튜브 링크 붙이고 &quot;설치 순서가 뭐야&quot; 하면 답마다 몇 분 몇 초인지 근거를 달아 줌
+자막이랑 녹취는 내 컴퓨터에서 뽑아서 계정도 로그인도 없음
+녹화 버튼 누르고 화면 보여 주면서 말로 설명하면, 내가 한 말이랑 클릭한 곳이랑 중요한 순간 캡처를 묶어서 클로드한테 넘김
+버그 설명하려고 스크린샷 여러 장 붙이던 일이 없어짐
+
+오픈소스 Apache-2.0, 별 1,990개
+긴 강의 영상 보고 요점 뽑을 때 바로 쓸 각</blockquote><figcaption>@unjeon_auto · <a href="https://x.com/unjeon_auto/status/2129399096536682632" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 화면을 녹화하면서 말로 설명하면, 내 말과 클릭한 곳, 중요한 장면 캡처를 한 번에 정리해 주는 도구예요. 유튜브 링크를 붙여서 영상 내용을 물어보면, 몇 분 몇 초인지 근거까지 달아서 클로드 같은 AI가 답해 줘요.</p>
+      <p class="en">깃허브 소개: Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>버그 설명을 녹화로 한 번에 전달</li><li>긴 유튜브 강의 핵심 바로 묻기</li><li>설치 영상 보고 순서 빠르게 정리</li><li>말로 시연하며 AI에게 작업 넘기기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/clipy-recorder/clipy 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/clipy-recorder/clipy 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>/plugin marketplace add clipy-recorder/clipy</code><button class="copy" type="button" data-copy="/plugin marketplace add clipy-recorder/clipy">복사</button></div><div class="code "><code>/plugin install watch@clipy</code><button class="copy" type="button" data-copy="/plugin install watch@clipy">복사</button></div><div class="code "><code>/plugin install clipy-record@clipy</code><button class="copy" type="button" data-copy="/plugin install clipy-record@clipy">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/unjeon_auto/status/2129399096536682632" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

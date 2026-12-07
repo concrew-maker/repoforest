@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>Grok 6개로 미디어팀 — ima2-gen 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="이미지와 영상을 여러 AI로 한곳에서 만들고 고치는 로컬 중심 제작 도구예요. 사람뿐 아니라 코딩 에이전트도 같은 작업 흐름으로 써서, 반복 제작을 더 쉽게 맞출 수 있어요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/lidge-ai/ima2-gen/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="Grok 6개로 미디어팀 — ima2-gen 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="이미지와 영상을 여러 AI로 한곳에서 만들고 고치는 로컬 중심 제작 도구예요. 사람뿐 아니라 코딩 에이전트도 같은 작업 흐름으로 써서, 반복 제작을 더 쉽게 맞출 수 있어요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/lidge-ai/ima2-gen/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/lidge-ai__ima2-gen.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204m">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "ima2-gen", "alternateName": "Grok 6개로 미디어팀", "description": "이미지와 영상을 여러 AI로 한곳에서 만들고 고치는 로컬 중심 제작 도구예요. 사람뿐 아니라 코딩 에이전트도 같은 작업 흐름으로 써서, 반복 제작을 더 쉽게 맞출 수 있어요.", "codeRepository": "https://github.com/lidge-ai/ima2-gen", "url": "https://concrew-maker.github.io/repoforest/r/lidge-ai/ima2-gen/", "image": "https://concrew-maker.github.io/repoforest/img/lidge-ai__ima2-gen.png", "keywords": "영상·음성, AI 에이전트, ai-agent, gemini, grok, image-generation, local-first, mcp, node-editor, openai", "programmingLanguage": "TypeScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › ima2-gen</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">lidge-ai /</p>
+    <h1 class="pg-title">ima2-gen</h1>
+    <p class="pg-ko">Grok 6개로 미디어팀</p>
+    <div class="pg-tags"><span class="tag">영상·음성</span><span class="tag">AI 에이전트</span><span class="tag">★ 934</span><span class="tag">TypeScript</span></div>
+    <div class="pg-img"><img src="../../../img/lidge-ai__ima2-gen.png" alt="Grok 6개로 미디어팀 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/lidge-ai/ima2-gen">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>这也太他妈牛了……
+
+只用 6 个 Grok Bot，就能搭起你自己的 AI 媒体帝国。
+
+一支能盯热点、挖突发新闻、研究竞品、做内容、做视觉、再发到多个平台的团队。
+
+这里有 12 个 GitHub 项目，用来搭你自己的 AI 媒体团队：
+
+找趋势、故事和机会
+
+01 / Trend Opportunity Radar → 用原始信源研究社交趋势、受众问题、竞品和内容机会。
+
+02 / AI News Brief → 从 RSS、Reddit、Hacker News、X、YouTube 和 GitHub 收集新闻，再筛选、排序并摘要重要报道。
+
+03 / News Intelligence Digest → 追踪新闻源、合并重复报道、按你的主题给文章打分，并发送每日 AI 摘要。
+
+04 / MediaRAG → 把 RSS 订阅变成可搜索的新闻研究系统，支持文章聚类、向量、摘要和研究简报。
+
+做内容和视觉
+
+05 / Social Media Agent → 按品牌规范、自定义版式、AI 出图和文案，做 Instagram 帖和轮播。
+
+06 / Open Creative Agent → 用专职 AI 智能体做调研、设计、出图、视频、海报和文章。
+
+07 / ima2-gen → 用 Grok、Gemini、OpenAI 和 ComfyUI 工作流生成和编辑图片、视频。
+
+08 / Stencil → 开源视觉编辑器，做社交图、轮播和视频场景，AI 智能体可以直接操作。
+
+发布、自动化和衡量
+
+09 / SocialFlow → AI 社媒工作流引擎，覆盖内容规划、品牌语气、写草稿、出图和发布自动化。
+
+10 / PostSider → 通过 33 个社交平台连接器排期和发布，并提供给 AI 智能体用的 API 和 MCP 服务。
+
+11 / Hype Engine → 自托管社交发布，带排期、内容日历、数据分析和可视化自动化工作流。
+
+12 / Daily Social Report → 汇总 X、YouTube、LinkedIn、Instagram 和 TikTok 的数据，自动生成每日报告。
+
+6 个 Bot 的 AI 媒体团队：
+
+01 / 趋势侦察 → 盯趋势、突发新闻、细分讨论和爆款话题。
+02 / 研究分析 → 核信源、查竞品，把信息整理成能用的简报。
+03 / 媒体策略 → 选题、定角度、排发布日历。
+04 / 内容写作 → 写帖、长帖、文章、脚本和各平台文案。
+05 / 创意总监 → 出图、轮播、缩略图和视频素材。
+06 / 发布管理 → 排期发布、管分发、追效果。
+
+一个总协调统筹这 6 个 Bot，分配任务，把整条链路串起来。
+
+完整流程：
+
+发现趋势 → 调研 → 策略 → 内容 → 设计 → 发布 → 复盘。
+
+这支团队能同时跑多个内容渠道、覆盖不同主题，让你的媒体业务每天转起来。
+
+你定方向，Grok Bot 干活。
+
+收藏这条。搭你自己的 AI 媒体帝国。</blockquote><figcaption>@Timojoy713 · <a href="https://x.com/Timojoy713/status/2129432958897402045" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 이미지와 영상을 여러 AI로 한곳에서 만들고 고치는 로컬 중심 제작 도구예요. 사람뿐 아니라 코딩 에이전트도 같은 작업 흐름으로 써서, 반복 제작을 더 쉽게 맞출 수 있어요.</p>
+      <p class="en">깃허브 소개: Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>여러 AI로 이미지·영상 제작</li><li>같은 작업 흐름 다시 재현하기</li><li>에이전트가 비주얼 작업 실행</li><li>콘텐츠 제작 파이프라인 구성</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/lidge-ai/ima2-gen 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/lidge-ai/ima2-gen 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/lidge-ai/ima2-gen</code><button class="copy" type="button" data-copy="git clone https://github.com/lidge-ai/ima2-gen">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/lidge-ai/ima2-gen" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/Timojoy713/status/2129432958897402045" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>
