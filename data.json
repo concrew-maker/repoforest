@@ -1,7 +1,729 @@
 {
- "updated_at": 1796616249,
- "count": 195,
+ "updated_at": 1796684736,
+ "count": 209,
  "cards": [
+  {
+   "slug": "zenstory-ai/drama-skills",
+   "name": "drama-skills",
+   "owner": "zenstory-ai",
+   "github": "https://github.com/zenstory-ai/drama-skills",
+   "description": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
+   "stars": 5486,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-short-drama",
+    "ai-video",
+    "aigc",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex"
+   ],
+   "tweet_url": "https://x.com/TBJorry/status/2129914942266753532",
+   "tweet_title": "AI 숏폼·드라마 만들고 싶은데",
+   "tweet_author": "@TBJorry",
+   "thumb": "img/zenstory-ai__drama-skills.png",
+   "thumb_src": "github",
+   "ko_title": "121개 무료 숏폼 제작 스킬",
+   "summary": "AI로 숏폼이나 짧은 드라마를 만들 때, 무엇부터 시켜야 할지 순서대로 잡아주는 무료 스킬 모음이에요. 기획, 대본, 캐릭터 설정, 장면 구성, 영상 프롬프트, 검수까지 한 번에 이어서 써볼 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "숏폼 드라마 기획부터 순서 잡기",
+    "캐릭터·장면 설정 안 깨지게 정리",
+    "컷별 이미지·영상 프롬프트 만들기",
+    "대사를 줄이고 행동 중심 대본 다듬기"
+   ],
+   "install": [
+    "git clone https://github.com/zenstory-ai/drama-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/zenstory-ai/drama-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "AI 숏폼·드라마 만들고 싶은데\n뭘 어떻게 시켜야 할지 막막한 저 같은 분들,\n\nAI 영상 제작 스킬 121개를 단계별로\n모아둔 무료 모음집이 있음.\n\n단순 프롬프트가 아니라 AI한테 '보조 작가·감독'\n매뉴얼을 장착시키는 스킬들이라\n\n기획 → 대본 → 캐릭터 고정 → 콘티 → 영상\n프롬프트 → 검수까지 순서대로 뽑아줌.\n\n121개 다 뒤질 필요 없이\nAI 앱 GPT·클로드·제미나이 채팅 켜고\n인기 대표 스킬 링크만 채팅창에 던지면 끝.\n\n1️⃣ 영상 제작 올인원 drama-skills (★5.4k)\n캐릭터·장면 설정을 따로 정리해서 장면이 바뀌어도\n안 깨지게 잡고, 이미지 프롬프트랑 영상 프롬프트를 따로 짜줌\n>> 이 스킬들의 SKILL.md까지 읽고 내 보조\n작가처럼 진행해 줘. '우리 집 고양이가 집사 몰래\n야식 배달 시켜 먹는 15초 반전 릴스' 만들 건데,\n캐릭터 설정부터 나한테 질문해서 잡고 컷별 영어\n프롬프트 짜줘<<\n\n2️⃣ 대사·장면 작법 screenwriting-skills(★2.3k)\n유명 대본 스토리 책 47권에서 뽑은 27개 대본 코칭 스킬.\n한국·일본·미국·프랑스 드라마 사례까지 담겨 있어서\n설명 대사 빼고 행동으로 보여주는 장면 만드는데 강함\n\n>> 이 작법 스킬들의\nSKILL.md까지 읽고 내 대본 선생님처럼 봐줘.\n내가 짠 1분 반전 숏폼 줄거리인데, 설명 대사 다\n빼고 행동으로 보여주게 첨삭해줘.<<\n\n중국어 기반 스킬이 많아서 한국어로 질문하고\n영어 프롬프트로 뽑아줘 붙이면 편함.\n\nAI 영상 고수분들이야 필요 없겠지만,\n입문겸 처음 감 잡을때는 그래도 도움될 것 같음.\n\n나머지 121개 AI 영상 스킬 전체 구경은 여기 👇",
+   "added_at": 1796683992
+  },
+  {
+   "slug": "jtydhr88/screenwriting-skills",
+   "name": "screenwriting-skills",
+   "owner": "jtydhr88",
+   "github": "https://github.com/jtydhr88/screenwriting-skills",
+   "description": "Professional agent skills for screenwriting, television writing and dramaturgy",
+   "stars": 2279,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "skills"
+   ],
+   "tweet_url": "https://x.com/TBJorry/status/2129914942266753532",
+   "tweet_title": "AI 숏폼·드라마 만들고 싶은데",
+   "tweet_author": "@TBJorry",
+   "thumb": "img/jtydhr88__screenwriting-skills.png",
+   "thumb_src": "github",
+   "ko_title": "대사 힘 빼주는 작법 스킬 27개",
+   "summary": "AI로 드라마나 숏폼 대본을 만들 때, 설명만 많은 대사를 줄이고 장면으로 보여주게 도와주는 무료 스킬 모음이에요. 유명 대본·스토리 책 47권을 바탕으로 만든 작법 코칭용 자료라서, AI를 내 대본 선생님처럼 붙여 쓰기 좋아요.",
+   "oneliner": "",
+   "uses": [
+    "설명 대사 줄이고 장면 첨삭하기",
+    "반전 숏폼 줄거리 더 자연스럽게 다듬기",
+    "드라마·영상용 캐릭터 행동 설계하기",
+    "GPT·클로드에 넣고 대본 코치로 쓰기"
+   ],
+   "install": [
+    "git clone https://github.com/jtydhr88/screenwriting-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/jtydhr88/screenwriting-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "AI 숏폼·드라마 만들고 싶은데\n뭘 어떻게 시켜야 할지 막막한 저 같은 분들,\n\nAI 영상 제작 스킬 121개를 단계별로\n모아둔 무료 모음집이 있음.\n\n단순 프롬프트가 아니라 AI한테 '보조 작가·감독'\n매뉴얼을 장착시키는 스킬들이라\n\n기획 → 대본 → 캐릭터 고정 → 콘티 → 영상\n프롬프트 → 검수까지 순서대로 뽑아줌.\n\n121개 다 뒤질 필요 없이\nAI 앱 GPT·클로드·제미나이 채팅 켜고\n인기 대표 스킬 링크만 채팅창에 던지면 끝.\n\n1️⃣ 영상 제작 올인원 drama-skills (★5.4k)\n캐릭터·장면 설정을 따로 정리해서 장면이 바뀌어도\n안 깨지게 잡고, 이미지 프롬프트랑 영상 프롬프트를 따로 짜줌\n>> 이 스킬들의 SKILL.md까지 읽고 내 보조\n작가처럼 진행해 줘. '우리 집 고양이가 집사 몰래\n야식 배달 시켜 먹는 15초 반전 릴스' 만들 건데,\n캐릭터 설정부터 나한테 질문해서 잡고 컷별 영어\n프롬프트 짜줘<<\n\n2️⃣ 대사·장면 작법 screenwriting-skills(★2.3k)\n유명 대본 스토리 책 47권에서 뽑은 27개 대본 코칭 스킬.\n한국·일본·미국·프랑스 드라마 사례까지 담겨 있어서\n설명 대사 빼고 행동으로 보여주는 장면 만드는데 강함\n\n>> 이 작법 스킬들의\nSKILL.md까지 읽고 내 대본 선생님처럼 봐줘.\n내가 짠 1분 반전 숏폼 줄거리인데, 설명 대사 다\n빼고 행동으로 보여주게 첨삭해줘.<<\n\n중국어 기반 스킬이 많아서 한국어로 질문하고\n영어 프롬프트로 뽑아줘 붙이면 편함.\n\nAI 영상 고수분들이야 필요 없겠지만,\n입문겸 처음 감 잡을때는 그래도 도움될 것 같음.\n\n나머지 121개 AI 영상 스킬 전체 구경은 여기 👇",
+   "added_at": 1796683992
+  },
+  {
+   "slug": "cathrynlavery/diagram-design",
+   "name": "diagram-design",
+   "owner": "cathrynlavery",
+   "github": "https://github.com/cathrynlavery/diagram-design",
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "stars": 76189,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "diagrams",
+    "drawio",
+    "mermaid",
+    "svg"
+   ],
+   "tweet_url": "https://x.com/0xGky/status/2116653439895712002",
+   "tweet_title": "好家伙！GitHub 上一个 Star 数 6.3 万的 AI Skill，对内容创作者来说简直是天降福音！",
+   "tweet_author": "@0xGky",
+   "thumb": "img/cathrynlavery__diagram-design.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "63만 스타 AI 그림 비서",
+   "summary": "긴 설명이나 복잡한 흐름을 말로 주면, 보기 좋은 도표로 바로 바꿔 주는 AI 스킬이에요. 예전엔 반나절 걸리던 설명용 그림 작업을 대신해 주고, 한 파일(HTML+SVG)로 깔끔하게 만들어 줘요.",
+   "oneliner": "",
+   "uses": [
+    "긴 글 내용을 한눈에 도표화",
+    "PPT 발표용 흐름도 빠르게 제작",
+    "지식 카드용 설명 그림 만들기",
+    "업무 절차와 보고 내용 정리"
+   ],
+   "install": [
+    "npx skills add cathrynlavery/diagram-design",
+    "/plugin marketplace add cathrynlavery/diagram-design",
+    "/plugin install diagram-design@diagram-design"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/cathrynlavery/diagram-design 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/yJ_AebEZTlE",
+   "hashtags": [
+    "diagramdesign",
+    "오픈소스",
+    "깃허브",
+    "다이어그램",
+    "클로드코드",
+    "코덱스",
+    "AI도구",
+    "개발자"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "好家伙！GitHub 上一个 Star 数 6.3 万的 AI Skill，对内容创作者来说简直是天降福音！\n\n项目名为 diagram-design，能把长篇大论、复杂流程、知识脉络直接转化成专业又养眼的可视化图表。\n\n写文章找配图、做 PPT、做知识卡片、理顺工作流程、筹备汇报，全都能用得上。\n\n搁以前画一张图得折腾大半天，如今直接让 AI 代劳设计！",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "stablyai/orca",
+   "name": "orca",
+   "owner": "stablyai",
+   "github": "https://github.com/stablyai/orca",
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "stars": 163124,
+   "language": "TypeScript",
+   "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex",
+    "ghostty",
+    "grok-bot"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/stablyai__orca.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 구독 하나로 봇 떼굴리기",
+   "summary": "이미 쓰고 있는 AI 구독을 그대로 써서 여러 작업용 봇을 한꺼번에 돌려주는 앱이에요. 컴퓨터, 휴대폰, 원격 환경에서도 실행할 수 있어서 여기저기서 같은 작업을 이어가기 좋아요.",
+   "oneliner": "",
+   "uses": [
+    "여러 AI 봇 작업 한 번에 실행",
+    "내 AI 구독 그대로 묶어서 활용",
+    "컴퓨터·휴대폰에서 이어서 작업",
+    "원격 환경에서 봇 작업 돌리기"
+   ],
+   "install": [
+    "git clone https://github.com/stablyai/orca"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/stablyai/orca 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "firecrawl/firecrawl",
+   "name": "firecrawl",
+   "owner": "firecrawl",
+   "github": "https://github.com/firecrawl/firecrawl",
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "stars": 217980,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler",
+    "data-extraction",
+    "html-to-markdown"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/firecrawl__firecrawl.png",
+   "thumb_src": "github",
+   "ko_title": "URL만 넣으면 웹내용 추출",
+   "summary": "웹사이트 주소를 넣으면, 그 안의 내용을 AI가 읽기 쉬운 형태로 뽑아주는 도구예요. 복잡한 웹페이지를 그대로 쓰지 않고, 마크다운 같은 깔끔한 텍스트로 바꿔서 에이전트나 자동화에 붙일 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "웹페이지 본문을 글 형태로 추출",
+    "AI 챗봇에 사이트 정보 연결",
+    "리서치용 웹자료를 깔끔히 수집",
+    "반복 복붙 없이 데이터 정리"
+   ],
+   "install": [
+    "git clone https://github.com/firecrawl/firecrawl"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/firecrawl/firecrawl 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "zhouxiaoka/autoclip",
+   "name": "autoclip",
+   "owner": "zhouxiaoka",
+   "github": "https://github.com/zhouxiaoka/autoclip",
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "stars": 23000,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin",
+    "instagram-reels",
+    "local-first"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/zhouxiaoka__autoclip.png",
+   "thumb_src": "github",
+   "ko_title": "오퍼스클립 대신 무료 컷편집",
+   "summary": "긴 영상이나 팟캐스트를 짧은 쇼츠용 영상으로 자동 잘라주는 데스크톱 도구예요. 자막, 썸네일, 제목까지 한 번에 만들 수 있고, 구독료 없이 내 컴퓨터에서 돌리는 방식이에요.",
+   "oneliner": "",
+   "uses": [
+    "팟캐스트를 쇼츠로 재가공",
+    "강의·인터뷰 하이라이트 추출",
+    "자막·썸네일·제목 자동 생성",
+    "유튜브 쇼츠·릴스용 변환"
+   ],
+   "install": [
+    "git clone https://github.com/zhouxiaoka/autoclip"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/zhouxiaoka/autoclip 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "마케팅·SNS"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "jingyaogong/minimind",
+   "name": "minimind",
+   "owner": "jingyaogong",
+   "github": "https://github.com/jingyaogong/minimind",
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "stars": 75942,
+   "language": "Python",
+   "topics": [
+    "artificial-intelligence",
+    "large-language-model"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/jingyaogong__minimind.png",
+   "thumb_src": "github",
+   "ko_title": "2시간에 내 AI 직접 훈련",
+   "summary": "내 전용 작은 AI 언어 모델을 처음부터 만들어 보는 학습용 깃허브예요. 약 64M 규모 모델을 GPU 1장으로 훈련하는 흐름을 따라가며, AI가 어떻게 만들어지는지 감 잡기 좋아요.",
+   "oneliner": "",
+   "uses": [
+    "AI 모델 학습 과정을 익힐 때",
+    "내 전용 소형 AI 실험할 때",
+    "LLM 구조를 손으로 배울 때"
+   ],
+   "install": [
+    "git clone https://github.com/jingyaogong/minimind"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/jingyaogong/minimind 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "공부·글쓰기",
+    "개발 도구"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "elementalsouls/Claude-BugHunter",
+   "name": "Claude-BugHunter",
+   "owner": "elementalsouls",
+   "github": "https://github.com/elementalsouls/Claude-BugHunter",
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "stars": 36313,
+   "language": "Python",
+   "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd",
+    "claude",
+    "claude-code"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/elementalsouls__claude-bughunter.png",
+   "thumb_src": "github",
+   "ko_title": "85개 스킬로 버그 찾는 도구",
+   "summary": "웹사이트나 API 같은 온라인 서비스의 약점을 찾아보는 데 쓰는 Claude Code용 도구 모음이에요. 가짜 공격처럼 점검해 보면서, 놓치기 쉬운 보안 문제를 체계적으로 살펴보게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "웹·API 약점 점검 흐름 정리",
+    "버그 바운티 탐색 항목 확인",
+    "보안 테스트용 명령 빠르게 실행",
+    "취약점 유형별 체크리스트 활용"
+   ],
+   "install": [
+    "git clone https://github.com/elementalsouls/Claude-BugHunter"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/elementalsouls/Claude-BugHunter 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "개발 도구"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "obra/superpowers",
+   "name": "superpowers",
+   "owner": "obra",
+   "github": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "stars": 334424,
+   "language": "Shell",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/obra__superpowers.png",
+   "thumb_src": "github",
+   "ko_title": "설계부터 시키는 AI개발법",
+   "summary": "코드만 바로 쓰게 하지 않고, 먼저 설계와 규칙부터 잡게 만드는 AI 작업 틀이에요. AI가 생각나는 대로 막 만들기보다, 정리된 순서로 구현하고 검토하게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "기능 만들기 전 요구사항 정리",
+    "AI로 구현·리뷰 순서 맞추기",
+    "즉흥 코딩 줄이고 개발 흐름 통일",
+    "여러 AI 작업 방식을 팀에 공유"
+   ],
+   "install": [
+    "git clone https://github.com/obra/superpowers"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/obra/superpowers 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "p-e-w/heretic",
+   "name": "heretic",
+   "owner": "p-e-w",
+   "github": "https://github.com/p-e-w/heretic",
+   "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "stars": 46270,
+   "language": "Python",
+   "topics": [
+    "abliteration",
+    "anti-censorship",
+    "anticensorship",
+    "censorship",
+    "censorship-resistance",
+    "llm",
+    "transformer"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/p-e-w__heretic.png",
+   "thumb_src": "github",
+   "ko_title": "검열 해제하는 AI 조정툴",
+   "summary": "이미 공개된 언어 모델을 다시 학습시키지 않고 손봐서 성격을 바꾸는 도구예요. 검열을 줄이거나, 지나치게 맞장구치는 말투와 장황함을 덜하게 설정으로 조절할 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "로컬 AI 답변 톤 바꾸기",
+    "검열 줄인 모델 실험하기",
+    "장황한 출력 줄여 보기",
+    "과한 맞장구 성향 낮추기"
+   ],
+   "install": [
+    "git clone https://github.com/p-e-w/heretic"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/p-e-w/heretic 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "기타"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "n8n-io/nod",
+   "name": "nod",
+   "owner": "n8n-io",
+   "github": "https://github.com/n8n-io/nod",
+   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+   "stars": 7099,
+   "language": "TypeScript",
+   "topics": [
+    "agents",
+    "ai-agent",
+    "ai-assistant",
+    "anthropic",
+    "automation",
+    "browser-automation",
+    "computer-use",
+    "electron"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/n8n-io__nod.png",
+   "thumb_src": "github",
+   "ko_title": "체험판 해지까지 대신하는 AI",
+   "summary": "이건 자기 전용 컴퓨터를 가진 개인용 AI 비서예요. 실제 웹사이트에 들어가 청구 확인, 통화 준비, 체험판 해지 같은 귀찮은 일을 대신하고, 위험한 행동은 실행 전에 물어봐요.",
+   "oneliner": "",
+   "uses": [
+    "밀린 청구서 확인·독촉 챙기기",
+    "통화 전 필요한 정보 미리 정리",
+    "체험판·구독 해지 대신 처리",
+    "실제 웹사이트 클릭 작업 자동화"
+   ],
+   "install": [
+    "git clone https://github.com/n8n-io/nod"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/n8n-io/nod 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "mvanhorn/last30days-skill",
+   "name": "last30days-skill",
+   "owner": "mvanhorn",
+   "github": "https://github.com/mvanhorn/last30days-skill",
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "stars": 81908,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot",
+    "command-line",
+    "data-science",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "tweet_url": "https://x.com/so_ainsight/status/2129775417666191529",
+   "tweet_title": "今週GitHubで急上昇したAIリポジトリ10選：🚀",
+   "tweet_author": "@so_ainsight",
+   "thumb": "img/mvanhorn__last30days-skill.png",
+   "thumb_src": "github",
+   "ko_title": "15곳 뒤져 한 번에 정리",
+   "summary": "궁금한 주제를 입력하면 레딧, X, 유튜브, 해커뉴스 등 15곳이 넘는 곳을 한꺼번에 찾아줘요. 흩어진 최신 반응과 정보를 모아서 한 번에 보기 좋게 정리해 주는 리서치용 도구예요.",
+   "oneliner": "",
+   "uses": [
+    "주제별 최신 반응 빠르게 모으기",
+    "여러 커뮤니티 의견 한눈에 비교",
+    "영상·SNS·뉴스 흐름 같이 조사",
+    "아이디어 검증용 자료 초안 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/mvanhorn/last30days-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/mvanhorn/last30days-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "마케팅·SNS"
+   ],
+   "tweet_body": "今週GitHubで急上昇したAIリポジトリ10選：🚀\n\n1. orca\n契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。\n\n2. firecrawl\nサイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。\n\n3. autoclip\nポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。\n\n4. minimind\nゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。\n\n5. Claude-BugHunter\nネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。\n\n6. superpowers\nコードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。\n\n7. heretic\n再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。\n\n8. nod\n専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。\n\n9. diagram-design\nClaude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。\n\n10. last30days-skill\n選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。\n\n10件の詳細はリプ欄へ👇",
+   "added_at": 1796683991
+  },
+  {
+   "slug": "RemiFM/USB-LiDAR-VL53L9",
+   "name": "USB-LiDAR-VL53L9",
+   "owner": "RemiFM",
+   "github": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
+   "stars": 1304,
+   "language": "C",
+   "topics": [
+    "kicad",
+    "lidar",
+    "vl53l9",
+    "vl53l9cx"
+   ],
+   "tweet_url": "https://x.com/taziku_co/status/2129722833685356690",
+   "tweet_title": "約50ドルでスマートフォンに3D LiDARを後付け。",
+   "tweet_author": "@taziku_co",
+   "thumb": "img/remifm__usb-lidar-vl53l9.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "50달러로 폰에 3D 라이다",
+   "summary": "스마트폰에 USB-C로 꽂아 쓰는 초소형 3D 거리 센서예요. 약 50달러로 최대 8.8m 거리와 한 번에 최대 2,268개 깊이 정보를 받아서, 3D 스캔 같은 일을 더 가깝게 만들어요.",
+   "oneliner": "",
+   "uses": [
+    "스마트폰 연결 3D 스캔 실험",
+    "로봇 거리 인식 장치 만들기",
+    "드론 주변 감지 테스트하기",
+    "피지컬 AI 센서 개발 입문"
+   ],
+   "install": [
+    "git clone https://github.com/RemiFM/USB-LiDAR-VL53L9"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/RemiFM/USB-LiDAR-VL53L9 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "개발 도구",
+    "기타"
+   ],
+   "tweet_body": "約50ドルでスマートフォンに3D LiDARを後付け。\n\nUSB-C接続で、1フレームあたり最大2,268点の深度情報を取得し、最大8.8mまで測距できるオープンソースハードウェア。\n\n3Dスキャンやロボット、ドローンなど、フィジカルAIの開発が身近になる。",
+   "added_at": 1796683990
+  },
+  {
+   "slug": "wrong-nebula/sculta",
+   "name": "sculta",
+   "owner": "wrong-nebula",
+   "github": "https://github.com/wrong-nebula/sculta",
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "stars": 12652,
+   "language": "Rust",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+   ],
+   "tweet_url": "https://x.com/circlekinakoboo/status/2129553945798271167",
+   "tweet_title": "Blenderの953MBに対して、1.8MB。",
+   "tweet_author": "@circlekinakoboo",
+   "thumb": "img/wrong-nebula__sculta.png",
+   "thumb_src": "github",
+   "ko_title": "3일만에 7700스타 3D툴",
+   "summary": "AI가 3D 모델을 만들 때 쓰기 좋게, 무거운 블렌더를 아주 가볍게 다시 만든 오픈소스예요. 용량이 1.2MB 수준이고 GPU 없이도 돌아가서, AI 에이전트가 더 빠르고 가볍게 3D 작업하게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 3D 모델 자동 생성할 때",
+    "클로드 코드와 연결해 모델링할 때",
+    "명령어로 가볍게 3D 변환할 때",
+    "MCP 서버로 AI 도구에 붙일 때"
+   ],
+   "install": [
+    "git clone https://github.com/wrong-nebula/sculta"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/wrong-nebula/sculta 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "Blenderの953MBに対して、1.8MB。\n\nAIに3Dモデルを作らせる前提で、Rustで作り直された「Forma」というオープンソースが出てます。公開から3日でGitHubのスターが7,700を超えたそうです。\n\n数字がすごくて、書き出しは約85倍速、メモリは223MB→6.1MB。AIが消費するトークンも約71%減って、モデリングの成功率は79.1%→95.5%に上がったとか。GPUも要らないそうです。\n\n人間が触る前提の重い道具が、AIが使う前提だとここまで軽くなる。ゲーム制作の道具も、数年後には「AIが使う版」が別に生まれてるのかもしれません。\n\nGitHubはこちら\n\nMCPやSkillに対応していて、CodexやClaude Codeからも使える設計だそうです。",
+   "added_at": 1796683989
+  },
+  {
+   "slug": "lukasz-madon/awesome-remote-job",
+   "name": "awesome-remote-job",
+   "owner": "lukasz-madon",
+   "github": "https://github.com/lukasz-madon/awesome-remote-job",
+   "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+   "stars": 54164,
+   "language": null,
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "list"
+   ],
+   "tweet_url": "https://x.com/zhangmingran3/status/2129773875529691591",
+   "tweet_title": "求职的和失业的",
+   "tweet_author": "@zhangmingran3",
+   "thumb": "img/lukasz-madon__awesome-remote-job.png",
+   "thumb_src": "github",
+   "ko_title": "실업자도 찾는 재택일자리",
+   "summary": "재택근무 일자리와 구직 자료를 한곳에 모아둔 깃허브 목록이에요. 일자리를 새로 찾는 분이나 출퇴근 없는 일을 원하는 분에게 바로 도움돼요.",
+   "oneliner": "",
+   "uses": [
+    "재택 채용 사이트 한 번에 찾기",
+    "원격근무 구직 자료 모아보기",
+    "이직용 해외 리모트 정보 찾기"
+   ],
+   "install": [
+    "git clone https://github.com/lukasz-madon/awesome-remote-job"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/lukasz-madon/awesome-remote-job 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "돈·투자",
+    "기타"
+   ],
+   "tweet_body": "求职的和失业的\n\n你们会感谢我的",
+   "added_at": 1796683986
+  },
   {
    "slug": "addyosmani/agent-skills",
    "name": "agent-skills",
@@ -3051,66 +3773,6 @@
     "디자인·웹"
    ],
    "tweet_body": "별 10.2만 개 받은 'AI 티 안 나는 페이지' 스킬\n\n코딩 AI한테 웹페이지 만들어달라고 하면\n어디서 본 듯한 그 템플릿 느낌 나오잖아\n\n이 스킬은 그 뻔한 AI 페이지를 안 나오게 하려고 만든 거임\n소개 문구가 코딩 에이전트한테 '취향'을 붙여준다는 거\n\n이름은 taste-skill\nLeonxlnx라는 개발자 저장소고\n올해 2월에 올라왔는데 별이 10.2만 개 ㄷㄷ\n\n뭘 붙여주냐면 크게 세 가지\n\n1. 아트 디렉션\n그냥 대충 예쁘게가 아니라\n전체 분위기랑 방향부터 잡고 들어가게 하는 쪽\n\n2. 레퍼런스 이미지\n참고할 이미지를 기준으로 삼아서 만들게 함\n말로 \"좀 고급지게\" 하는 것보다 훨씬 덜 헤맬듯\n\n3. 브라우저 체크\n만들고 끝이 아니라\n실제 브라우저에서 어떻게 보이는지 확인하는 단계까지\n\n돌리는 곳은 클로드 코드 같은 코딩 에이전트\n설치 방법은 저장소 README에 있으니까 거기 순서대로 보는 게 제일 정확함\n\n어디에 써먹냐면\n부업으로 파는 상품 소개 랜딩페이지\n이직용 포트폴리오 사이트\n회사 이벤트 페이지 시안 같은 거\n\n이런 건 디자이너 따로 쓰기엔 애매하고\nAI로 뽑자니 티가 너무 나서 쓰기 민망했던 영역이라\n딱 그 중간을 노린 느낌임\n\n개인적으로 별이 이렇게 몰린 건\n기능이 대단해서라기보다\n다들 AI로 만든 거 티 나는 게 싫었던 거라고 봄\n\n이제 AI가 만든 건지 사람이 만든 건지 진짜 구분 안 될 것 같아서 그게 좀 무섭긴 함",
-   "added_at": 1796254603
-  },
-  {
-   "slug": "cathrynlavery/diagram-design",
-   "name": "diagram-design",
-   "owner": "cathrynlavery",
-   "github": "https://github.com/cathrynlavery/diagram-design",
-   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "stars": 76189,
-   "language": "HTML",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "codex",
-    "data-visualization",
-    "diagrams",
-    "drawio",
-    "mermaid",
-    "svg"
-   ],
-   "tweet_url": "https://x.com/0xGky/status/2116653439895712002",
-   "tweet_title": "好家伙！GitHub 上一个 Star 数 6.3 万的 AI Skill，对内容创作者来说简直是天降福音！",
-   "tweet_author": "@0xGky",
-   "thumb": "img/cathrynlavery__diagram-design.jpg",
-   "thumb_src": "tweet",
-   "ko_title": "63만 스타 AI 그림 비서",
-   "summary": "긴 설명이나 복잡한 흐름을 말로 주면, 보기 좋은 도표로 바로 바꿔 주는 AI 스킬이에요. 예전엔 반나절 걸리던 설명용 그림 작업을 대신해 주고, 한 파일(HTML+SVG)로 깔끔하게 만들어 줘요.",
-   "oneliner": "",
-   "uses": [
-    "긴 글 내용을 한눈에 도표화",
-    "PPT 발표용 흐름도 빠르게 제작",
-    "지식 카드용 설명 그림 만들기",
-    "업무 절차와 보고 내용 정리"
-   ],
-   "install": [
-    "npx skills add cathrynlavery/diagram-design",
-    "/plugin marketplace add cathrynlavery/diagram-design",
-    "/plugin install diagram-design@diagram-design"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/cathrynlavery/diagram-design 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": "https://youtube.com/shorts/yJ_AebEZTlE",
-   "hashtags": [
-    "diagramdesign",
-    "오픈소스",
-    "깃허브",
-    "다이어그램",
-    "클로드코드",
-    "코덱스",
-    "AI도구",
-    "개발자"
-   ],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
-   ],
-   "tweet_body": "好家伙！GitHub 上一个 Star 数 6.3 万的 AI Skill，对内容创作者来说简直是天降福音！\n\n项目名为 diagram-design，能把长篇大论、复杂流程、知识脉络直接转化成专业又养眼的可视化图表。\n\n写文章找配图、做 PPT、做知识卡片、理顺工作流程、筹备汇报，全都能用得上。\n\n搁以前画一张图得折腾大半天，如今直接让 AI 代劳设计！",
    "added_at": 1796254603
   },
   {

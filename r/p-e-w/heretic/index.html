@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>검열 해제하는 AI 조정툴 — heretic 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="이미 공개된 언어 모델을 다시 학습시키지 않고 손봐서 성격을 바꾸는 도구예요. 검열을 줄이거나, 지나치게 맞장구치는 말투와 장황함을 덜하게 설정으로 조절할 수 있어요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/p-e-w/heretic/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="검열 해제하는 AI 조정툴 — heretic 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="이미 공개된 언어 모델을 다시 학습시키지 않고 손봐서 성격을 바꾸는 도구예요. 검열을 줄이거나, 지나치게 맞장구치는 말투와 장황함을 덜하게 설정으로 조절할 수 있어요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/p-e-w/heretic/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/p-e-w__heretic.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204m">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "heretic", "alternateName": "검열 해제하는 AI 조정툴", "description": "이미 공개된 언어 모델을 다시 학습시키지 않고 손봐서 성격을 바꾸는 도구예요. 검열을 줄이거나, 지나치게 맞장구치는 말투와 장황함을 덜하게 설정으로 조절할 수 있어요.", "codeRepository": "https://github.com/p-e-w/heretic", "url": "https://concrew-maker.github.io/repoforest/r/p-e-w/heretic/", "image": "https://concrew-maker.github.io/repoforest/img/p-e-w__heretic.png", "keywords": "개발 도구, 기타, abliteration, anti-censorship, anticensorship, censorship, censorship-resistance, llm, transformer", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › heretic</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">p-e-w /</p>
+    <h1 class="pg-title">heretic</h1>
+    <p class="pg-ko">검열 해제하는 AI 조정툴</p>
+    <div class="pg-tags"><span class="tag">개발 도구</span><span class="tag">기타</span><span class="tag">★ 4.6만</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/p-e-w__heretic.png" alt="검열 해제하는 AI 조정툴 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/p-e-w/heretic">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>今週GitHubで急上昇したAIリポジトリ10選：🚀
+
+1. orca
+契約中のAIサブスクをそのまま使い、複数のbot（作業を代行するAI）を一度にまとめて走らせるアプリ。Claude CodeやCodexに対応し、パソコン・スマホ・リモートから動かせる。
+
+2. firecrawl
+サイトのURLを渡すと、中身をAIが読み取りやすいMarkdownなどの形に変換して取り出す仕組み。土台はソース公開型で、検索など一部の機能はクラウド版が担う。
+
+3. autoclip
+ポッドキャストや長尺動画を、字幕・サムネ・タイトル付きの短いクリップへ自動で切り出すデスクトップツール。中心の処理は手元のパソコンで動くローカル型で、サブスク不要。
+
+4. minimind
+ゼロから自分専用の小型LLM（言語モデル）を作る過程を学べる教材リポジトリ。約64Mの規模を、1枚のGPUで訓練する流れを追える。
+
+5. Claude-BugHunter
+ネット越しに届く範囲（Web・API・SaaS）の弱点を疑似攻撃で洗い出す、Claude Code向けの道具一式。85個のスキル（AIに足す拡張）と24種類の脆弱性クラス（弱点の型）を束ねる。
+
+6. superpowers
+コードを書くAIエージェントに、設計から実装・レビューまでの開発の進め方をまるごと仕込むフレームワーク。思いつきで書かせず、仕様を固めてから着手させる流儀。
+
+7. heretic
+再学習なしで、手元で動かす公開済みの言語モデルに手を入れるツール。検閲の解除や、過剰な同調・冗長な言い回しの抑制を設定で切り替える。
+
+8. nod
+専用のパソコンを持ち、実際のWebサイトで請求の催促や試用の解約といった雑務を片づける個人向けエージェント（n8n製）。ルールの範囲外の操作は実行前に承認を求め、使うモデルは自分で指定する。
+
+9. diagram-design
+Claude CodeやCursorなどで、資料に使える編集デザイン調の図を生成する機能。54種類の図に対応し、1ファイルで完結するHTML＋SVG形式で書き出す。
+
+10. last30days-skill
+選んだテーマを、Reddit・X・YouTube・Hacker Newsなど15以上の情報源から横断で調べ、結果を一つのまとめに束ねるリサーチ用スキル。コマンドを打つだけで最新動向を集められる。
+
+10件の詳細はリプ欄へ👇</blockquote><figcaption>@so_ainsight · <a href="https://x.com/so_ainsight/status/2129775417666191529" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 이미 공개된 언어 모델을 다시 학습시키지 않고 손봐서 성격을 바꾸는 도구예요. 검열을 줄이거나, 지나치게 맞장구치는 말투와 장황함을 덜하게 설정으로 조절할 수 있어요.</p>
+      <p class="en">깃허브 소개: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>로컬 AI 답변 톤 바꾸기</li><li>검열 줄인 모델 실험하기</li><li>장황한 출력 줄여 보기</li><li>과한 맞장구 성향 낮추기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/p-e-w/heretic 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/p-e-w/heretic 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/p-e-w/heretic</code><button class="copy" type="button" data-copy="git clone https://github.com/p-e-w/heretic">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/p-e-w/heretic" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/so_ainsight/status/2129775417666191529" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>
