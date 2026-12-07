@@ -1,5 +1,5 @@
 {
- "updated_at": 1796605233,
+ "updated_at": 1796605452,
  "count": 195,
  "cards": [
   {
@@ -933,8 +933,8 @@
    "tweet_url": "https://x.com/Timojoy713/status/2129432958897402045",
    "tweet_title": "这也太他妈牛了……",
    "tweet_author": "@Timojoy713",
-   "thumb": null,
-   "thumb_src": null,
+   "thumb": "img/lucasgrow__social-media-agent.png",
+   "thumb_src": "github",
    "ko_title": "6개 봇으로 SNS팀 꾸리기",
    "summary": "인스타그램 게시물과 캐러셀(넘겨보는 카드형 이미지)을 AI가 브랜드 톤에 맞춰 만들어주는 도구예요. 글, 이미지, 슬라이드까지 한 흐름으로 만들게 도와줘서 혼자서도 SNS 팀처럼 운영할 수 있어요.",
    "oneliner": "",
