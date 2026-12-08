@@ -1,6 +1,6 @@
 {
- "updated_at": 1796688390,
- "count": 209,
+ "updated_at": 1796689776,
+ "count": 214,
  "cards": [
   {
    "slug": "zenstory-ai/drama-skills",
@@ -957,6 +957,250 @@
    ],
    "tweet_body": "BU BİR ALTIN MADENİ\n\nGitHub’da Anthropic, yapay zekâ mühendisleri ve geliştirici topluluğu tarafından hazırlanan 600’den fazla yapay zekâ ajanı ve becerisi bulunuyor.\n\n→ [ (170 bin yıldız)\n\nGerçek bir şirket gibi yapılandırılmış 230’dan fazla ajan: mühendislik, tasarım, pazarlama, satış, ürün yönetimi, test, güvenlik ve destek.\n\nFinans, sağlık ve oyun geliştirme gibi alanlara özel departmanlar da bulunuyor.\n\n15’ten fazla kodlama aracıyla uyumlu.\n\n→ [ (43 bin yıldız)\n\n93 eklenti, 199 ajan, 185 beceri ve 103 komut.\n\nProgramlama, kod inceleme, hata ayıklama, altyapı, güvenlik ve test alanlarında uzman ajanlar.\n\nYalnızca ihtiyacınız olan eklentileri yükleyebilirsiniz.\n\n→ [ (37 bin yıldız)\n\nAnthropic’in iş alanlarına özel geliştirdiği eklentiler: satış, müşteri desteği, ürün yönetimi, pazarlama, hukuk, finans ve veri analizi.\n\n→ [ (21 bin yıldız)\n\nDoğrudan kullanabileceğiniz resmî ajanlar: günlük Slack ve GitHub özetleri, otomatik Sentry hata analizi, Slack ve Linear botları, müşteri destek ajanı ve finansal veri analisti.\n\n→ [ (120 bin yıldız)\n\nYazılım geliştirme sürecinin tamamını kapsayan 26 beceri: gereksinim analizi, teknik dokümantasyon, test odaklı geliştirme, tarayıcı testleri, güvenlik incelemeleri ve CI/CD.",
    "added_at": 1796603449
+  },
+  {
+   "slug": "coreyhaines31/marketingskills",
+   "name": "marketingskills",
+   "owner": "coreyhaines31",
+   "github": "https://github.com/coreyhaines31/marketingskills",
+   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "stars": 65013,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2129522487373484205",
+   "tweet_title": "vibe coding ile ürünü yaptınız, sonra marketing…",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/coreyhaines31__marketingskills.png",
+   "thumb_src": "github",
+   "ko_title": "64K 스타 마케팅팀 스킬팩",
+   "summary": "제품은 만들었는데 홍보가 막막할 때, 클로드 코드에 바로 붙여 쓰는 마케팅 스킬 모음이에요. 앱스토어 최적화, 출시 준비, 가격 책정, 콜드 이메일까지 한 번에 챙길 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "앱스토어 소개글 점검받기",
+    "출시 전 홍보 체크리스트 만들기",
+    "가격·결제 화면 문구 다듬기",
+    "콜드 이메일 초안 빠르게 쓰기"
+   ],
+   "install": [
+    "git clone https://github.com/coreyhaines31/marketingskills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/coreyhaines31/marketingskills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "마케팅·SNS",
+    "AI 에이전트"
+   ],
+   "tweet_body": "vibe coding ile ürünü yaptınız, sonra marketing…\n\nClaude Code'a bir pazarlama ekibi kurmanın en kısa yolu hazır skill repoları.\n\nbakın, en iyileri:\n\n1. marketingskills (64K ⭐): ASO, launch, influencer, paywall, fiyatlama, cold email dahil 50+ skill. App Store sayfanızı denetletmek için \"aso\" skill'i tek başına yeter\n2. claude-seo (34K ⭐): teknik SEO, schema, AI aramalarında görünme (GEO)\n3. seo-skills (2,3K ⭐): 30 SEO skill'i, sitenizi acımasızca eleştiriyor\n4. openclaudia-skills: 78 skill, SEO'dan e-postaya\n5. claude-marketing: GA4, Shopify, reklam raporları\n\nkaydedin, ürün bittiği gün lazım olacak.\nlinkler altta 👇",
+   "added_at": 1796603447
+  },
+  {
+   "slug": "AgriciDaniel/claude-seo",
+   "name": "claude-seo",
+   "owner": "AgriciDaniel",
+   "github": "https://github.com/AgriciDaniel/claude-seo",
+   "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+   "stars": 35076,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "ai-seo",
+    "claude-code",
+    "claude-code-skill",
+    "marketing-automation",
+    "open-source",
+    "seo"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2129522487373484205",
+   "tweet_title": "vibe coding ile ürünü yaptınız, sonra marketing…",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/agricidaniel__claude-seo.png",
+   "thumb_src": "github",
+   "ko_title": "34K 스타 받은 SEO 스킬팩",
+   "summary": "클로드 코드에 넣으면 SEO(검색 노출 작업)를 도와주는 기능 모음이에요. 기술 SEO부터 구조화 데이터, AI 검색 노출, 보고서 만들기까지 한 번에 챙길 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "웹사이트 SEO 문제 빠르게 점검",
+    "AI 검색 노출용 구조 정리",
+    "쇼핑몰·로컬 SEO 챙기기",
+    "PDF·엑셀 보고서 자동 작성"
+   ],
+   "install": [
+    "git clone https://github.com/AgriciDaniel/claude-seo"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/AgriciDaniel/claude-seo 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "마케팅·SNS",
+    "자동화"
+   ],
+   "tweet_body": "vibe coding ile ürünü yaptınız, sonra marketing…\n\nClaude Code'a bir pazarlama ekibi kurmanın en kısa yolu hazır skill repoları.\n\nbakın, en iyileri:\n\n1. marketingskills (64K ⭐): ASO, launch, influencer, paywall, fiyatlama, cold email dahil 50+ skill. App Store sayfanızı denetletmek için \"aso\" skill'i tek başına yeter\n2. claude-seo (34K ⭐): teknik SEO, schema, AI aramalarında görünme (GEO)\n3. seo-skills (2,3K ⭐): 30 SEO skill'i, sitenizi acımasızca eleştiriyor\n4. openclaudia-skills: 78 skill, SEO'dan e-postaya\n5. claude-marketing: GA4, Shopify, reklam raporları\n\nkaydedin, ürün bittiği gün lazım olacak.\nlinkler altta 👇",
+   "added_at": 1796603447
+  },
+  {
+   "slug": "Illyism/seo-skills",
+   "name": "seo-skills",
+   "owner": "Illyism",
+   "github": "https://github.com/Illyism/seo-skills",
+   "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
+   "stars": 2341,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "content-marketing",
+    "copywriting"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2129522487373484205",
+   "tweet_title": "vibe coding ile ürünü yaptınız, sonra marketing…",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/illyism__seo-skills.png",
+   "thumb_src": "github",
+   "ko_title": "사이트 독설 SEO 스킬 30개",
+   "summary": "제품은 만들었는데 홍보가 막막할 때, AI에게 SEO 팀 역할을 맡기는 공개 도구예요. 사이트를 매섭게 점검하고, 검색 노출과 글쓰기·백링크 같은 일을 도와주는 스킬 30개가 들어 있어요.",
+   "oneliner": "",
+   "uses": [
+    "사이트 SEO 문제 냉정하게 점검",
+    "검색 결과 분석 흐름 만들기",
+    "백링크 아이디어 정리하기",
+    "AI 검색 노출용 구조 잡기"
+   ],
+   "install": [
+    "git clone https://github.com/Illyism/seo-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Illyism/seo-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "마케팅·SNS",
+    "자동화"
+   ],
+   "tweet_body": "vibe coding ile ürünü yaptınız, sonra marketing…\n\nClaude Code'a bir pazarlama ekibi kurmanın en kısa yolu hazır skill repoları.\n\nbakın, en iyileri:\n\n1. marketingskills (64K ⭐): ASO, launch, influencer, paywall, fiyatlama, cold email dahil 50+ skill. App Store sayfanızı denetletmek için \"aso\" skill'i tek başına yeter\n2. claude-seo (34K ⭐): teknik SEO, schema, AI aramalarında görünme (GEO)\n3. seo-skills (2,3K ⭐): 30 SEO skill'i, sitenizi acımasızca eleştiriyor\n4. openclaudia-skills: 78 skill, SEO'dan e-postaya\n5. claude-marketing: GA4, Shopify, reklam raporları\n\nkaydedin, ürün bittiği gün lazım olacak.\nlinkler altta 👇",
+   "added_at": 1796603447
+  },
+  {
+   "slug": "OpenClaudia/openclaudia-skills",
+   "name": "openclaudia-skills",
+   "owner": "OpenClaudia",
+   "github": "https://github.com/OpenClaudia/openclaudia-skills",
+   "description": "78 open-source marketing skills for Claude Code, Codex, and other AI coding agents. SEO, GEO, content, email, ads, analytics, and growth.",
+   "stars": 764,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "content-marketing",
+    "geo"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2129522487373484205",
+   "tweet_title": "vibe coding ile ürünü yaptınız, sonra marketing…",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/openclaudia__openclaudia-skills.png",
+   "thumb_src": "github",
+   "ko_title": "마케팅팀 대신 78개 스킬",
+   "summary": "제품은 만들었는데 홍보가 막막할 때 붙여 쓰는 AI 마케팅 스킬 모음이에요. SEO(검색 노출), 이메일, 광고, 분석까지 한 번에 챙길 수 있게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "사이트 SEO 점검과 개선",
+    "홍보 이메일 초안 만들기",
+    "광고·분석 보고서 정리",
+    "콘텐츠 아이디어 확장하기"
+   ],
+   "install": [
+    "git clone https://github.com/OpenClaudia/openclaudia-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/OpenClaudia/openclaudia-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "마케팅·SNS",
+    "AI 에이전트"
+   ],
+   "tweet_body": "vibe coding ile ürünü yaptınız, sonra marketing…\n\nClaude Code'a bir pazarlama ekibi kurmanın en kısa yolu hazır skill repoları.\n\nbakın, en iyileri:\n\n1. marketingskills (64K ⭐): ASO, launch, influencer, paywall, fiyatlama, cold email dahil 50+ skill. App Store sayfanızı denetletmek için \"aso\" skill'i tek başına yeter\n2. claude-seo (34K ⭐): teknik SEO, schema, AI aramalarında görünme (GEO)\n3. seo-skills (2,3K ⭐): 30 SEO skill'i, sitenizi acımasızca eleştiriyor\n4. openclaudia-skills: 78 skill, SEO'dan e-postaya\n5. claude-marketing: GA4, Shopify, reklam raporları\n\nkaydedin, ürün bittiği gün lazım olacak.\nlinkler altta 👇",
+   "added_at": 1796603447
+  },
+  {
+   "slug": "thatrebeccarae/claude-marketing",
+   "name": "claude-marketing",
+   "owner": "thatrebeccarae",
+   "github": "https://github.com/thatrebeccarae/claude-marketing",
+   "description": "A full marketing department for Claude Code. Skill packs for Klaviyo, Shopify, GA4, Looker Studio, paid media, and more. Audit, optimize, and report using natural language.",
+   "stars": 234,
+   "language": "Python",
+   "topics": [
+    "ai-skills",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-code-skill",
+    "data-visualization",
+    "dtc",
+    "ecommerce"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2129522487373484205",
+   "tweet_title": "vibe coding ile ürünü yaptınız, sonra marketing…",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/thatrebeccarae__claude-marketing.png",
+   "thumb_src": "github",
+   "ko_title": "마케팅팀 통째 넣는 클로드 스킬",
+   "summary": "제품은 만들었는데 마케팅이 막막할 때 쓰는 클로드 코드용 스킬 모음이에요. 쇼피파이, GA4, 광고 리포트 같은 일을 말을 시키듯 확인하고 점검할 수 있게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "쇼피파이 판매 흐름 점검",
+    "GA4 데이터 쉽게 분석",
+    "광고 성과 리포트 정리",
+    "클라비요 마케팅 점검"
+   ],
+   "install": [
+    "git clone https://github.com/thatrebeccarae/claude-marketing"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/thatrebeccarae/claude-marketing 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "마케팅·SNS",
+    "클로드 스킬"
+   ],
+   "tweet_body": "vibe coding ile ürünü yaptınız, sonra marketing…\n\nClaude Code'a bir pazarlama ekibi kurmanın en kısa yolu hazır skill repoları.\n\nbakın, en iyileri:\n\n1. marketingskills (64K ⭐): ASO, launch, influencer, paywall, fiyatlama, cold email dahil 50+ skill. App Store sayfanızı denetletmek için \"aso\" skill'i tek başına yeter\n2. claude-seo (34K ⭐): teknik SEO, schema, AI aramalarında görünme (GEO)\n3. seo-skills (2,3K ⭐): 30 SEO skill'i, sitenizi acımasızca eleştiriyor\n4. openclaudia-skills: 78 skill, SEO'dan e-postaya\n5. claude-marketing: GA4, Shopify, reklam raporları\n\nkaydedin, ürün bittiği gün lazım olacak.\nlinkler altta 👇",
+   "added_at": 1796603447
   },
   {
    "slug": "jub0t/Concat",
