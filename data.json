@@ -1,7 +1,102 @@
 {
- "updated_at": 1796689776,
+ "updated_at": 1796699217,
  "count": 214,
  "cards": [
+  {
+   "slug": "wrong-nebula/sculta",
+   "name": "sculta",
+   "owner": "wrong-nebula",
+   "github": "https://github.com/wrong-nebula/sculta",
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "stars": 12652,
+   "language": "Rust",
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+   ],
+   "tweet_url": "https://x.com/circlekinakoboo/status/2129553945798271167",
+   "tweet_title": "Blenderの953MBに対して、1.8MB。",
+   "tweet_author": "@circlekinakoboo",
+   "thumb": "img/wrong-nebula__sculta.png",
+   "thumb_src": "github",
+   "ko_title": "3일만에 7700스타 3D툴",
+   "summary": "AI가 3D 모델을 만들 때 쓰기 좋게, 무거운 블렌더를 아주 가볍게 다시 만든 오픈소스예요. 용량이 1.2MB 수준이고 GPU 없이도 돌아가서, AI 에이전트가 더 빠르고 가볍게 3D 작업하게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 3D 모델 자동 생성할 때",
+    "클로드 코드와 연결해 모델링할 때",
+    "명령어로 가볍게 3D 변환할 때",
+    "MCP 서버로 AI 도구에 붙일 때"
+   ],
+   "install": [
+    "git clone https://github.com/wrong-nebula/sculta"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/wrong-nebula/sculta 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "Blenderの953MBに対して、1.8MB。\n\nAIに3Dモデルを作らせる前提で、Rustで作り直された「Forma」というオープンソースが出てます。公開から3日でGitHubのスターが7,700を超えたそうです。\n\n数字がすごくて、書き出しは約85倍速、メモリは223MB→6.1MB。AIが消費するトークンも約71%減って、モデリングの成功率は79.1%→95.5%に上がったとか。GPUも要らないそうです。\n\n人間が触る前提の重い道具が、AIが使う前提だとここまで軽くなる。ゲーム制作の道具も、数年後には「AIが使う版」が別に生まれてるのかもしれません。\n\nGitHubはこちら\n\nMCPやSkillに対応していて、CodexやClaude Codeからも使える設計だそうです。",
+   "added_at": 1796698903
+  },
+  {
+   "slug": "pbakaus/impeccable",
+   "name": "impeccable",
+   "owner": "pbakaus",
+   "github": "https://github.com/pbakaus/impeccable",
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "stars": 120962,
+   "language": "Rust",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/pbakaus__impeccable.png",
+   "thumb_src": "github",
+   "ko_title": "AI 템플릿 냄새 잡는 디자인 스킬",
+   "summary": "코딩 AI가 만든 웹페이지가 다 비슷비슷해 보일 때 쓰는 디자인 스킬이에요. 간격, 강조, 화면 흐름 같은 디자인 말을 AI에게 알려줘서 더 자연스럽고 덜 촌스럽게 다듬게 해줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 만든 웹 화면 촌스러움 점검",
+    "간격·위계·강조 표현 더 정확히 지시",
+    "출시 전 디자인 어색한 부분 찾기",
+    "랜딩페이지를 덜 템플릿처럼 개선"
+   ],
+   "install": [
+    "git clone https://github.com/pbakaus/impeccable"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/pbakaus/impeccable 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1796698850
+  },
   {
    "slug": "zenstory-ai/drama-skills",
    "name": "drama-skills",
@@ -631,55 +726,6 @@
    ],
    "tweet_body": "約50ドルでスマートフォンに3D LiDARを後付け。\n\nUSB-C接続で、1フレームあたり最大2,268点の深度情報を取得し、最大8.8mまで測距できるオープンソースハードウェア。\n\n3Dスキャンやロボット、ドローンなど、フィジカルAIの開発が身近になる。",
    "added_at": 1796683990
-  },
-  {
-   "slug": "wrong-nebula/sculta",
-   "name": "sculta",
-   "owner": "wrong-nebula",
-   "github": "https://github.com/wrong-nebula/sculta",
-   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 12652,
-   "language": "Rust",
-   "topics": [
-    "3d",
-    "3mf",
-    "ai-agents",
-    "cad",
-    "gltf",
-    "mcp",
-    "rust",
-    "step"
-   ],
-   "tweet_url": "https://x.com/circlekinakoboo/status/2129553945798271167",
-   "tweet_title": "Blenderの953MBに対して、1.8MB。",
-   "tweet_author": "@circlekinakoboo",
-   "thumb": "img/wrong-nebula__sculta.png",
-   "thumb_src": "github",
-   "ko_title": "3일만에 7700스타 3D툴",
-   "summary": "AI가 3D 모델을 만들 때 쓰기 좋게, 무거운 블렌더를 아주 가볍게 다시 만든 오픈소스예요. 용량이 1.2MB 수준이고 GPU 없이도 돌아가서, AI 에이전트가 더 빠르고 가볍게 3D 작업하게 도와줘요.",
-   "oneliner": "",
-   "uses": [
-    "AI가 3D 모델 자동 생성할 때",
-    "클로드 코드와 연결해 모델링할 때",
-    "명령어로 가볍게 3D 변환할 때",
-    "MCP 서버로 AI 도구에 붙일 때"
-   ],
-   "install": [
-    "git clone https://github.com/wrong-nebula/sculta"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/wrong-nebula/sculta 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "AI 에이전트",
-    "개발 도구"
-   ],
-   "tweet_body": "Blenderの953MBに対して、1.8MB。\n\nAIに3Dモデルを作らせる前提で、Rustで作り直された「Forma」というオープンソースが出てます。公開から3日でGitHubのスターが7,700を超えたそうです。\n\n数字がすごくて、書き出しは約85倍速、メモリは223MB→6.1MB。AIが消費するトークンも約71%減って、モデリングの成功率は79.1%→95.5%に上がったとか。GPUも要らないそうです。\n\n人間が触る前提の重い道具が、AIが使う前提だとここまで軽くなる。ゲーム制作の道具も、数年後には「AIが使う版」が別に生まれてるのかもしれません。\n\nGitHubはこちら\n\nMCPやSkillに対応していて、CodexやClaude Codeからも使える設計だそうです。",
-   "added_at": 1796683989
   },
   {
    "slug": "lukasz-madon/awesome-remote-job",
@@ -4123,52 +4169,6 @@
    "categories": [
     "디자인·웹",
     "개발 도구"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
-   "added_at": 1796254603
-  },
-  {
-   "slug": "pbakaus/impeccable",
-   "name": "impeccable",
-   "owner": "pbakaus",
-   "github": "https://github.com/pbakaus/impeccable",
-   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 120962,
-   "language": "Rust",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "anti-slop",
-    "design",
-    "slop"
-   ],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/pbakaus__impeccable.png",
-   "thumb_src": "github",
-   "ko_title": "AI 템플릿 냄새 잡는 디자인 스킬",
-   "summary": "코딩 AI가 만든 웹페이지가 다 비슷비슷해 보일 때 쓰는 디자인 스킬이에요. 간격, 강조, 화면 흐름 같은 디자인 말을 AI에게 알려줘서 더 자연스럽고 덜 촌스럽게 다듬게 해줘요.",
-   "oneliner": "",
-   "uses": [
-    "AI가 만든 웹 화면 촌스러움 점검",
-    "간격·위계·강조 표현 더 정확히 지시",
-    "출시 전 디자인 어색한 부분 찾기",
-    "랜딩페이지를 덜 템플릿처럼 개선"
-   ],
-   "install": [
-    "git clone https://github.com/pbakaus/impeccable"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/pbakaus/impeccable 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
    ],
    "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
    "added_at": 1796254603
