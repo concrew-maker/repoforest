@@ -1,7 +1,242 @@
 {
- "updated_at": 1796709861,
- "count": 217,
+ "updated_at": 1796720684,
+ "count": 222,
  "cards": [
+  {
+   "slug": "kaomei/explainer-video",
+   "name": "explainer-video",
+   "owner": "kaomei",
+   "github": "https://github.com/kaomei/explainer-video",
+   "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.",
+   "stars": 80,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "code-animation",
+    "codex",
+    "explainer-video",
+    "faceless-youtube",
+    "google-antigravity",
+    "motion-graphics"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/kaomei__explainer-video.png",
+   "thumb_src": "github",
+   "ko_title": "말 한줄로 1080p 설명영상",
+   "summary": "한 줄로 원하는 내용을 쓰면 설명 영상을 코드로 만들어주는 도구예요. 얼굴 안 나오는 유튜브 영상이나 제품 소개 영상을, 별도 API 비용 없이 만들 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "얼굴 없는 설명 유튜브 제작",
+    "제품 출시용 3D 소개 영상 제작",
+    "아이디어를 움직이는 영상으로 변환",
+    "코드로 다양한 영상 스타일 테스트"
+   ],
+   "install": [
+    "git clone https://github.com/kaomei/explainer-video"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/kaomei/explainer-video 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "",
+   "added_at": 1796718468
+  },
+  {
+   "slug": "ankurmans/vertov-screen-recorder",
+   "name": "vertov-screen-recorder",
+   "owner": "ankurmans",
+   "github": "https://github.com/ankurmans/vertov-screen-recorder",
+   "description": "Open-source screen recorder and video messaging for Show-First Work.",
+   "stars": 584,
+   "language": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "cloudflare-workers",
+    "loom-alternative",
+    "mcp",
+    "screen-recorder",
+    "self-hosted",
+    "video-messaging"
+   ],
+   "tweet_url": "https://x.com/unjeon_auto/status/2130101109452890298",
+   "tweet_title": "룸(Loom) 대신 쓸 수 있는 무료 화면 녹화 도구가 깃허브에 올라왔음",
+   "tweet_author": "@unjeon_auto",
+   "thumb": "img/ankurmans__vertov-screen-recorder.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "룸 대신 쓰는 무료 녹화툴",
+   "summary": "룸(Loom)처럼 화면을 녹화하고 바로 링크로 공유하는 무료 오픈소스예요. 화면이나 탭, 창, 카메라를 찍을 수 있고, 글 대본에서 문장을 지우면 영상도 같이 잘려서 편집이 쉬워요.",
+   "oneliner": "",
+   "uses": [
+    "업무 설명을 녹화해 링크 공유",
+    "문제 화면을 찍어 빠르게 전달",
+    "회의 대신 화면 메시지 보내기",
+    "녹화본을 AI 에이전트에 넘기기"
+   ],
+   "install": [
+    "git clone https://github.com/ankurmans/vertov-screen-recorder"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ankurmans/vertov-screen-recorder 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "tweet_body": "룸(Loom) 대신 쓸 수 있는 무료 화면 녹화 도구가 깃허브에 올라왔음\n\n탭이나 창, 전체 화면, 카메라를 녹화하고 멈추면 바로 공유 링크가 나옴\n제일 신기한 건 편집 방식인데 영상을 자르는 게 아니라 받아쓴 대본에서 문장을 지우면 영상도 같이 잘림\n녹화본을 글로 읽어 가는 API랑 MCP도 있어서 문제 생긴 화면을 녹화해서 AI 에이전트한테 그대로 넘길 수 있음\n\n내 클라우드플레어 계정에 직접 올려 쓰는 방식이고 AGPL 무료, 별 585개\n말로 길게 설명하는 대신 녹화 하나 던지는 게 훨씬 빠를 듯",
+   "added_at": 1796718467
+  },
+  {
+   "slug": "harry0703/MoneyPrinterTurbo",
+   "name": "MoneyPrinterTurbo",
+   "owner": "harry0703",
+   "github": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+   "stars": 148320,
+   "language": "Python",
+   "topics": [
+    "ai-video-generator",
+    "content-creation",
+    "ffmpeg",
+    "instagram-reels",
+    "llm",
+    "python",
+    "short-video",
+    "subtitles"
+   ],
+   "tweet_url": "https://x.com/lwssfxhj/status/2129984739096625616",
+   "tweet_title": "🚨 不是？！GitHub 上真有人开源了一个「AI短视频印钞机」？！🤯",
+   "tweet_author": "@lwssfxhj",
+   "thumb": "img/harry0703__moneyprinterturbo.png",
+   "thumb_src": "github",
+   "ko_title": "키워드만 넣으면 숏폼 자동 제작",
+   "summary": "주제나 키워드만 넣으면 짧은 영상을 거의 알아서 만들어주는 오픈소스예요. 대본 쓰기부터 화면 찾기, 목소리, 자막, 배경음악, 편집, 업로드까지 한 번에 이어서 처리해줘요.",
+   "oneliner": "",
+   "uses": [
+    "숏폼 영상 대량으로 만들기",
+    "틱톡·쇼츠용 영상 빠르게 제작",
+    "대본·자막·나레이션 자동화",
+    "가로·세로 영상 형식 바꾸기"
+   ],
+   "install": [
+    "git clone https://github.com/harry0703/MoneyPrinterTurbo"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/harry0703/MoneyPrinterTurbo 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "tweet_body": "🚨 不是？！GitHub 上真有人开源了一个「AI短视频印钞机」？！🤯\n\n项目叫 MoneyPrinterTurbo，狂揽14.8万 Star！\n\n给它一个关键词，就能自动生成完整短视频，简直是给海外自媒体准备的生产流水线！🔥\n\n✅ AI写脚本：支持 GPT、Claude、DeepSeek 等模型\n✅ 自动找素材：匹配视频画面、生成旁白\n✅ 一键出成片：字幕、配乐、剪辑全部搞定\n✅ 批量生产：横屏、竖屏自由切换\n✅ 自动发布：支持 TikTok、YouTube Shorts 等平台\n\n🔥 懒人玩法：\n\n直接把项目丢给 Muse，让它检查环境，帮你部署一套AI短视频自动化工作流！",
+   "added_at": 1796718466
+  },
+  {
+   "slug": "nightly-labs/openbot",
+   "name": "openbot",
+   "owner": "nightly-labs",
+   "github": "https://github.com/nightly-labs/openbot",
+   "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+   "stars": 15204,
+   "language": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "bun",
+    "codex",
+    "electron",
+    "local-first",
+    "macos",
+    "solidjs",
+    "typescript"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2130165474566586513",
+   "tweet_title": "와 진짜 AI 팀원 3명 굴리는 openbot 개레전드네",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/nightly-labs__openbot.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 팀원 3명 한앱에 굴리기",
+   "summary": "코덱스, 클로드, 그록을 한 화면에 두고 팀원처럼 나눠 일시키는 앱이에요. 내 컴퓨터에서 먼저 돌아가고, 대화가 끝나도 AI 작업 공간과 할 일이 이어져서 복붙 왕복을 많이 줄여줘요.",
+   "oneliner": "",
+   "uses": [
+    "조사·글쓰기 AI 나눠 맡기기",
+    "할 일 쌓아두고 순서대로 처리",
+    "AI끼리 파일 주고받으며 협업",
+    "브라우저 작업까지 이어서 맡기기"
+   ],
+   "install": [
+    "git clone https://github.com/nightly-labs/openbot"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/nightly-labs/openbot 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "자동화"
+   ],
+   "tweet_body": "와 진짜 AI 팀원 3명 굴리는 openbot 개레전드네\n\n코덱스, 클로드, 그록을 한 화면에 앉혀놓고\n각자 책상 주고 일감 쌓아두고\n자기들끼리 일 넘겨주게 만드는 앱임\n\nnightly-labs에서 만든 openbot인데\n올해 8월에 올라와서 깃허브 별 1.5만 받았음\n4달 만에 이 숫자면 꽤 빠른 편\n\n소개 문구를 쉬운 말로 풀면 이럼\n\n1. 내 컴퓨터에서 돌아가는 게 기본\nlocal-first라고 써놨는데\n클라우드보다 내 PC 안에서 작업하는 쪽이 우선이라는 뜻\n회사 파일 밖으로 내보내기 찝찝한 사람한텐 이게 제일 큼\n\n2. 대화 끝나도 사라지지 않는 팀원\n보통 AI는 창 닫으면 끝인데\n여긴 'persistent AI teammates'라고 해서\n계속 붙어 있는 팀원 개념으로 잡아둠\n\n3. AI마다 전용 작업 공간\n코덱스 책상, 클로드 책상 따로 있는 느낌\n일이 섞이지 않게 나눠두는 거\n\n4. 할 일 대기열이랑 파일 공유\n일감을 줄 세워두면 순서대로 처리하고\n파일도 서로 주고받을 수 있게 해놨음\n\n5. 브라우저 조작 + AI끼리 협업\n웹도 직접 만지고\n에이전트끼리 서로 일을 이어받는 것까지 됨\n이 부분이 제일 신기함\n\n설치 순서는 저장소 들어가서 직접 보는 게 정확함\n\n어디에 써먹냐면\n\n지금 클로드 창, 챗GPT 창 따로 띄워놓고\n복붙으로 결과 옮기던 사람\n그 왕복을 앱 하나 안에서 끝내는 거라 피곤함이 확 줄듯\n\n블로그, 스마트스토어, 쇼츠 같은 거\n혼자 여러 개 돌리는 부업러도 딱 맞음\n조사는 하나한테, 글은 하나한테 나눠 맡기는 식으로\n\n참고로 CopilotKit에서 만든 OpenBot이라는\n이름 거의 같은 저장소도 있음(그것도 별 1.5만)\n그건 직접 서버에 올려 쓰는 AI 봇 쪽이라 헷갈리지 말 것\n\n혼자 일하는 사람한텐 이건 거의 직원 채용급임.",
+   "added_at": 1796718465
+  },
+  {
+   "slug": "shengshu-ai/Vidu-S3",
+   "name": "Vidu-S3",
+   "owner": "shengshu-ai",
+   "github": "https://github.com/shengshu-ai/Vidu-S3",
+   "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+   "stars": 515,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/iecbearli/status/2130125007057801612",
+   "tweet_title": "我艹！！王炸真的来了！！！",
+   "tweet_author": "@iecbearli",
+   "thumb": "img/shengshu-ai__vidu-s3.png",
+   "thumb_src": "github",
+   "ko_title": "사진 1장으로 실시간 아바타",
+   "summary": "사진 한 장만으로 바로 움직이고 대화하는 디지털 사람을 만드는 공개 기술이에요. 영상 통화처럼 실시간으로 입모양, 표정, 몸짓을 바꾸고, 영상 속 옷·얼굴·배경도 바로 편집할 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "사진 1장으로 아바타 영상통화",
+    "실시간 얼굴·의상·배경 바꾸기",
+    "가상 아이돌·라이브 방송 만들기",
+    "게임 NPC·AI 교육 화면 제작"
+   ],
+   "install": [
+    "git clone https://github.com/shengshu-ai/Vidu-S3"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/shengshu-ai/Vidu-S3 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "tweet_body": "我艹！！王炸真的来了！！！\n\n国内最顶级的实时数字人技术公司生数科技，正式开源了最新的 Vidu S3！\n\n如果说 Seedance、可灵解决的是如何生成一段视频，那么 Vidu S3 解决的是如何实时生成一个可以交互的视频世界。\n\n这次开放了两大模型：\n\nS3-Avatar：实时交互数字人，一张照片就能实现实时视频通话，支持口型、表情、肢体动作控制。\nS3-Editing：实时视频编辑，可以在视频流中实时换装、换脸、换背景、替换物品。\n\n两大模型均提供 Pro 和 Mini 版本，支持实时 1080P 视频生成和离线推理。\n\n不仅开放了模型权重，连推理引擎、交互框架、前端界面都放出来了。\n\n我们自己的 AI 创业项目，用的恰好就是 Vidu 的实时版和组件版，所以非常清楚这次开源的含金量。\n\n这么好的模型居然给开源了！！！\n\n过去，做实时数字人的创业公司，核心渲染能力和成本基本都受制于模型供应商。\n\n现在，创业早期可以按量调用 API，规模起来之后，可以自行部署模型、降低成本。\n\nAI 陪伴、数字人直播、虚拟偶像、AI 教育、游戏 NPC、实时视频特效……\n\n一大批创业方向的技术门槛将被重新改写。\n\n虽然目前算力门槛依然不低，商业许可也有一定限制，但最重要的是，选择权已经交到了开发者手里。\n\n2026 年，数字人行业可能真的要迎来自己的 DeepSeek 时刻了。\n\nGitHub：\n\nHugging Face：",
+   "added_at": 1796718464
+  },
   {
    "slug": "hesreallyhim/awesome-claude-code",
    "name": "awesome-claude-code",

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>AI 팀원 3명 한앱에 굴리기 — openbot 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="코덱스, 클로드, 그록을 한 화면에 두고 팀원처럼 나눠 일시키는 앱이에요. 내 컴퓨터에서 먼저 돌아가고, 대화가 끝나도 AI 작업 공간과 할 일이 이어져서 복붙 왕복을 많이 줄여줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/nightly-labs/openbot/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="AI 팀원 3명 한앱에 굴리기 — openbot 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="코덱스, 클로드, 그록을 한 화면에 두고 팀원처럼 나눠 일시키는 앱이에요. 내 컴퓨터에서 먼저 돌아가고, 대화가 끝나도 AI 작업 공간과 할 일이 이어져서 복붙 왕복을 많이 줄여줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/nightly-labs/openbot/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/nightly-labs__openbot.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204m">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "openbot", "alternateName": "AI 팀원 3명 한앱에 굴리기", "description": "코덱스, 클로드, 그록을 한 화면에 두고 팀원처럼 나눠 일시키는 앱이에요. 내 컴퓨터에서 먼저 돌아가고, 대화가 끝나도 AI 작업 공간과 할 일이 이어져서 복붙 왕복을 많이 줄여줘요.", "codeRepository": "https://github.com/nightly-labs/openbot", "url": "https://concrew-maker.github.io/repoforest/r/nightly-labs/openbot/", "image": "https://concrew-maker.github.io/repoforest/img/nightly-labs__openbot.jpg", "keywords": "AI 에이전트, 자동화, ai-agents, bun, codex, electron, local-first, macos, solidjs, typescript", "programmingLanguage": "TypeScript"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › openbot</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">nightly-labs /</p>
+    <h1 class="pg-title">openbot</h1>
+    <p class="pg-ko">AI 팀원 3명 한앱에 굴리기</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">자동화</span><span class="tag">★ 1.5만</span><span class="tag">TypeScript</span></div>
+    <div class="pg-img"><img src="../../../img/nightly-labs__openbot.jpg" alt="AI 팀원 3명 한앱에 굴리기 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/nightly-labs/openbot">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>와 진짜 AI 팀원 3명 굴리는 openbot 개레전드네
+
+코덱스, 클로드, 그록을 한 화면에 앉혀놓고
+각자 책상 주고 일감 쌓아두고
+자기들끼리 일 넘겨주게 만드는 앱임
+
+nightly-labs에서 만든 openbot인데
+올해 8월에 올라와서 깃허브 별 1.5만 받았음
+4달 만에 이 숫자면 꽤 빠른 편
+
+소개 문구를 쉬운 말로 풀면 이럼
+
+1. 내 컴퓨터에서 돌아가는 게 기본
+local-first라고 써놨는데
+클라우드보다 내 PC 안에서 작업하는 쪽이 우선이라는 뜻
+회사 파일 밖으로 내보내기 찝찝한 사람한텐 이게 제일 큼
+
+2. 대화 끝나도 사라지지 않는 팀원
+보통 AI는 창 닫으면 끝인데
+여긴 &#x27;persistent AI teammates&#x27;라고 해서
+계속 붙어 있는 팀원 개념으로 잡아둠
+
+3. AI마다 전용 작업 공간
+코덱스 책상, 클로드 책상 따로 있는 느낌
+일이 섞이지 않게 나눠두는 거
+
+4. 할 일 대기열이랑 파일 공유
+일감을 줄 세워두면 순서대로 처리하고
+파일도 서로 주고받을 수 있게 해놨음
+
+5. 브라우저 조작 + AI끼리 협업
+웹도 직접 만지고
+에이전트끼리 서로 일을 이어받는 것까지 됨
+이 부분이 제일 신기함
+
+설치 순서는 저장소 들어가서 직접 보는 게 정확함
+
+어디에 써먹냐면
+
+지금 클로드 창, 챗GPT 창 따로 띄워놓고
+복붙으로 결과 옮기던 사람
+그 왕복을 앱 하나 안에서 끝내는 거라 피곤함이 확 줄듯
+
+블로그, 스마트스토어, 쇼츠 같은 거
+혼자 여러 개 돌리는 부업러도 딱 맞음
+조사는 하나한테, 글은 하나한테 나눠 맡기는 식으로
+
+참고로 CopilotKit에서 만든 OpenBot이라는
+이름 거의 같은 저장소도 있음(그것도 별 1.5만)
+그건 직접 서버에 올려 쓰는 AI 봇 쪽이라 헷갈리지 말 것
+
+혼자 일하는 사람한텐 이건 거의 직원 채용급임.</blockquote><figcaption>@dopamine_crypto · <a href="https://x.com/dopamine_crypto/status/2130165474566586513" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 코덱스, 클로드, 그록을 한 화면에 두고 팀원처럼 나눠 일시키는 앱이에요. 내 컴퓨터에서 먼저 돌아가고, 대화가 끝나도 AI 작업 공간과 할 일이 이어져서 복붙 왕복을 많이 줄여줘요.</p>
+      <p class="en">깃허브 소개: A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>조사·글쓰기 AI 나눠 맡기기</li><li>할 일 쌓아두고 순서대로 처리</li><li>AI끼리 파일 주고받으며 협업</li><li>브라우저 작업까지 이어서 맡기기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/nightly-labs/openbot 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/nightly-labs/openbot 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/nightly-labs/openbot</code><button class="copy" type="button" data-copy="git clone https://github.com/nightly-labs/openbot">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/nightly-labs/openbot" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dopamine_crypto/status/2130165474566586513" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>
