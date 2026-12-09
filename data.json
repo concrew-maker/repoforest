@@ -1,5 +1,5 @@
 {
- "updated_at": 1796720684,
+ "updated_at": 1796774916,
  "count": 222,
  "cards": [
   {
@@ -4798,7 +4798,7 @@
    "owner": "anthropics",
    "github": "https://github.com/anthropics/courses",
    "description": "Anthropic's educational courses",
-   "stars": 23499,
+   "stars": 23643,
    "language": "Jupyter Notebook",
    "topics": [],
    "tweet_url": "https://x.com/n0tisma/status/2127538363137749121",
@@ -4837,7 +4837,7 @@
    "owner": "scenario-labs",
    "github": "https://github.com/scenario-labs/blender-plugin",
    "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
-   "stars": 1535,
+   "stars": 1908,
    "language": "Python",
    "topics": [
     "3d-models",
@@ -6504,7 +6504,7 @@
    "owner": "AIDC-AI",
    "github": "https://github.com/ATH-MaaS/Pixelle-Video",
    "description": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
-   "stars": 30653,
+   "stars": 30800,
    "language": "Python",
    "topics": [
     "aigc",
