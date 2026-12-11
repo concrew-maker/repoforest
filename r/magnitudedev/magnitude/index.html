@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>3090서 3배 빨라진 AI엔진 — magnitude 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="내 컴퓨터 사양을 보고 AI 모델을 알아서 맞춰 돌려주는 오픈소스예요. 그래픽카드, 메모리, 저장공간을 같이 써서 맥이나 일반 PC에서도 무거운 모델을 더 쉽게 실행해요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/magnitudedev/magnitude/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="3090서 3배 빨라진 AI엔진 — magnitude 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="내 컴퓨터 사양을 보고 AI 모델을 알아서 맞춰 돌려주는 오픈소스예요. 그래픽카드, 메모리, 저장공간을 같이 써서 맥이나 일반 PC에서도 무거운 모델을 더 쉽게 실행해요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/magnitudedev/magnitude/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/magnitudedev__magnitude.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204m">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "magnitude", "alternateName": "3090서 3배 빨라진 AI엔진", "description": "내 컴퓨터 사양을 보고 AI 모델을 알아서 맞춰 돌려주는 오픈소스예요. 그래픽카드, 메모리, 저장공간을 같이 써서 맥이나 일반 PC에서도 무거운 모델을 더 쉽게 실행해요.", "codeRepository": "https://github.com/magnitudedev/magnitude", "url": "https://concrew-maker.github.io/repoforest/r/magnitudedev/magnitude/", "image": "https://concrew-maker.github.io/repoforest/img/magnitudedev__magnitude.png", "keywords": "AI 에이전트, 개발 도구", "programmingLanguage": "Rust"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › magnitude</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">magnitudedev /</p>
+    <h1 class="pg-title">magnitude</h1>
+    <p class="pg-ko">3090서 3배 빨라진 AI엔진</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">개발 도구</span><span class="tag">★ 1.6만</span><span class="tag">Rust</span></div>
+    <div class="pg-img"><img src="../../../img/magnitudedev__magnitude.png" alt="3090서 3배 빨라진 AI엔진 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/magnitudedev/magnitude">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>기존 Ollama나 LM Studio 쓰시던 분들이 특히 편해할 점 3가지도 정리해 드립니다!
+
+1. 내 컴 사양 자동 스캔해서 &quot;몇 비트 양자화 모델이 딱 맞는지&quot; 알아서 추천 및 다운로드 가능
+2. 데스크탑 앱, CLI, Docker 전부 지원 (맥, 윈도우, 리눅스 다 됨)
+3. 여러 코딩 에이전트가 동시에 붙어도 프롬프트 캐시를 공유해서 응답 지연 최소화
+
+(참고로 4비트 양자화 Qwen 4 35B A3B 모델은 이번 업데이트로 RTX 3090에서 초당 88 -&gt; 276토큰으로 3배 이상 빨라졌다고 합니다!)</blockquote><figcaption>@lucian__03 · <a href="https://x.com/lucian__03/status/2130650477289476425" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 내 컴퓨터 사양을 보고 AI 모델을 알아서 맞춰 돌려주는 오픈소스예요. 그래픽카드, 메모리, 저장공간을 같이 써서 맥이나 일반 PC에서도 무거운 모델을 더 쉽게 실행해요.</p>
+      <p class="en">깃허브 소개: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>내 PC에 맞는 AI 모델 추천받기</li><li>맥·윈도우·리눅스서 로컬 실행</li><li>여러 코딩 도구 함께 붙여 쓰기</li><li>GPU·램·SSD 나눠 무거운 모델 돌리기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/magnitudedev/magnitude 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/magnitudedev/magnitude 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/magnitudedev/magnitude</code><button class="copy" type="button" data-copy="git clone https://github.com/magnitudedev/magnitude">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/lucian__03/status/2130650477289476425" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

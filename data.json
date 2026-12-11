@@ -1,7 +1,47 @@
 {
- "updated_at": 1796861064,
- "count": 223,
+ "updated_at": 1796949026,
+ "count": 224,
  "cards": [
+  {
+   "slug": "magnitudedev/magnitude",
+   "name": "magnitude",
+   "owner": "magnitudedev",
+   "github": "https://github.com/magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "stars": 16452,
+   "language": "Rust",
+   "topics": [],
+   "tweet_url": "https://x.com/lucian__03/status/2130650477289476425",
+   "tweet_title": "기존 Ollama나 LM Studio 쓰시던 분들이 특히 편해할 점 3가지도 정리해 드립니다!",
+   "tweet_author": "@lucian__03",
+   "thumb": "img/magnitudedev__magnitude.png",
+   "thumb_src": "github",
+   "ko_title": "3090서 3배 빨라진 AI엔진",
+   "summary": "내 컴퓨터 사양을 보고 AI 모델을 알아서 맞춰 돌려주는 오픈소스예요. 그래픽카드, 메모리, 저장공간을 같이 써서 맥이나 일반 PC에서도 무거운 모델을 더 쉽게 실행해요.",
+   "oneliner": "",
+   "uses": [
+    "내 PC에 맞는 AI 모델 추천받기",
+    "맥·윈도우·리눅스서 로컬 실행",
+    "여러 코딩 도구 함께 붙여 쓰기",
+    "GPU·램·SSD 나눠 무거운 모델 돌리기"
+   ],
+   "install": [
+    "git clone https://github.com/magnitudedev/magnitude"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/magnitudedev/magnitude 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "기존 Ollama나 LM Studio 쓰시던 분들이 특히 편해할 점 3가지도 정리해 드립니다!\n\n1. 내 컴 사양 자동 스캔해서 \"몇 비트 양자화 모델이 딱 맞는지\" 알아서 추천 및 다운로드 가능\n2. 데스크탑 앱, CLI, Docker 전부 지원 (맥, 윈도우, 리눅스 다 됨)\n3. 여러 코딩 에이전트가 동시에 붙어도 프롬프트 캐시를 공유해서 응답 지연 최소화\n\n(참고로 4비트 양자화 Qwen 4 35B A3B 모델은 이번 업데이트로 RTX 3090에서 초당 88 -> 276토큰으로 3배 이상 빨라졌다고 합니다!)",
+   "added_at": 1796948955
+  },
   {
    "slug": "Burntgogi/qwen4-35B-lang-output",
    "name": "qwen4-35B-lang-output",
@@ -1195,7 +1235,7 @@
    "owner": "addyosmani",
    "github": "https://github.com/addyosmani/agent-skills",
    "description": "Production-grade engineering skills for AI coding agents.",
-   "stars": 122436,
+   "stars": 124007,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -2842,7 +2882,7 @@
    "owner": "alishahryar1",
    "github": "https://github.com/Alishahryar1/free-claude-code",
    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-   "stars": 76170,
+   "stars": 78693,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/xiaoying_eth/status/2128414944203010090",
@@ -2950,7 +2990,7 @@
    "owner": "phone-harness",
    "github": "https://github.com/phone-harness/phone-harness",
    "description": "let your agent control your phone",
-   "stars": 6697,
+   "stars": 7166,
    "language": "Python",
    "topics": [
     "agent",
@@ -3006,7 +3046,7 @@
    "owner": "WhiteTowerAI",
    "github": "https://github.com/WhiteTowerAI/ohmygame",
    "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
-   "stars": 5086,
+   "stars": 6096,
    "language": "TypeScript",
    "topics": [
     "ai-coding",
@@ -3065,7 +3105,7 @@
    "owner": "luka0x12",
    "github": "https://github.com/luka0x12/Lyra",
    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-   "stars": 504,
+   "stars": 1940,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/kalipusitkk/status/2128458937691496500",
@@ -3115,7 +3155,7 @@
    "owner": "Jakeschincariol",
    "github": "https://github.com/Jakeschincariol/instagram-agent-skill",
    "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-   "stars": 11738,
+   "stars": 12928,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/bakigulai/status/2128330959749603711",
@@ -3167,7 +3207,7 @@
    "owner": "google-labs-code",
    "github": "https://github.com/google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "stars": 16101,
+   "stars": 17730,
    "language": "TypeScript",
    "topics": [],
    "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
@@ -3207,7 +3247,7 @@
    "owner": "google",
    "github": "https://github.com/google/skills",
    "description": "Agent Skills for Google products and technologies",
-   "stars": 25539,
+   "stars": 25913,
    "language": "Python",
    "topics": [
     "google",
@@ -3251,7 +3291,7 @@
    "owner": "genkit-ai",
    "github": "https://github.com/genkit-ai/genkit",
    "description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
-   "stars": 6685,
+   "stars": 6716,
    "language": "TypeScript",
    "topics": [
     "agents",
@@ -3300,7 +3340,7 @@
    "owner": "google",
    "github": "https://github.com/google/adk-python",
    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
-   "stars": 22513,
+   "stars": 22620,
    "language": "Python",
    "topics": [
     "agent",
@@ -3349,7 +3389,7 @@
    "owner": "google",
    "github": "https://github.com/google/adk-recipes",
    "description": "A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)",
-   "stars": 10740,
+   "stars": 10783,
    "language": "Python",
    "topics": [
     "adk",
@@ -3393,7 +3433,7 @@
    "owner": "google",
    "github": "https://github.com/google/agents-cli",
    "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
-   "stars": 6489,
+   "stars": 6552,
    "language": "Python",
    "topics": [
     "adk",
@@ -3442,7 +3482,7 @@
    "owner": "GoogleCloudPlatform",
    "github": "https://github.com/GoogleCloudPlatform/agent-starter-pack",
    "description": "Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.",
-   "stars": 6588,
+   "stars": 6599,
    "language": null,
    "topics": [
     "agents",
@@ -3491,7 +3531,7 @@
    "owner": "google",
    "github": "https://github.com/google/ax",
    "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
-   "stars": 15044,
+   "stars": 15222,
    "language": "Go",
    "topics": [],
    "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
@@ -3531,7 +3571,7 @@
    "owner": "google",
    "github": "https://github.com/google/elephant-goldfish-model",
    "description": "Open-source plugin for designing and reviewing software with agents",
-   "stars": 24724,
+   "stars": 26597,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -3580,7 +3620,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/gemini-cli",
    "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-   "stars": 109565,
+   "stars": 109880,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -3628,7 +3668,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/gemini-api-cli",
    "description": "An (experimental) CLI for the Gemini API",
-   "stars": 4848,
+   "stars": 5092,
    "language": "Go",
    "topics": [
     "gemini",
@@ -3671,7 +3711,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/cookbook",
    "description": "Examples and guides for using the Gemini API",
-   "stars": 18118,
+   "stars": 18189,
    "language": "Jupyter Notebook",
    "topics": [
     "gemini",
@@ -3714,7 +3754,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/gemini-skills",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "stars": 5049,
+   "stars": 5261,
    "language": "Python",
    "topics": [
     "gemini",
@@ -3758,7 +3798,7 @@
    "owner": "ChromeDevTools",
    "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "description": "Chrome DevTools for coding agents",
-   "stars": 60360,
+   "stars": 63298,
    "language": "TypeScript",
    "topics": [
     "browser",
@@ -3807,7 +3847,7 @@
    "owner": "googleapis",
    "github": "https://github.com/googleapis/mcp-toolbox",
    "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
-   "stars": 17052,
+   "stars": 17195,
    "language": "Go",
    "topics": [
     "agent",
@@ -3856,7 +3896,7 @@
    "owner": "google",
    "github": "https://github.com/google/langextract",
    "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
-   "stars": 39461,
+   "stars": 39549,
    "language": "Python",
    "topics": [
     "gemini",
@@ -3905,7 +3945,7 @@
    "owner": "google",
    "github": "https://github.com/google/mantis",
    "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
-   "stars": 2933,
+   "stars": 2976,
    "language": "Python",
    "topics": [
     "adk",
@@ -4014,7 +4054,7 @@
    "owner": "VaneAi888",
    "github": "https://github.com/VaneAi888/vane-gpt-image-skills",
    "description": "GPT Image 2.6 好玩又能用的开源玩法合集，持续更新",
-   "stars": 1712,
+   "stars": 1990,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/VaneAILab/status/2128426708592443680",
@@ -4063,7 +4103,7 @@
    "owner": "oil-oil",
    "github": "https://github.com/oil-oil/oil-cover",
    "description": "Video cover & thumbnail skill for Claude Code & Codex. 帮你用视频画面做小红书和 B 站封面。",
-   "stars": 335,
+   "stars": 342,
    "language": "Python",
    "topics": [
     "agent-skill",
@@ -4121,7 +4161,7 @@
    "owner": "oil-oil",
    "github": "https://github.com/oil-oil/video-publisher-skill",
    "description": "将视频、标题和封面准备为经过核验的多平台草稿，支持恢复上传，停在最终发布之前。",
-   "stars": 329,
+   "stars": 342,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -4170,7 +4210,7 @@
    "owner": "oil-oil",
    "github": "https://github.com/oil-oil/oil-slide",
    "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
-   "stars": 200,
+   "stars": 303,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -4219,7 +4259,7 @@
    "owner": "storytold",
    "github": "https://github.com/storytold/craft-anything",
    "description": "Craft Anything: understand how any software works, and craft your own.",
-   "stars": 48070,
+   "stars": 51434,
    "language": "Rust",
    "topics": [],
    "tweet_url": "https://x.com/RachidSettas/status/2128083003171819826",
@@ -4269,7 +4309,7 @@
    "owner": "kimlawtech",
    "github": "https://github.com/kimlawtech/korean-privacy-terms",
    "description": "한국 법령 기반 개인정보처리방침·이용약관 자동 생성 Claude Code 스킬. 2025.4.21 작성지침 및 2026.3 개정 법령 반영.",
-   "stars": 622,
+   "stars": 661,
    "language": "Go Template",
    "topics": [
     "agent-skills",
