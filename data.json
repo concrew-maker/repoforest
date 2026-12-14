@@ -1,7 +1,47 @@
 {
- "updated_at": 1797210273,
- "count": 224,
+ "updated_at": 1797228262,
+ "count": 225,
  "cards": [
+  {
+   "slug": "zhenbai123/GPT-code-video-skills",
+   "name": "GPT-code-video-skills",
+   "owner": "zhenbai123",
+   "github": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+   "stars": 520,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/guochen622/status/2131927585131204769",
+   "tweet_title": "卧槽！现在连爆款视频都能反向拆解了🤯",
+   "tweet_author": "@guochen622",
+   "thumb": "img/zhenbai123__gpt-code-video-skills.png",
+   "thumb_src": "github",
+   "ko_title": "662개 영상 스킬 모음집",
+   "summary": "참고 영상을 넣으면 AI가 장면 전환, 화면 움직임, 프롬프트(명령문)까지 거꾸로 분석해 주는 도구예요. 주인공이나 제품만 바꿔 비슷한 느낌의 영상을 다시 만들거나, 코드만으로 애니메이션 영상도 만들 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "쇼츠 영상 연출 방식 분석",
+    "광고 영상 구조 따라 만들기",
+    "주인공·제품만 바꿔 재제작",
+    "코드로 애니메이션 영상 제작"
+   ],
+   "install": [
+    "git clone https://github.com/zhenbai123/GPT-code-video-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/zhenbai123/GPT-code-video-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "마케팅·SNS"
+   ],
+   "tweet_body": "卧槽！现在连爆款视频都能反向拆解了🤯\n\nGitHub 挖到个开源神器：GPT-code-video-skills\n\n直接把参考视频丢给 AI：\n\n▪️ 自动切镜、抽帧、分析运镜\n▪️ 反推提示词和复刻方案\n▪️ 换主角、换产品，直接二创\n▪️ 还能纯代码制作动画视频\n\n最离谱的是，里面还整理了 662 个视频 Skills，覆盖短视频、宣传片、动漫、MV 等 10 大类🔥\n\n懒得折腾安装，直接把仓库丢给 Agent👇",
+   "added_at": 1797228079
+  },
   {
    "slug": "magnitudedev/magnitude",
    "name": "magnitude",
