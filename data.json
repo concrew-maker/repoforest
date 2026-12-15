@@ -1,5 +1,5 @@
 {
- "updated_at": 1797296764,
+ "updated_at": 1797318253,
  "count": 225,
  "cards": [
   {
@@ -369,7 +369,7 @@
    "owner": "hesreallyhim",
    "github": "https://github.com/hesreallyhim/awesome-claude-code",
    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-   "stars": 59611,
+   "stars": 60057,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -418,7 +418,7 @@
    "owner": "robbietilton",
    "github": "https://github.com/robbietilton/Editroom",
    "description": "Fast and powerful video editing for Mac",
-   "stars": 2224,
+   "stars": 2474,
    "language": "Swift",
    "topics": [],
    "tweet_url": "https://x.com/leaf_sanren/status/2129924134339850447",
@@ -458,7 +458,7 @@
    "owner": "michaelheina",
    "github": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
    "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
-   "stars": 16,
+   "stars": 296,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
