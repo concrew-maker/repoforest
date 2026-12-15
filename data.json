@@ -1,5 +1,5 @@
 {
- "updated_at": 1797293588,
+ "updated_at": 1797296764,
  "count": 225,
  "cards": [
   {
@@ -1509,7 +1509,7 @@
    "owner": "coreyhaines31",
    "github": "https://github.com/coreyhaines31/marketingskills",
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "stars": 65013,
+   "stars": 66341,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -1558,7 +1558,7 @@
    "owner": "AgriciDaniel",
    "github": "https://github.com/AgriciDaniel/claude-seo",
    "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-   "stars": 35076,
+   "stars": 35851,
    "language": "Python",
    "topics": [
     "ai",
@@ -1606,7 +1606,7 @@
    "owner": "Illyism",
    "github": "https://github.com/Illyism/seo-skills",
    "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
-   "stars": 2341,
+   "stars": 2571,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -1655,7 +1655,7 @@
    "owner": "OpenClaudia",
    "github": "https://github.com/OpenClaudia/openclaudia-skills",
    "description": "78 open-source marketing skills for Claude Code, Codex, and other AI coding agents. SEO, GEO, content, email, ads, analytics, and growth.",
-   "stars": 764,
+   "stars": 772,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -1704,7 +1704,7 @@
    "owner": "thatrebeccarae",
    "github": "https://github.com/thatrebeccarae/claude-marketing",
    "description": "A full marketing department for Claude Code. Skill packs for Klaviyo, Shopify, GA4, Looker Studio, paid media, and more. Audit, optimize, and report using natural language.",
-   "stars": 234,
+   "stars": 253,
    "language": "Python",
    "topics": [
     "ai-skills",
