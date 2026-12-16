@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>폰 20대로 앱 버그 찾는 법 — mobile-agent-testers 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="앱을 진짜 사람처럼 눌러 보면서 문제를 찾아주는 AI 테스터 모음이에요. 아이폰·안드로이드 여러 기기와 언어 설정으로 동시에 돌려서, 깨지는 화면이나 번역 문제를 스크린샷과 함께 알려줘요.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/pierridotite/mobile-agent-testers/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="폰 20대로 앱 버그 찾는 법 — mobile-agent-testers 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="앱을 진짜 사람처럼 눌러 보면서 문제를 찾아주는 AI 테스터 모음이에요. 아이폰·안드로이드 여러 기기와 언어 설정으로 동시에 돌려서, 깨지는 화면이나 번역 문제를 스크린샷과 함께 알려줘요.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/pierridotite/mobile-agent-testers/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/pierridotite__mobile-agent-testers.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=20261204m">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "mobile-agent-testers", "alternateName": "폰 20대로 앱 버그 찾는 법", "description": "앱을 진짜 사람처럼 눌러 보면서 문제를 찾아주는 AI 테스터 모음이에요. 아이폰·안드로이드 여러 기기와 언어 설정으로 동시에 돌려서, 깨지는 화면이나 번역 문제를 스크린샷과 함께 알려줘요.", "codeRepository": "https://github.com/pierridotite/mobile-agent-testers", "url": "https://concrew-maker.github.io/repoforest/r/pierridotite/mobile-agent-testers/", "image": "https://concrew-maker.github.io/repoforest/img/pierridotite__mobile-agent-testers.jpg", "keywords": "AI 에이전트, 개발 도구, accessibility-testing, ai-agents, ai-testing, android, android-emulator, claude, claude-code, e2e-testing", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › mobile-agent-testers</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">pierridotite /</p>
+    <h1 class="pg-title">mobile-agent-testers</h1>
+    <p class="pg-ko">폰 20대로 앱 버그 찾는 법</p>
+    <div class="pg-tags"><span class="tag">AI 에이전트</span><span class="tag">개발 도구</span><span class="tag">★ 4,856</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/pierridotite__mobile-agent-testers.jpg" alt="폰 20대로 앱 버그 찾는 법 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/pierridotite/mobile-agent-testers">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>내가 앱 혼자 만든다면 테스터 20명은 AI로 쓸 것 같음
+
+폰 20대에 AI 테스터 20명을 동시에 풀어서
+진짜 사용자처럼 앱을 만져보게 하는 스킬임
+깃허브 별 4,340개, 이름은 mobile-agent-testers
+
+테스트 코드를 따로 안 짜도 됨
+테스터 하나하나가 클로드 코드 에이전트고
+각자 아이폰 시뮬레이터나 안드로이드 에뮬레이터를 하나씩 잡고 돌아감
+
+웃긴 건 테스터마다 캐릭터가 있음
+스웨덴어에 글씨 제일 크게 키운 아이폰 SE,
+화면 200% 확대한 픽셀 7, 독일어 아이패드,
+오른쪽에서 왼쪽으로 읽는 아랍어까지
+
+처음 깐 사람처럼 앱을 쭉 써보거나
+찍어준 기능만 집중해서 돌려보고
+스크린샷 붙은 버그 리포트를 써줌
+
+혼자 개발하면 이런 기기·언어 조합 테스트가
+제일 존나 귀찮은 부분인데..
+
+돈 얘기도 해야지
+깃허브 공개 저장소면 돌리는 서버(러너)는 무료
+모델 값만 내면 되고 클로드 구독이나 API 키로 됨
+공개된 실행 기준 폰 한 대당 0.15~0.55달러 정도였다고 함 ㄷㄷ
+
+플러터, 리액트 네이티브, 엑스포, 코틀린·스위프트 네이티브,
+코틀린 멀티플랫폼, 커패시터, .NET MAUI까지 지원함
+
+이렇게 쓰면 됨
+1. 템플릿으로 내 저장소 만들기
+gh repo create my-testers --public --template pierridotite/mobile-agent-testers --clone
+
+2. 폴더 들어가서 세팅 스크립트 실행
+cd my-testers &amp;&amp; ./setup.sh
+키, 시크릿, 클로드 토큰까지 잡아줌 (윈도우는 .\setup.ps1)
+
+3. 데모 돌려보기
+gh workflow run agent-testers.yml
+안드 2대 + iOS 2대, 20분쯤 걸린다고
+
+4. 결과 모으기
+bash scripts/collect.sh
+리포트 풀어서 SUMMARY.md 하나로 정리해줌
+
+내 앱에 붙일 땐 같은 명령어 뒤에
+앱 저장소, 앱 ID, 테스터 캐릭터 이름만 넣으면 됨
+클로드 코드 플러그인으로 까는 방법도 있음
+
+이런 사람한테 딱일듯
+AI로 앱 만들어서 스토어에 올리는 1인 개발 부업러,
+외주로 앱 납품하는 프리랜서
+출시 전에 한 바퀴 돌려보기 좋음
+웹사이트면 web-agent-testers라는 형제 버전이 따로 있음
+
+앱 출시 앞둔 형들은 데모 4대 20분짜리부터 돌려보셈</blockquote><figcaption>@dopamine_crypto · <a href="https://x.com/dopamine_crypto/status/2133109876767482014" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      <p class="easy"><b>쉽게 말하면</b> 앱을 진짜 사람처럼 눌러 보면서 문제를 찾아주는 AI 테스터 모음이에요. 아이폰·안드로이드 여러 기기와 언어 설정으로 동시에 돌려서, 깨지는 화면이나 번역 문제를 스크린샷과 함께 알려줘요.</p>
+      <p class="en">깃허브 소개: AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.</p>
+    </section>
+    <section class="ch"><h2><i>2장</i>어디에 쓰나요?</h2><ul><li>출시 전 앱을 여러 폰으로 점검</li><li>번역·글자 크기 깨짐 찾기</li><li>처음 쓰는 사람 흐름 테스트</li><li>버그 리포트 자동으로 모으기</li></ul></section>
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/pierridotite/mobile-agent-testers 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/pierridotite/mobile-agent-testers 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/pierridotite/mobile-agent-testers</code><button class="copy" type="button" data-copy="git clone https://github.com/pierridotite/mobile-agent-testers">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/pierridotite/mobile-agent-testers" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/dopamine_crypto/status/2133109876767482014" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>

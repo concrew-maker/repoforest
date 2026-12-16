@@ -1,7 +1,105 @@
 {
- "updated_at": 1797422693,
- "count": 226,
+ "updated_at": 1797464015,
+ "count": 228,
  "cards": [
+  {
+   "slug": "wyzowl/sfx-kit",
+   "name": "sfx-kit",
+   "owner": "wyzowl",
+   "github": "https://github.com/wyzowl/sfx-kit",
+   "description": "320 original sound effects for videos, animations and interfaces, with the data AI tools need to choose, place and mix each one. CC0.",
+   "stars": 478,
+   "language": null,
+   "topics": [
+    "ai-tools",
+    "audio",
+    "cc0",
+    "motion-graphics",
+    "public-domain",
+    "sfx",
+    "sound-effects",
+    "video-editing"
+   ],
+   "tweet_url": "https://x.com/AI_Caffeine/status/2133139822890107265",
+   "tweet_title": "☕️ 효과음 320개를 전부 Claude가 짠 코드로 합성했습니다.",
+   "tweet_author": "@AI_Caffeine",
+   "thumb": "img/wyzowl__sfx-kit.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "효과음 320개 무료팩",
+   "summary": "영상에 넣는 효과음 320개를 모아 둔 무료 소리 꾸러미예요. 마이크로 녹음한 게 아니라 코드로 합성했고, 어떤 장면에 어울리는지와 타이밍, 음량 힌트까지 함께 들어 있어요.",
+   "oneliner": "",
+   "uses": [
+    "영상 전환·로고 효과음 넣기",
+    "버튼 클릭·알림음 고르기",
+    "AI 편집에 장면별 소리 추천",
+    "내레이션 맞춰 음량 조절하기"
+   ],
+   "install": [
+    "git clone https://github.com/wyzowl/sfx-kit"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/wyzowl/sfx-kit 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "AI 에이전트"
+   ],
+   "tweet_body": "☕️ 효과음 320개를 전부 Claude가 짠 코드로 합성했습니다.\n마이크로 녹음한 소리는 하나도 없어요! 🎧\n\nSFX Kit라는 효과음 라이브러리입니다.\n화면 전환과 로고 애니메이션에 쓰는 효과음부터 키보드 타건음, 버튼 클릭음, 메시지 알림음, 영화에서 ‘쿵’ 하고 울리는 묵직한 저음까지 총 28개 카테고리로 나뉘어 있어요.\n\n특히 AI로 영상을 편집할 때 쓰기 좋게 만들어 뒀습니다.\n\n효과음마다 어떤 장면에 어울리는지, 재생 시간은 얼마인지, 소리의 어느 지점을 화면 속 동작에 맞춰야 하는지 적혀 있습니다.\n심지어 내레이션이 나올 때 볼륨을 몇 dB 낮추면 좋을지까지요.\n\nAI 에이전트에게 이 자료를 주면 장면에 어울리는 효과음을 고르고 타이밍과 음량까지 조절할 수 있습니다.\n\n전체 용량은 67MB에 불과해요. 48kHz / 24-bit WAV 형식이고, CC0 라이선스라 출처 표기 없이 상업적으로도 무료로 사용할 수 있습니다.\n\n🔗 Github\n\n#AI #AICaffeine #Github",
+   "added_at": 1797463886
+  },
+  {
+   "slug": "pierridotite/mobile-agent-testers",
+   "name": "mobile-agent-testers",
+   "owner": "pierridotite",
+   "github": "https://github.com/pierridotite/mobile-agent-testers",
+   "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+   "stars": 4856,
+   "language": "Python",
+   "topics": [
+    "accessibility-testing",
+    "ai-agents",
+    "ai-testing",
+    "android",
+    "android-emulator",
+    "claude",
+    "claude-code",
+    "e2e-testing"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2133109876767482014",
+   "tweet_title": "내가 앱 혼자 만든다면 테스터 20명은 AI로 쓸 것 같음",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/pierridotite__mobile-agent-testers.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "폰 20대로 앱 버그 찾는 법",
+   "summary": "앱을 진짜 사람처럼 눌러 보면서 문제를 찾아주는 AI 테스터 모음이에요. 아이폰·안드로이드 여러 기기와 언어 설정으로 동시에 돌려서, 깨지는 화면이나 번역 문제를 스크린샷과 함께 알려줘요.",
+   "oneliner": "",
+   "uses": [
+    "출시 전 앱을 여러 폰으로 점검",
+    "번역·글자 크기 깨짐 찾기",
+    "처음 쓰는 사람 흐름 테스트",
+    "버그 리포트 자동으로 모으기"
+   ],
+   "install": [
+    "git clone https://github.com/pierridotite/mobile-agent-testers"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/pierridotite/mobile-agent-testers 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "내가 앱 혼자 만든다면 테스터 20명은 AI로 쓸 것 같음\n\n폰 20대에 AI 테스터 20명을 동시에 풀어서\n진짜 사용자처럼 앱을 만져보게 하는 스킬임\n깃허브 별 4,340개, 이름은 mobile-agent-testers\n\n테스트 코드를 따로 안 짜도 됨\n테스터 하나하나가 클로드 코드 에이전트고\n각자 아이폰 시뮬레이터나 안드로이드 에뮬레이터를 하나씩 잡고 돌아감\n\n웃긴 건 테스터마다 캐릭터가 있음\n스웨덴어에 글씨 제일 크게 키운 아이폰 SE,\n화면 200% 확대한 픽셀 7, 독일어 아이패드,\n오른쪽에서 왼쪽으로 읽는 아랍어까지\n\n처음 깐 사람처럼 앱을 쭉 써보거나\n찍어준 기능만 집중해서 돌려보고\n스크린샷 붙은 버그 리포트를 써줌\n\n혼자 개발하면 이런 기기·언어 조합 테스트가\n제일 존나 귀찮은 부분인데..\n\n돈 얘기도 해야지\n깃허브 공개 저장소면 돌리는 서버(러너)는 무료\n모델 값만 내면 되고 클로드 구독이나 API 키로 됨\n공개된 실행 기준 폰 한 대당 0.15~0.55달러 정도였다고 함 ㄷㄷ\n\n플러터, 리액트 네이티브, 엑스포, 코틀린·스위프트 네이티브,\n코틀린 멀티플랫폼, 커패시터, .NET MAUI까지 지원함\n\n이렇게 쓰면 됨\n1. 템플릿으로 내 저장소 만들기\ngh repo create my-testers --public --template pierridotite/mobile-agent-testers --clone\n\n2. 폴더 들어가서 세팅 스크립트 실행\ncd my-testers && ./setup.sh\n키, 시크릿, 클로드 토큰까지 잡아줌 (윈도우는 .\\setup.ps1)\n\n3. 데모 돌려보기\ngh workflow run agent-testers.yml\n안드 2대 + iOS 2대, 20분쯤 걸린다고\n\n4. 결과 모으기\nbash scripts/collect.sh\n리포트 풀어서 SUMMARY.md 하나로 정리해줌\n\n내 앱에 붙일 땐 같은 명령어 뒤에\n앱 저장소, 앱 ID, 테스터 캐릭터 이름만 넣으면 됨\n클로드 코드 플러그인으로 까는 방법도 있음\n\n이런 사람한테 딱일듯\nAI로 앱 만들어서 스토어에 올리는 1인 개발 부업러,\n외주로 앱 납품하는 프리랜서\n출시 전에 한 바퀴 돌려보기 좋음\n웹사이트면 web-agent-testers라는 형제 버전이 따로 있음\n\n앱 출시 앞둔 형들은 데모 4대 20분짜리부터 돌려보셈",
+   "added_at": 1797463883
+  },
   {
    "slug": "doorlessai/explainer-video",
    "name": "explainer-video",
