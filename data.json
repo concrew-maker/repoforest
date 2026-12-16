@@ -1,7 +1,64 @@
 {
- "updated_at": 1797411853,
- "count": 225,
+ "updated_at": 1797419079,
+ "count": 226,
  "cards": [
+  {
+   "slug": "doorlessai/explainer-video",
+   "name": "explainer-video",
+   "owner": "doorlessai",
+   "github": "https://github.com/doorlessai/explainer-video",
+   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "stars": 2256,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation",
+    "codex",
+    "codex-skill",
+    "cursor",
+    "data-visualization"
+   ],
+   "tweet_url": null,
+   "tweet_title": "",
+   "tweet_author": null,
+   "thumb": "img/doorlessai__explainer-video.png",
+   "thumb_src": "github",
+   "ko_title": "100개 채널 스타일 공짜 영상",
+   "summary": "유튜브에서 많이 보던 설명형 영상 분위기를 코드로 다시 만드는 도구예요. AI가 영상 파일을 통째로 뽑는 게 아니라, 그림을 그리는 코드로 만들어서 1080p 영상과 자막, 소리까지 깔끔하게 만들 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "유튜브 설명 영상 분위기 제작",
+    "글자 안 깨지는 3D 영상 만들기",
+    "제품 소개용 짧은 영상 뽑기",
+    "클로드 코드용 영상 제작 스킬"
+   ],
+   "install": [
+    "npx skills add doorlessai/explainer-video",
+    "git clone https://github.com/doorlessai/explainer-video.git"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/doorlessai/explainer-video 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/1RWiDIM9Qa4",
+   "hashtags": [
+    "AI영상만들기",
+    "클로드코드",
+    "유튜브쇼츠",
+    "코덱스",
+    "영상제작",
+    "AI활용"
+   ],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "",
+   "added_at": 1797414963
+  },
   {
    "slug": "zhenbai123/GPT-code-video-skills",
    "name": "GPT-code-video-skills",
