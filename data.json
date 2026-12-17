@@ -1,5 +1,5 @@
 {
- "updated_at": 1797464015,
+ "updated_at": 1797465885,
  "count": 228,
  "cards": [
   {
@@ -711,7 +711,7 @@
    "owner": "pbakaus",
    "github": "https://github.com/pbakaus/impeccable",
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 124584,
+   "stars": 127355,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -3126,7 +3126,7 @@
    "owner": "nextlevelbuilder",
    "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "stars": 161698,
+   "stars": 164557,
    "language": "Python",
    "topics": [
     "ai-skills",
@@ -4562,7 +4562,7 @@
    "owner": "showheyohtaki",
    "github": "https://github.com/showheyohtaki/motion-prompt",
    "description": "",
-   "stars": 2866,
+   "stars": 2963,
    "language": "JavaScript",
    "topics": [],
    "tweet_url": "https://x.com/SilasThorne25/status/2128070922708148542",
@@ -4613,7 +4613,7 @@
    "owner": "0kzh",
    "github": "https://github.com/0kzh/glisse",
    "description": "iOS 26 Liquid Glass for the web",
-   "stars": 2434,
+   "stars": 2554,
    "language": "TypeScript",
    "topics": [],
    "tweet_url": "https://x.com/ai_suxiaole/status/2128112172077363677",
@@ -4784,7 +4784,7 @@
    "owner": "VoltAgent",
    "github": "https://github.com/VoltAgent/awesome-design-md",
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 138132,
+   "stars": 141507,
    "language": null,
    "topics": [
     "awesome-list",
@@ -4833,7 +4833,7 @@
    "owner": "tt-a1i",
    "github": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "stars": 106882,
+   "stars": 111471,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -4882,7 +4882,7 @@
    "owner": "Nutlope",
    "github": "https://github.com/Nutlope/hallmark",
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-   "stars": 68949,
+   "stars": 70845,
    "language": "CSS",
    "topics": [],
    "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
@@ -4922,7 +4922,7 @@
    "owner": "emilkowalski",
    "github": "https://github.com/emilkowalski/skills",
    "description": "Skills for Designers and Engineers.",
-   "stars": 64123,
+   "stars": 66083,
    "language": "Markdown",
    "topics": [
     "agent-skills",
@@ -4969,7 +4969,7 @@
    "owner": "zarazhangrui",
    "github": "https://github.com/zarazhangrui/frontend-slides",
    "description": "Create beautiful slides on the web using a coding agent's frontend skills",
-   "stars": 34204,
+   "stars": 34613,
    "language": "JavaScript",
    "topics": [
     "ai-slides",
