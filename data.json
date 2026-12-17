@@ -1,5 +1,5 @@
 {
- "updated_at": 1797465885,
+ "updated_at": 1797480251,
  "count": 228,
  "cards": [
   {
@@ -936,15 +936,23 @@
     "원격 환경에서 봇 작업 돌리기"
    ],
    "install": [
-    "git clone https://github.com/stablyai/orca"
+    "brew install --cask stablyai/orca/orca",
+    "brew install --cask stablyai/orca/orca@rc"
    ],
    "ai_install": [
     "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
     "\"https://github.com/stablyai/orca 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
     "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
    ],
-   "youtube": null,
-   "hashtags": [],
+   "youtube": "https://youtube.com/shorts/8QNVcE2nw18",
+   "hashtags": [
+    "클로드코드",
+    "코덱스",
+    "제미나이",
+    "AI에이전트",
+    "바이브코딩",
+    "AI활용"
+   ],
    "categories": [
     "AI 에이전트",
     "자동화"
