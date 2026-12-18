@@ -1,5 +1,5 @@
 {
- "updated_at": 1797480251,
+ "updated_at": 1797555880,
  "count": 228,
  "cards": [
   {
@@ -203,7 +203,7 @@
    "owner": "magnitudedev",
    "github": "https://github.com/magnitudedev/magnitude",
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "stars": 16452,
+   "stars": 21781,
    "language": "Rust",
    "topics": [],
    "tweet_url": "https://x.com/lucian__03/status/2130650477289476425",
@@ -1438,7 +1438,7 @@
    "owner": "addyosmani",
    "github": "https://github.com/addyosmani/agent-skills",
    "description": "Production-grade engineering skills for AI coding agents.",
-   "stars": 124007,
+   "stars": 125494,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -3085,7 +3085,7 @@
    "owner": "alishahryar1",
    "github": "https://github.com/Alishahryar1/free-claude-code",
    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-   "stars": 78693,
+   "stars": 80864,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/xiaoying_eth/status/2128414944203010090",
@@ -3193,7 +3193,7 @@
    "owner": "phone-harness",
    "github": "https://github.com/phone-harness/phone-harness",
    "description": "let your agent control your phone",
-   "stars": 7166,
+   "stars": 7542,
    "language": "Python",
    "topics": [
     "agent",
@@ -3249,7 +3249,7 @@
    "owner": "WhiteTowerAI",
    "github": "https://github.com/WhiteTowerAI/ohmygame",
    "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
-   "stars": 6096,
+   "stars": 6485,
    "language": "TypeScript",
    "topics": [
     "ai-coding",
@@ -3308,7 +3308,7 @@
    "owner": "luka0x12",
    "github": "https://github.com/luka0x12/Lyra",
    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-   "stars": 1940,
+   "stars": 2026,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/kalipusitkk/status/2128458937691496500",
@@ -3358,7 +3358,7 @@
    "owner": "Jakeschincariol",
    "github": "https://github.com/Jakeschincariol/instagram-agent-skill",
    "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-   "stars": 12928,
+   "stars": 13632,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/bakigulai/status/2128330959749603711",
@@ -3410,7 +3410,7 @@
    "owner": "google-labs-code",
    "github": "https://github.com/google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "stars": 17730,
+   "stars": 18347,
    "language": "TypeScript",
    "topics": [],
    "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
@@ -3450,7 +3450,7 @@
    "owner": "google",
    "github": "https://github.com/google/skills",
    "description": "Agent Skills for Google products and technologies",
-   "stars": 25913,
+   "stars": 26209,
    "language": "Python",
    "topics": [
     "google",
@@ -3494,7 +3494,7 @@
    "owner": "genkit-ai",
    "github": "https://github.com/genkit-ai/genkit",
    "description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
-   "stars": 6716,
+   "stars": 6725,
    "language": "TypeScript",
    "topics": [
     "agents",
@@ -3543,7 +3543,7 @@
    "owner": "google",
    "github": "https://github.com/google/adk-python",
    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
-   "stars": 22620,
+   "stars": 22700,
    "language": "Python",
    "topics": [
     "agent",
@@ -3592,7 +3592,7 @@
    "owner": "google",
    "github": "https://github.com/google/adk-recipes",
    "description": "A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)",
-   "stars": 10783,
+   "stars": 10802,
    "language": "Python",
    "topics": [
     "adk",
@@ -3636,7 +3636,7 @@
    "owner": "google",
    "github": "https://github.com/google/agents-cli",
    "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
-   "stars": 6552,
+   "stars": 6599,
    "language": "Python",
    "topics": [
     "adk",
@@ -3734,7 +3734,7 @@
    "owner": "google",
    "github": "https://github.com/google/ax",
    "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
-   "stars": 15222,
+   "stars": 15366,
    "language": "Go",
    "topics": [],
    "tweet_url": "https://x.com/jackluos3lpo/status/2128044576112038355",
@@ -3774,7 +3774,7 @@
    "owner": "google",
    "github": "https://github.com/google/elephant-goldfish-model",
    "description": "Open-source plugin for designing and reviewing software with agents",
-   "stars": 26597,
+   "stars": 27503,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -3823,7 +3823,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/gemini-cli",
    "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-   "stars": 109880,
+   "stars": 110043,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -3871,7 +3871,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/gemini-api-cli",
    "description": "An (experimental) CLI for the Gemini API",
-   "stars": 5092,
+   "stars": 5267,
    "language": "Go",
    "topics": [
     "gemini",
@@ -3914,7 +3914,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/cookbook",
    "description": "Examples and guides for using the Gemini API",
-   "stars": 18189,
+   "stars": 18251,
    "language": "Jupyter Notebook",
    "topics": [
     "gemini",
@@ -3957,7 +3957,7 @@
    "owner": "google-gemini",
    "github": "https://github.com/google-gemini/gemini-skills",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "stars": 5261,
+   "stars": 5957,
    "language": "Python",
    "topics": [
     "gemini",
@@ -4001,7 +4001,7 @@
    "owner": "ChromeDevTools",
    "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "description": "Chrome DevTools for coding agents",
-   "stars": 63298,
+   "stars": 63875,
    "language": "TypeScript",
    "topics": [
     "browser",
@@ -4050,7 +4050,7 @@
    "owner": "googleapis",
    "github": "https://github.com/googleapis/mcp-toolbox",
    "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
-   "stars": 17195,
+   "stars": 17286,
    "language": "Go",
    "topics": [
     "agent",
@@ -4099,7 +4099,7 @@
    "owner": "google",
    "github": "https://github.com/google/langextract",
    "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
-   "stars": 39549,
+   "stars": 39729,
    "language": "Python",
    "topics": [
     "gemini",
@@ -4148,7 +4148,7 @@
    "owner": "google",
    "github": "https://github.com/google/mantis",
    "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
-   "stars": 2976,
+   "stars": 3004,
    "language": "Python",
    "topics": [
     "adk",
@@ -4257,7 +4257,7 @@
    "owner": "VaneAi888",
    "github": "https://github.com/VaneAi888/vane-gpt-image-skills",
    "description": "GPT Image 2.6 好玩又能用的开源玩法合集，持续更新",
-   "stars": 1990,
+   "stars": 2472,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/VaneAILab/status/2128426708592443680",
@@ -4306,7 +4306,7 @@
    "owner": "oil-oil",
    "github": "https://github.com/oil-oil/oil-cover",
    "description": "Video cover & thumbnail skill for Claude Code & Codex. 帮你用视频画面做小红书和 B 站封面。",
-   "stars": 342,
+   "stars": 350,
    "language": "Python",
    "topics": [
     "agent-skill",
@@ -4364,7 +4364,7 @@
    "owner": "oil-oil",
    "github": "https://github.com/oil-oil/video-publisher-skill",
    "description": "将视频、标题和封面准备为经过核验的多平台草稿，支持恢复上传，停在最终发布之前。",
-   "stars": 342,
+   "stars": 361,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -4413,7 +4413,7 @@
    "owner": "oil-oil",
    "github": "https://github.com/oil-oil/oil-slide",
    "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
-   "stars": 303,
+   "stars": 342,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -4462,7 +4462,7 @@
    "owner": "storytold",
    "github": "https://github.com/storytold/craft-anything",
    "description": "Craft Anything: understand how any software works, and craft your own.",
-   "stars": 51434,
+   "stars": 53654,
    "language": "Rust",
    "topics": [],
    "tweet_url": "https://x.com/RachidSettas/status/2128083003171819826",
@@ -4512,7 +4512,7 @@
    "owner": "kimlawtech",
    "github": "https://github.com/kimlawtech/korean-privacy-terms",
    "description": "한국 법령 기반 개인정보처리방침·이용약관 자동 생성 Claude Code 스킬. 2025.4.21 작성지침 및 2026.3 개정 법령 반영.",
-   "stars": 661,
+   "stars": 662,
    "language": "Go Template",
    "topics": [
     "agent-skills",
