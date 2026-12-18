@@ -1,7 +1,639 @@
 {
- "updated_at": 1797559448,
- "count": 228,
+ "updated_at": 1797566724,
+ "count": 238,
  "cards": [
+  {
+   "slug": "OpenCut-app/OpenCut",
+   "name": "OpenCut",
+   "owner": "OpenCut-app",
+   "github": "https://github.com/OpenCut-app/OpenCut",
+   "description": "The open-source CapCut alternative",
+   "stars": 100462,
+   "language": "TypeScript",
+   "topics": [
+    "editor",
+    "oss",
+    "videoeditor"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/opencut-app__opencut.png",
+   "thumb_src": "github",
+   "ko_title": "캡컷 대신 쓰는 무료편집기",
+   "summary": "캡컷 대신 써볼 수 있는 무료 오픈소스 영상 편집기예요. 웹, 컴퓨터, 휴대폰에서 모두 쓰는 편집기를 목표로 새로 만들고 있어요.",
+   "oneliner": "",
+   "uses": [
+    "짧은 영상 간단 편집하기",
+    "웹·컴퓨터·휴대폰에서 작업",
+    "무료 편집기 대안 찾을 때",
+    "오픈소스 편집기 써보고 싶을 때"
+   ],
+   "install": [
+    "irm https://moonrepo.dev/install/proto.ps1 | iex"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/OpenCut-app/OpenCut 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/kUmJHkjvAL8",
+   "hashtags": [
+    "OpenCut",
+    "오픈소스",
+    "영상편집",
+    "캡컷대안",
+    "깃허브",
+    "무료프로그램",
+    "비디오에디터"
+   ],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "mrdoob/three.js",
+   "name": "three.js",
+   "owner": "mrdoob",
+   "github": "https://github.com/mrdoob/three.js",
+   "description": "JavaScript 3D Library.",
+   "stars": 121185,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/mrdoob__three.js.png",
+   "thumb_src": "github",
+   "ko_title": "할리우드풍 카메라 무빙 툴",
+   "summary": "웹 브라우저 안에서 3D 장면을 만들고, 영화 같은 카메라 움직임까지 붙일 수 있는 도구예요. 트윗에서는 Muse에 넣으면 영상 제작용 3D 공간과 시네마틱한 연출을 맡아주는 핵심 도구로 소개했어요.",
+   "oneliner": "",
+   "uses": [
+    "제품 소개용 3D 장면 만들기",
+    "영화 같은 카메라 무빙 연출",
+    "웹에서 돌아가는 3D 화면 제작",
+    "영상용 3D 배경·장면 구성"
+   ],
+   "install": [
+    "git clone https://github.com/mrdoob/three.js"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/mrdoob/three.js 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹"
+   ],
+   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "ManimCommunity/manim",
+   "name": "manim",
+   "owner": "ManimCommunity",
+   "github": "https://github.com/ManimCommunity/manim",
+   "description": "A community-maintained Python framework for creating mathematical animations.  - GitHub - ManimCommunity/manim: A community-maintained Python framework for creating mathematical animations.",
+   "stars": 44118,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/manimcommunity__manim.png",
+   "thumb_src": "github",
+   "ko_title": "할리우드급 수학애니 툴",
+   "summary": "수학식, 그래프, 도형이 움직이는 설명 영상을 코드로 만드는 도구예요. 특히 과학·수학 개념을 깔끔하게 보여주는 애니메이션에 잘 맞아요.",
+   "oneliner": "",
+   "uses": [
+    "수학 개념 설명 영상 만들기",
+    "과학 원리 시각화 애니메이션",
+    "그래프·도형 움직임 보여주기",
+    "강의용 수식 영상 제작"
+   ],
+   "install": [
+    "git clone https://github.com/ManimCommunity/manim"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ManimCommunity/manim 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "공부·글쓰기"
+   ],
+   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "FFmpeg/FFmpeg",
+   "name": "FFmpeg",
+   "owner": "FFmpeg",
+   "github": "https://github.com/FFmpeg/FFmpeg",
+   "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git.",
+   "stars": 69484,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/ffmpeg__ffmpeg.png",
+   "thumb_src": "github",
+   "ko_title": "영상 편집 만능 변환기",
+   "summary": "FFmpeg는 영상과 소리를 자르고, 붙이고, 형식을 바꾸는 거의 모든 일을 하는 기본 도구예요. 트윗에서는 20개 오픈소스로 만드는 영상 제작 세트 안에서, 형식 변환과 화질 손실 없는 내보내기를 맡는 핵심 도구로 소개했어요.",
+   "oneliner": "",
+   "uses": [
+    "영상 파일 형식 바꾸기",
+    "소리만 추출하거나 합치기",
+    "영상 자르기·붙이기 작업",
+    "화질 손실 적게 저장하기"
+   ],
+   "install": [
+    "git clone https://github.com/FFmpeg/FFmpeg"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/FFmpeg/FFmpeg 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "heygen-com/hyperframes",
+   "name": "hyperframes",
+   "owner": "heygen-com",
+   "github": "https://github.com/heygen-com/hyperframes",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "stars": 109710,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
+    "animation",
+    "claude-code",
+    "ffmpeg"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/heygen-com__hyperframes.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "HTML로 MP4 뚝딱 영상툴",
+   "summary": "HTML(웹페이지처럼 쓰는 코드)만 적으면 MP4 영상으로 바로 만들어주는 오픈소스예요. 직접 찍은 영상을 고치거나, 클로드 코드 같은 AI 코딩 도구와 함께 새 영상을 만드는 데 잘 맞아요.",
+   "oneliner": "",
+   "uses": [
+    "HTML로 소개 영상 만들기",
+    "찍어둔 영상 장면 다시 편집",
+    "AI 코딩 도구로 영상 자동 제작",
+    "MP4 결과물로 바로 뽑기"
+   ],
+   "install": [
+    "git clone https://github.com/heygen-com/hyperframes"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/heygen-com/hyperframes 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "Zulko/moviepy",
+   "name": "moviepy",
+   "owner": "Zulko",
+   "github": "https://github.com/Zulko/moviepy",
+   "description": "Video editing with Python",
+   "stars": 15338,
+   "language": "Python",
+   "topics": [
+    "animation",
+    "gif",
+    "hacktoberfest",
+    "python",
+    "video",
+    "video-editing",
+    "video-processing"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/zulko__moviepy.png",
+   "thumb_src": "github",
+   "ko_title": "파이썬으로 영상편집 뚝딱",
+   "summary": "MoviePy는 파이썬 코드로 영상을 자르고 붙이고 효과를 넣는 도구예요. 복잡한 편집 프로그램 대신, 반복되는 영상 작업을 자동으로 처리할 때 especially 편해요.",
+   "oneliner": "",
+   "uses": [
+    "여러 영상 이어 붙이기 자동화",
+    "자막·이미지·음악 넣기",
+    "짧은 클립 자르기와 변환",
+    "GIF·애니메이션 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/Zulko/moviepy"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Zulko/moviepy 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "영상·음성"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "Comfy-Org/ComfyUI",
+   "name": "ComfyUI",
+   "owner": "Comfy-Org",
+   "github": "https://github.com/Comfy-Org/ComfyUI",
+   "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+   "stars": 151795,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "comfy",
+    "comfyui",
+    "python",
+    "pytorch",
+    "stable-diffusion"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/comfy-org__comfyui.png",
+   "thumb_src": "github",
+   "ko_title": "스튜디오급 AI영상 워크플로",
+   "summary": "ComfyUI는 내 컴퓨터에서 AI 이미지·영상 효과를 만드는 도구예요. 블록을 잇듯 작업 순서를 짜서, 복잡한 생성 과정을 한눈에 보고 바꿔가며 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "AI 영상 효과 작업 흐름 만들기",
+    "이미지 생성 단계를 블록처럼 연결",
+    "로컬에서 빠르게 결과 뽑기",
+    "반복 작업을 같은 방식으로 재사용"
+   ],
+   "install": [
+    "git clone https://github.com/Comfy-Org/ComfyUI"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Comfy-Org/ComfyUI 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "자동화"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "ahujasid/mcp-for-blender",
+   "name": "mcp-for-blender",
+   "owner": "ahujasid",
+   "github": "https://github.com/ahujasid/mcp-for-blender",
+   "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+   "stars": 39737,
+   "language": "Python",
+   "topics": [
+    "3d-modeling",
+    "ai",
+    "blender",
+    "blender-addon",
+    "blender-mcp",
+    "claude",
+    "generative-ai",
+    "llm"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/ahujasid__mcp-for-blender.png",
+   "thumb_src": "github",
+   "ko_title": "블렌더를 말로 움직이는 도구",
+   "summary": "블렌더라는 3D 프로그램을 AI와 연결해 말로 시키면 작업을 도와주는 도구예요. 트윗에서 소개된 것처럼 3D 모델링, 장면 만들기, 장면 조작을 AI로 더 쉽게 해봐요.",
+   "oneliner": "",
+   "uses": [
+    "말로 3D 물체 만들기 시도",
+    "장면 배치와 수정 요청하기",
+    "블렌더 작업을 AI와 연결하기"
+   ],
+   "install": [
+    "git clone https://github.com/ahujasid/mcp-for-blender"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ahujasid/mcp-for-blender 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "Wan-Video/Wan2.2",
+   "name": "Wan2.2",
+   "owner": "Wan-Video",
+   "github": "https://github.com/Wan-Video/Wan2.2",
+   "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+   "stars": 20177,
+   "language": "Python",
+   "topics": [
+    "aigc",
+    "video-generation"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/wan-video__wan2.2.png",
+   "thumb_src": "github",
+   "ko_title": "영화급 AI 영상 무료모델",
+   "summary": "Wan2.2는 알리바바 계열 천문랩이 공개한 AI 영상 생성 모델이에요. 글이나 조건을 넣어 영상을 만들 때 쓰는 오픈소스로, 트윗에서는 영화급 AI 영상 모델로 소개해요.",
+   "oneliner": "",
+   "uses": [
+    "AI로 짧은 영상 초안 만들기",
+    "영상 생성 실험·연구에 활용",
+    "다른 영상 도구와 조합해 제작",
+    "오픈소스 영상 모델 비교용"
+   ],
+   "install": [
+    "git clone https://github.com/Wan-Video/Wan2.2"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Wan-Video/Wan2.2 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "mifi/lossless-cut",
+   "name": "lossless-cut",
+   "owner": "mifi",
+   "github": "https://github.com/mifi/lossless-cut",
+   "description": "The swiss army knife of lossless video/audio editing",
+   "stars": 47225,
+   "language": "TypeScript",
+   "topics": [
+    "codec",
+    "cut",
+    "editor",
+    "ffmpeg",
+    "lossless",
+    "losslesscut",
+    "player",
+    "video"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/mifi__lossless-cut.png",
+   "thumb_src": "github",
+   "ko_title": "영상 무손실 초고속 자르기",
+   "summary": "영상 화질을 망가뜨리지 않고 필요한 부분만 빠르게 잘라주는 도구예요. 트윗에서도 AI 영상 만들고 나서 마지막 손질에 쓰는 무손실 자르기로 소개했어요.",
+   "oneliner": "",
+   "uses": [
+    "긴 영상에서 필요한 장면만 자르기",
+    "재압축 없이 용량 낭비 줄이기",
+    "녹화 영상의 앞뒤 실수 부분 제거",
+    "오디오·영상 파일 빠르게 편집"
+   ],
+   "install": [
+    "git clone https://github.com/mifi/lossless-cut"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/mifi/lossless-cut 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "fishaudio/fish-speech",
+   "name": "fish-speech",
+   "owner": "fishaudio",
+   "github": "https://github.com/fishaudio/fish-speech",
+   "description": "SOTA Open Source TTS",
+   "stars": 34211,
+   "language": "Python",
+   "topics": [
+    "llama",
+    "transformer",
+    "tts",
+    "valle",
+    "vits",
+    "vqgan",
+    "vqvae"
+   ],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/fishaudio__fish-speech.png",
+   "thumb_src": "github",
+   "ko_title": "영화급 목소리 복제 오픈소스",
+   "summary": "글을 넣으면 사람처럼 자연스럽게 읽어주고, 특정 목소리 느낌도 살릴 수 있는 음성 생성 도구예요. 트윗에서는 영상에 넣는 영화급 더빙과 목소리 복제용으로 소개됐어요.",
+   "oneliner": "",
+   "uses": [
+    "영상 나레이션 음성 만들기",
+    "내 목소리 느낌으로 TTS 만들기",
+    "광고·소개 영상 더빙하기",
+    "오디오북·읽어주기 제작"
+   ],
+   "install": [
+    "git clone https://github.com/fishaudio/fish-speech"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/fishaudio/fish-speech 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "resemble-ai/chatterbox",
+   "name": "chatterbox",
+   "owner": "resemble-ai",
+   "github": "https://github.com/resemble-ai/chatterbox",
+   "description": "SoTA open-source TTS",
+   "stars": 28912,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/resemble-ai__chatterbox.png",
+   "thumb_src": "github",
+   "ko_title": "감정 살리는 AI 무료 성우",
+   "summary": "글만 넣으면 감정이 살아 있는 AI 목소리로 읽어주는 오픈소스예요. 영상 내레이션이나 더빙을 만들 때, 밋밋한 기계음 대신 더 자연스럽고 풍부한 목소리를 쓰고 싶을 때 잘 맞아요.",
+   "oneliner": "",
+   "uses": [
+    "유튜브 내레이션 음성 만들기",
+    "광고·소개 영상 더빙 넣기",
+    "앱·서비스 안내 음성 제작",
+    "감정 있는 오디오북 초안 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/resemble-ai/chatterbox"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/resemble-ai/chatterbox 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "facebookresearch/audiocraft",
+   "name": "audiocraft",
+   "owner": "facebookresearch",
+   "github": "https://github.com/facebookresearch/audiocraft",
+   "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
+   "stars": 24045,
+   "language": "Jupyter Notebook",
+   "topics": [],
+   "tweet_url": "https://x.com/xiaxiaoyubing/status/2133418269176738147",
+   "tweet_title": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了",
+   "tweet_author": "@xiaxiaoyubing",
+   "thumb": "img/facebookresearch__audiocraft.png",
+   "thumb_src": "github",
+   "ko_title": "영화음악 효과음 뚝딱 도구",
+   "summary": "글이나 멜로디를 바탕으로 음악을 만들고, 영화 같은 효과음 작업에도 쓸 수 있는 오픈소스예요. 메타가 공개한 오디오 제작 도구라서 배경음악이나 소리를 직접 만져보고 만들 때 도움돼요.",
+   "oneliner": "",
+   "uses": [
+    "영상용 배경음악 초안 만들기",
+    "멜로디를 바탕으로 음악 생성",
+    "영화 느낌 효과음 작업 보조",
+    "오디오 압축·가공 실험하기"
+   ],
+   "install": [
+    "git clone https://github.com/facebookresearch/audiocraft"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/facebookresearch/audiocraft 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "别再用 GPT-6.3 Astra 生成垃圾 AI 视频了\n\n没有动态视频引擎、3D镜头特效、影视级的声音克隆、无损裁剪，用 GPT-6.3 Astra 生视频 = 用屠龙刀切白菜\n\n快把这些视频开源库，喂给你的 codex ，马上就能体验满血版了：\n\n💻 代码生视频\n\n1. HyperFrames\n把 HTML 转成 MP4 视频，内置工作室级特效\n\n2. Manim\n制作讲解、科普视频的动画引擎\n\n3. MoviePy\n脚本化剪辑视频的 python 库\n\n🎬 3D电影/视觉特效\n\n4. ComfyUI\n本地 AI 视频特效与工作流，工作室标配\n\n5. Three.js\n轻量级通用3D库\n\n6. Blender MCP\n适配 GPT-6.3 Astra 的 3D 建模、场景创建和操作\n\n7. Wan2.2\n千问开源的电影级 AI 视频模型\n\n💡 剪辑\n\n8. OpenCut\n视频剪辑神器\n\n9. FFmpeg\n处理音频、视频、字幕等\n\n10. LosslessCut\n对视频进行极速、无损裁剪\n\n🎤 配音，配乐\n\n11. Fish Speech\n影视级文本转语音与声音克隆\n\n12. Chatterbox\n情感丰富的 AI 配音\n\n13. AudioCraft\nMeta 开源的音乐与电影音效工具",
+   "added_at": 1797565858
+  },
+  {
+   "slug": "51bodila/all-uncensored-ai",
+   "name": "all-uncensored-ai",
+   "owner": "51bodila",
+   "github": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "stars": 7524,
+   "language": "Python",
+   "topics": [
+    "abliterated",
+    "cli",
+    "gguf",
+    "llm",
+    "local-ai",
+    "local-llm",
+    "offline-ai",
+    "ollama"
+   ],
+   "tweet_url": "https://x.com/0xluffy_eth/status/2133487367906542050",
+   "tweet_title": "牛逼。。真的无审查。。 🫪",
+   "tweet_author": "@0xluffy_eth",
+   "thumb": "img/51bodila__all-uncensored-ai.png",
+   "thumb_src": "github",
+   "ko_title": "검열 없는 AI 직접 깔기",
+   "summary": "내 컴퓨터나 휴대폰에 검열 없이 돌아가는 AI를 직접 깔아주는 도구예요. 명령어 한 번이면 기기를 확인하고, 맞는 모델을 골라 Ollama에 설치하고 맞춰줘요.",
+   "oneliner": "",
+   "uses": [
+    "오픈AI 없이 내 기기서 AI 쓰기",
+    "인터넷 없이 비공개로 대화하기",
+    "내 기기에 맞는 모델 자동 설치",
+    "검열 적은 로컬 AI 바로 체험"
+   ],
+   "install": [
+    "git clone https://github.com/51bodila/all-uncensored-ai"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/51bodila/all-uncensored-ai 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "개발 도구"
+   ],
+   "tweet_body": "牛逼。。真的无审查。。 🫪\n\n再见 Anthropic、OpenAI 和 Google……",
+   "added_at": 1797564285
+  },
   {
    "slug": "wyzowl/sfx-kit",
    "name": "sfx-kit",
@@ -5590,45 +6222,6 @@
    "added_at": 1795984464
   },
   {
-   "slug": "mrdoob/three.js",
-   "name": "three.js",
-   "owner": "mrdoob",
-   "github": "https://github.com/mrdoob/three.js",
-   "description": "JavaScript 3D Library.",
-   "stars": 121185,
-   "language": null,
-   "topics": [],
-   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
-   "tweet_title": "これでMuseが完全体になります。",
-   "tweet_author": "@edosan_ai",
-   "thumb": "img/mrdoob__three.js.png",
-   "thumb_src": "github",
-   "ko_title": "할리우드풍 카메라 무빙 툴",
-   "summary": "웹 브라우저 안에서 3D 장면을 만들고, 영화 같은 카메라 움직임까지 붙일 수 있는 도구예요. 트윗에서는 Muse에 넣으면 영상 제작용 3D 공간과 시네마틱한 연출을 맡아주는 핵심 도구로 소개했어요.",
-   "oneliner": "",
-   "uses": [
-    "제품 소개용 3D 장면 만들기",
-    "영화 같은 카메라 무빙 연출",
-    "웹에서 돌아가는 3D 화면 제작",
-    "영상용 3D 배경·장면 구성"
-   ],
-   "install": [
-    "git clone https://github.com/mrdoob/three.js"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/mrdoob/three.js 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "디자인·웹"
-   ],
-   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
-   "added_at": 1795984464
-  },
-  {
    "slug": "pmndrs/react-three-rapier",
    "name": "react-three-rapier",
    "owner": "pmndrs",
@@ -5865,46 +6458,6 @@
    "added_at": 1795984464
   },
   {
-   "slug": "ManimCommunity/manim",
-   "name": "manim",
-   "owner": "ManimCommunity",
-   "github": "https://github.com/ManimCommunity/manim",
-   "description": "A community-maintained Python framework for creating mathematical animations.  - GitHub - ManimCommunity/manim: A community-maintained Python framework for creating mathematical animations.",
-   "stars": 44118,
-   "language": null,
-   "topics": [],
-   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
-   "tweet_title": "これでMuseが完全体になります。",
-   "tweet_author": "@edosan_ai",
-   "thumb": "img/manimcommunity__manim.png",
-   "thumb_src": "github",
-   "ko_title": "할리우드급 수학애니 툴",
-   "summary": "수학식, 그래프, 도형이 움직이는 설명 영상을 코드로 만드는 도구예요. 특히 과학·수학 개념을 깔끔하게 보여주는 애니메이션에 잘 맞아요.",
-   "oneliner": "",
-   "uses": [
-    "수학 개념 설명 영상 만들기",
-    "과학 원리 시각화 애니메이션",
-    "그래프·도형 움직임 보여주기",
-    "강의용 수식 영상 제작"
-   ],
-   "install": [
-    "git clone https://github.com/ManimCommunity/manim"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/ManimCommunity/manim 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "영상·음성",
-    "공부·글쓰기"
-   ],
-   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
-   "added_at": 1795984464
-  },
-  {
    "slug": "airbnb/lottie-web",
    "name": "lottie-web",
    "owner": "airbnb",
@@ -6058,46 +6611,6 @@
    "categories": [
     "영상·음성",
     "자동화"
-   ],
-   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
-   "added_at": 1795984464
-  },
-  {
-   "slug": "FFmpeg/FFmpeg",
-   "name": "FFmpeg",
-   "owner": "FFmpeg",
-   "github": "https://github.com/FFmpeg/FFmpeg",
-   "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git.",
-   "stars": 69484,
-   "language": null,
-   "topics": [],
-   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
-   "tweet_title": "これでMuseが完全体になります。",
-   "tweet_author": "@edosan_ai",
-   "thumb": "img/ffmpeg__ffmpeg.png",
-   "thumb_src": "github",
-   "ko_title": "영상 편집 만능 변환기",
-   "summary": "FFmpeg는 영상과 소리를 자르고, 붙이고, 형식을 바꾸는 거의 모든 일을 하는 기본 도구예요. 트윗에서는 20개 오픈소스로 만드는 영상 제작 세트 안에서, 형식 변환과 화질 손실 없는 내보내기를 맡는 핵심 도구로 소개했어요.",
-   "oneliner": "",
-   "uses": [
-    "영상 파일 형식 바꾸기",
-    "소리만 추출하거나 합치기",
-    "영상 자르기·붙이기 작업",
-    "화질 손실 적게 저장하기"
-   ],
-   "install": [
-    "git clone https://github.com/FFmpeg/FFmpeg"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/FFmpeg/FFmpeg 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "영상·음성",
-    "개발 도구"
    ],
    "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
    "added_at": 1795984464
@@ -11081,58 +11594,6 @@
    ],
    "tweet_body": "",
    "added_at": 1793327900
-  },
-  {
-   "slug": "OpenCut-app/OpenCut",
-   "name": "OpenCut",
-   "owner": "OpenCut-app",
-   "github": "https://github.com/OpenCut-app/OpenCut",
-   "description": "The open-source CapCut alternative",
-   "stars": 100462,
-   "language": "TypeScript",
-   "topics": [
-    "editor",
-    "oss",
-    "videoeditor"
-   ],
-   "tweet_url": null,
-   "tweet_title": "",
-   "tweet_author": null,
-   "thumb": "img/opencut-app__opencut.png",
-   "thumb_src": "github",
-   "ko_title": "캡컷 대신 쓰는 무료편집기",
-   "summary": "캡컷 대신 써볼 수 있는 무료 오픈소스 영상 편집기예요. 웹, 컴퓨터, 휴대폰에서 모두 쓰는 편집기를 목표로 새로 만들고 있어요.",
-   "oneliner": "",
-   "uses": [
-    "짧은 영상 간단 편집하기",
-    "웹·컴퓨터·휴대폰에서 작업",
-    "무료 편집기 대안 찾을 때",
-    "오픈소스 편집기 써보고 싶을 때"
-   ],
-   "install": [
-    "irm https://moonrepo.dev/install/proto.ps1 | iex"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/OpenCut-app/OpenCut 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": "https://youtube.com/shorts/kUmJHkjvAL8",
-   "hashtags": [
-    "OpenCut",
-    "오픈소스",
-    "영상편집",
-    "캡컷대안",
-    "깃허브",
-    "무료프로그램",
-    "비디오에디터"
-   ],
-   "categories": [
-    "영상·음성",
-    "개발 도구"
-   ],
-   "tweet_body": "",
-   "added_at": 1793327735
   },
   {
    "slug": "modelscope/DiffSynth-Studio",
