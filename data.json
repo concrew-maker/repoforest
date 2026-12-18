@@ -1,5 +1,5 @@
 {
- "updated_at": 1797555880,
+ "updated_at": 1797559448,
  "count": 228,
  "cards": [
   {
@@ -3030,7 +3030,7 @@
    "owner": "sindresorhus",
    "github": "https://github.com/sindresorhus/awesome",
    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-   "stars": 550667,
+   "stars": 554333,
    "language": "",
    "topics": [
     "awesome",
