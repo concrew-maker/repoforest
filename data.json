@@ -1,7 +1,145 @@
 {
- "updated_at": 1797566724,
- "count": 238,
+ "updated_at": 1797642266,
+ "count": 241,
  "cards": [
+  {
+   "slug": "clawdsolana/OpenClawd",
+   "name": "OpenClawd",
+   "owner": "clawdsolana",
+   "github": "https://github.com/clawdsolana/OpenClawd",
+   "description": "OpenClawd is a Solana-native financial AI agent stack.",
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": [],
+   "tweet_url": "https://x.com/BBBang9900/status/2125076948472967329",
+   "tweet_title": "채용·이력서 볼 때 AI한테 시키는 사람들 이거 보셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/clawdsolana__openclawd.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "채용 반복작업 AI한방정리",
+   "summary": "채용할 때 매번 반복하는 공고 분석, 이력서 심사, 점수 매기기 같은 일을 AI에게 시키기 쉽게 정리한 자료예요. SKILL.md를 AI에 붙여넣으면 채용 업무를 어떻게 맡길지 한 번에 알려줘요.",
+   "oneliner": "",
+   "uses": [
+    "공고 분석 기준 바로 만들기",
+    "이력서 점수표로 빠르게 비교",
+    "후보자 추리고 단계별 관리",
+    "내 이력서 공고에 맞게 다듬기"
+   ],
+   "install": [
+    "git clone https://github.com/clawdsolana/OpenClawd"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/clawdsolana/OpenClawd 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "기타"
+   ],
+   "tweet_body": "채용·이력서 볼 때 AI한테 시키는 사람들 이거 보셈\n\n이력서 수십 장 쌓아놓고 한 장씩 읽고 점수 매기는 사람들,\n그거 손으로 다 할 필요 없음\n\nAI한테 SKILL.md만 붙여넣으면 공고 분석하는 법부터 이력서 심사하는 법까지 통째로 알려주는 거임\n\n공고 분석·후보자 찾기·이력서 점수 매기기·파이프라인 관리까지, 채용할 때마다 반복하는 작업을 AI가 대신 해줌\n\n어떤 AI든 붙여넣기만 하면 되니까 포지션 열 때마다 처음부터 설명할 필요도 없음\n\n이 4개만 붙여두면 채용 작업은 바로 시킬 수 있음\n\n1. AI Recruiter\n공고 분석·후보자 찾기·이력서 심사·채용 파이프라인 관리까지 채용 전 과정을 해줌 채용 한 사이클을 처음부터 끝까지 돌려야 할 때 씀 공고 읽고 후보자 추리고 단계 관리하던 작업을 대신 해주니까 채용 속도가 붙음\n\n2. AI Recruiting Engine\n채용 전 과정에 구조화된 프레임워크·점수표·파이프라인 자동화까지 넣어줌 심사 기준이 사람마다 달라서 결과가 흔들릴 때 틀부터 잡을 때 씀 점수표 만들고 단계 정리하던 작업을 대신 해주니까 평가가 일정해짐\n\n3. CV Scorer\n이력서를 공고 기준으로 100점 만점 루브릭으로 근거까지 붙여서 점수 매기고 비교해줌 지원자가 몰려서 누가 공고에 맞는지 빠르게 가려야 할 때 씀 이력서 읽고 줄 세우던 작업을 대신 해주니까 서류 심사 시간이 줄어듦\n\n4. Resume Helper\n이력서를 공고에 맞게 다듬고 근거 없는 과장을 잡아내서 합격에 가까운 이력서로 만들어줌 내 이력서를 지원할 공고에 맞춰 고쳐야 할 때 씀 문장 다듬고 과장 걷어내던 작업을 대신 해주니까 이력서 완성도가 올라감\n\n공고 분석부터 이력서 심사까지 채용 한 번에 챙기셈\n링크 다 남겨뒀으니 저장해두고 써먹으셈",
+   "added_at": 1797640390
+  },
+  {
+   "slug": "modbender/skill-library-mcp",
+   "name": "skill-library-mcp",
+   "owner": "modbender",
+   "github": "https://github.com/modbender/skill-library-mcp",
+   "description": "An MCP server that provides on-demand skill loading for AI coding assistants.",
+   "stars": 22,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/BBBang9900/status/2125076948472967329",
+   "tweet_title": "채용·이력서 볼 때 AI한테 시키는 사람들 이거 보셈",
+   "tweet_author": "@BBBang9900",
+   "thumb": "img/modbender__skill-library-mcp.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "이력서 심사 4종세트 AI",
+   "summary": "채용할 때 반복되는 일을 AI에게 바로 시킬 수 있게 만든 스킬 모음이에요. 공고 분석부터 이력서 점수 매기기, 후보자 정리, 파이프라인 관리까지 붙여넣기만 하면 쓸 수 있어요.",
+   "oneliner": "",
+   "uses": [
+    "공고 읽고 채용 기준 정리",
+    "이력서 점수 매기고 비교",
+    "후보자 추리고 단계 관리",
+    "내 이력서를 공고에 맞게 수정"
+   ],
+   "install": [
+    "git clone https://github.com/modbender/skill-library-mcp"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/modbender/skill-library-mcp 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "자동화",
+    "기타"
+   ],
+   "tweet_body": "채용·이력서 볼 때 AI한테 시키는 사람들 이거 보셈\n\n이력서 수십 장 쌓아놓고 한 장씩 읽고 점수 매기는 사람들,\n그거 손으로 다 할 필요 없음\n\nAI한테 SKILL.md만 붙여넣으면 공고 분석하는 법부터 이력서 심사하는 법까지 통째로 알려주는 거임\n\n공고 분석·후보자 찾기·이력서 점수 매기기·파이프라인 관리까지, 채용할 때마다 반복하는 작업을 AI가 대신 해줌\n\n어떤 AI든 붙여넣기만 하면 되니까 포지션 열 때마다 처음부터 설명할 필요도 없음\n\n이 4개만 붙여두면 채용 작업은 바로 시킬 수 있음\n\n1. AI Recruiter\n공고 분석·후보자 찾기·이력서 심사·채용 파이프라인 관리까지 채용 전 과정을 해줌 채용 한 사이클을 처음부터 끝까지 돌려야 할 때 씀 공고 읽고 후보자 추리고 단계 관리하던 작업을 대신 해주니까 채용 속도가 붙음\n\n2. AI Recruiting Engine\n채용 전 과정에 구조화된 프레임워크·점수표·파이프라인 자동화까지 넣어줌 심사 기준이 사람마다 달라서 결과가 흔들릴 때 틀부터 잡을 때 씀 점수표 만들고 단계 정리하던 작업을 대신 해주니까 평가가 일정해짐\n\n3. CV Scorer\n이력서를 공고 기준으로 100점 만점 루브릭으로 근거까지 붙여서 점수 매기고 비교해줌 지원자가 몰려서 누가 공고에 맞는지 빠르게 가려야 할 때 씀 이력서 읽고 줄 세우던 작업을 대신 해주니까 서류 심사 시간이 줄어듦\n\n4. Resume Helper\n이력서를 공고에 맞게 다듬고 근거 없는 과장을 잡아내서 합격에 가까운 이력서로 만들어줌 내 이력서를 지원할 공고에 맞춰 고쳐야 할 때 씀 문장 다듬고 과장 걷어내던 작업을 대신 해주니까 이력서 완성도가 올라감\n\n공고 분석부터 이력서 심사까지 채용 한 번에 챙기셈\n링크 다 남겨뒀으니 저장해두고 써먹으셈",
+   "added_at": 1797640390
+  },
+  {
+   "slug": "career-ops-hq/career-ops",
+   "name": "career-ops",
+   "owner": "career-ops-hq",
+   "github": "https://github.com/career-ops-hq/career-ops",
+   "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+   "stars": 89380,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "ai-job-search",
+    "ats",
+    "career-ops",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-plugin"
+   ],
+   "tweet_url": "https://x.com/unjeon_auto/status/2133415504794857699",
+   "tweet_title": "채용 공고 붙여 넣으면 지원할 가치가 있는지 AI가 판정해 주는 도구임",
+   "tweet_author": "@unjeon_auto",
+   "thumb": "img/career-ops-hq__career-ops.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "740개 평가한 이직 AI",
+   "summary": "채용 공고를 붙여 넣으면 아직 모집 중인지, 나한테 맞는지 AI가 알려주는 무료 오픈소스예요. 공고에 맞춰 이력서와 답변 초안도 만들어 주지만, 최종 제출은 제가 직접 눌러서 진행해요.",
+   "oneliner": "",
+   "uses": [
+    "지원할 공고 가치 빠르게 판정",
+    "내 이력서에 맞는 공고 찾기",
+    "공고 맞춤 이력서 초안 만들기",
+    "자소서·답변 초안 준비하기"
+   ],
+   "install": [
+    "npx @santifer/career-ops init",
+    "git clone https://github.com/career-ops-hq/career-ops.git",
+    "npx playwright install chromium"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/career-ops-hq/career-ops 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/RmQfSAbtLYM",
+   "hashtags": [
+    "이직준비",
+    "클로드코드",
+    "이력서",
+    "AI취업",
+    "채용공고",
+    "AI활용"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "공부·글쓰기"
+   ],
+   "tweet_body": "채용 공고 붙여 넣으면 지원할 가치가 있는지 AI가 판정해 주는 도구임\n\n커리어옵스는 공고를 넣으면 아직 열려 있는지, 나한테 맞는지 내 컴퓨터에서 알려 주는 오픈소스임\n이력서를 공고에 맞게 고치고 답변 초안까지 써 주고 제출 버튼은 내가 누르는 방식임\n만든 사람은 공고 740개를 평가해서 68곳에 지원하고 면접 12번에 합격 1번이었다고 README에 적어 둠\n한국어 README도 있음\n\n별 8만 8천 개, MIT 라이선스 무료임\n\n이직 준비하는 사람한테 알려 줄 만함",
+   "added_at": 1797639743
+  },
   {
    "slug": "OpenCut-app/OpenCut",
    "name": "OpenCut",
