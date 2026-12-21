@@ -1,5 +1,5 @@
 {
- "updated_at": 1797809217,
+ "updated_at": 1797818671,
  "count": 241,
  "cards": [
   {
@@ -2266,7 +2266,7 @@
    "owner": "msitarzewski",
    "github": "https://github.com/msitarzewski/agency-agents",
    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-   "stars": 175085,
+   "stars": 177079,
    "language": "Shell",
    "topics": [],
    "tweet_url": "https://x.com/MuratGPT/status/2129516606334066786",
@@ -2314,7 +2314,7 @@
    "owner": "wshobson",
    "github": "https://github.com/wshobson/agents",
    "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-   "stars": 43556,
+   "stars": 43990,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -2363,7 +2363,7 @@
    "owner": "anthropics",
    "github": "https://github.com/anthropics/knowledge-work-plugins",
    "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-   "stars": 38031,
+   "stars": 38495,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/MuratGPT/status/2129516606334066786",
@@ -2403,7 +2403,7 @@
    "owner": "anthropics",
    "github": "https://github.com/anthropics/claude-quickstarts",
    "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-   "stars": 22519,
+   "stars": 22802,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/MuratGPT/status/2129516606334066786",
@@ -2686,7 +2686,7 @@
    "owner": "jub0t",
    "github": "https://github.com/jub0t/Concat",
    "description": "The open-source CapCut alternative.",
-   "stars": 27191,
+   "stars": 28745,
    "language": "Rust",
    "topics": [
     "ffmpeg",
@@ -2744,7 +2744,7 @@
    "owner": "Hao0321",
    "github": "https://github.com/Hao0321/Editkin",
    "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
-   "stars": 1389,
+   "stars": 1470,
    "language": "TypeScript",
    "topics": [
     "ai-video-editing",
@@ -2799,7 +2799,7 @@
    "owner": "clipy-recorder",
    "github": "https://github.com/clipy-recorder/clipy",
    "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-   "stars": 2683,
+   "stars": 4361,
    "language": "Rust",
    "topics": [
     "agent-readable",
@@ -2858,7 +2858,7 @@
    "owner": "pi-hole",
    "github": "https://github.com/pi-hole/pi-hole",
    "description": "A black hole for Internet advertisements",
-   "stars": 62727,
+   "stars": 62898,
    "language": "Shell",
    "topics": [
     "ad-blocker",
@@ -2916,7 +2916,7 @@
    "owner": "jellyfin",
    "github": "https://github.com/jellyfin/jellyfin",
    "description": "The Free Software Media System - Server Backend & API",
-   "stars": 60481,
+   "stars": 60736,
    "language": "C#",
    "topics": [
     "csharp",
@@ -2961,7 +2961,7 @@
    "owner": "TeamNewPipe",
    "github": "https://github.com/TeamNewPipe/NewPipe",
    "description": "A libre lightweight streaming front-end for Android.",
-   "stars": 41397,
+   "stars": 41526,
    "language": "Java",
    "topics": [
     "4k",
@@ -3010,7 +3010,7 @@
    "owner": "upscayl",
    "github": "https://github.com/upscayl/upscayl",
    "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
-   "stars": 54296,
+   "stars": 54646,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -3059,7 +3059,7 @@
    "owner": "Raphire",
    "github": "https://github.com/Raphire/Win11Debloat",
    "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
-   "stars": 65454,
+   "stars": 66346,
    "language": "PowerShell",
    "topics": [
     "automated",
@@ -3108,7 +3108,7 @@
    "owner": "navarisun1982",
    "github": "https://github.com/navarisun1982/comfyui-motion-previs-studio",
    "description": "Open-source 3D camera, character & motion previs studio replacing Higgsfield 3D-Jutsu for AI video.",
-   "stars": 79,
+   "stars": 82,
    "language": "TypeScript",
    "topics": [],
    "tweet_url": "https://x.com/doodi_dev/status/2129459573404868709",
@@ -3156,7 +3156,7 @@
    "owner": "datou202307-design",
    "github": "https://github.com/datou202307-design/trend-opportunity-radar",
    "description": "Open-source AI Agent Skill for evidence-backed social trend research, social listening, competitor-user research, content opportunities, and product-demand validation.",
-   "stars": 50,
+   "stars": 52,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -3215,7 +3215,7 @@
    "owner": "frankzch",
    "github": "https://github.com/frankzch/ai-news-brief",
    "description": "Open-source AI news aggregator & daily digest engine: pulls 370+ sources (RSS, Hacker News, Reddit, ~310 AI builders on X, YouTube transcripts, GitHub Trending), LLM-filters, scores, dedups (SimHash + pgvector) and writes EN/中文 summaries. Powers inbrief.info.",
-   "stars": 56,
+   "stars": 60,
    "language": "Python",
    "topics": [
     "ai",
@@ -3264,7 +3264,7 @@
    "owner": "alvintnw",
    "github": "https://github.com/alvintnw/news-intelligence-digest",
    "description": "workflow that fetches RSS/Atom feeds, removes duplicates, groups the same story across sources, scores it against your topics, and sends a daily Telegram digest with capped AI summaries. PostgreSQL storage, feed health alerts and Telegram commands.",
-   "stars": 12,
+   "stars": 14,
    "language": null,
    "topics": [
     "claude",
@@ -3313,7 +3313,7 @@
    "owner": "NikitaMurasovs",
    "github": "https://github.com/NikitaMurasovs/MediaRAG",
    "description": "Local-first news intelligence pipeline for RSS ingestion, article cleaning, chunking, embeddings, clustering, summarization, ranking, and briefing-style media research.",
-   "stars": 8,
+   "stars": 10,
    "language": "Python",
    "topics": [
     "clustering",
@@ -3362,7 +3362,7 @@
    "owner": "lucasgrow",
    "github": "https://github.com/lucasgrow/social-media-agent",
    "description": "Drive Instagram post production from Claude Code or Codex: brand-aware image and carousel generation, HTML text slides, captions, and a learning loop.",
-   "stars": 11,
+   "stars": 13,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -3411,7 +3411,7 @@
    "owner": "pipixia-labs",
    "github": "https://github.com/pipixia-labs/open-creative-agent",
    "description": "",
-   "stars": 289,
+   "stars": 273,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/Timojoy713/status/2129432958897402045",
@@ -3451,7 +3451,7 @@
    "owner": "lidge-ai",
    "github": "https://github.com/lidge-ai/ima2-gen",
    "description": "Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.",
-   "stars": 949,
+   "stars": 955,
    "language": "TypeScript",
    "topics": [
     "ai-agent",
@@ -3500,7 +3500,7 @@
    "owner": "fav-devs",
    "github": "https://github.com/fav-devs/stencil",
    "description": "Stencil — a local-first open-source visual editor for people and AI agents",
-   "stars": 9,
+   "stars": 10,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -3546,7 +3546,7 @@
    "owner": "inbharatai",
    "github": "https://github.com/inbharatai/SocialFlow",
    "description": "Open-source AI social-media workflow engine for planning, drafting, brand voice, image generation, and platform-aware content automation.",
-   "stars": 60,
+   "stars": 61,
    "language": "Python",
    "topics": [
     "ai-cmo",
@@ -3595,7 +3595,7 @@
    "owner": "lumizone",
    "github": "https://github.com/lumizone/postsider",
    "description": "Open-source social media scheduling for 30+ platforms, with a public API, SDK and MCP server.",
-   "stars": 38,
+   "stars": 41,
    "language": "TypeScript",
    "topics": [
     "content-calendar",
@@ -3644,7 +3644,7 @@
    "owner": "brudex",
    "github": "https://github.com/brudex/hype-engine",
    "description": "Self-hosted social publishing, scheduling, analytics, and visual automation for teams that want control.",
-   "stars": 5,
+   "stars": 7,
    "language": "JavaScript",
    "topics": [
     "agplv3",
@@ -3693,7 +3693,7 @@
    "owner": "every-app",
    "github": "https://github.com/every-app/open-seo",
    "description": "Open source alternative to Semrush and Ahrefs",
-   "stars": 30555,
+   "stars": 31071,
    "language": "TypeScript",
    "topics": [
     "backlink-analysis",
@@ -3751,7 +3751,7 @@
    "owner": "andrewyng",
    "github": "https://github.com/andrewyng/openworker",
    "description": "",
-   "stars": 23469,
+   "stars": 24044,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/shenghouxuyao/status/2129291213597786126",
