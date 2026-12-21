@@ -1,5 +1,5 @@
 {
- "updated_at": 1797818671,
+ "updated_at": 1797843850,
  "count": 241,
  "cards": [
   {
@@ -933,7 +933,7 @@
    "owner": "zhenbai123",
    "github": "https://github.com/zhenbai123/GPT-code-video-skills",
    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-   "stars": 520,
+   "stars": 1246,
    "language": "Python",
    "topics": [],
    "tweet_url": "https://x.com/guochen622/status/2131927585131204769",
