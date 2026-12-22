@@ -1,7 +1,502 @@
 {
- "updated_at": 1797901595,
- "count": 242,
+ "updated_at": 1797915875,
+ "count": 247,
  "cards": [
+  {
+   "slug": "Leonxlnx/taste-skill",
+   "name": "taste-skill",
+   "owner": "Leonxlnx",
+   "github": "https://github.com/Leonxlnx/taste-skill",
+   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "stars": 132078,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anti-slop",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-system",
+    "frontend"
+   ],
+   "tweet_url": "https://x.com/dopamine_crypto/status/2115360423465857349",
+   "tweet_title": "별 10.2만 개 받은 'AI 티 안 나는 페이지' 스킬",
+   "tweet_author": "@dopamine_crypto",
+   "thumb": "img/leonxlnx__taste-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "별 10.2만 AI티 제거 스킬",
+   "summary": "코딩 AI가 만들면 자주 나오는 뻔한 웹페이지 느낌을 줄여주는 스킬이에요. 코딩 에이전트에 취향을 붙여서 분위기, 참고 이미지, 브라우저 확인까지 챙기게 해줘요.",
+   "oneliner": "",
+   "uses": [
+    "상품 소개 랜딩페이지 만들기",
+    "이직용 포트폴리오 사이트 제작",
+    "회사 이벤트 페이지 시안 뽑기",
+    "클로드 코드 디자인 보정"
+   ],
+   "install": [
+    "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+    "/plugin marketplace add Leonxlnx/taste-skill",
+    "/plugin install taste-skill@taste-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Leonxlnx/taste-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/CMEp9_5yTc4",
+   "hashtags": [
+    "오픈소스",
+    "깃허브",
+    "웹디자인",
+    "코딩AI",
+    "ClaudeCode",
+    "Codex",
+    "프론트엔드",
+    "랜딩페이지",
+    "UI디자인"
+   ],
+   "categories": [
+    "AI 에이전트",
+    "디자인·웹"
+   ],
+   "tweet_body": "별 10.2만 개 받은 'AI 티 안 나는 페이지' 스킬\n\n코딩 AI한테 웹페이지 만들어달라고 하면\n어디서 본 듯한 그 템플릿 느낌 나오잖아\n\n이 스킬은 그 뻔한 AI 페이지를 안 나오게 하려고 만든 거임\n소개 문구가 코딩 에이전트한테 '취향'을 붙여준다는 거\n\n이름은 taste-skill\nLeonxlnx라는 개발자 저장소고\n올해 2월에 올라왔는데 별이 10.2만 개 ㄷㄷ\n\n뭘 붙여주냐면 크게 세 가지\n\n1. 아트 디렉션\n그냥 대충 예쁘게가 아니라\n전체 분위기랑 방향부터 잡고 들어가게 하는 쪽\n\n2. 레퍼런스 이미지\n참고할 이미지를 기준으로 삼아서 만들게 함\n말로 \"좀 고급지게\" 하는 것보다 훨씬 덜 헤맬듯\n\n3. 브라우저 체크\n만들고 끝이 아니라\n실제 브라우저에서 어떻게 보이는지 확인하는 단계까지\n\n돌리는 곳은 클로드 코드 같은 코딩 에이전트\n설치 방법은 저장소 README에 있으니까 거기 순서대로 보는 게 제일 정확함\n\n어디에 써먹냐면\n부업으로 파는 상품 소개 랜딩페이지\n이직용 포트폴리오 사이트\n회사 이벤트 페이지 시안 같은 거\n\n이런 건 디자이너 따로 쓰기엔 애매하고\nAI로 뽑자니 티가 너무 나서 쓰기 민망했던 영역이라\n딱 그 중간을 노린 느낌임\n\n개인적으로 별이 이렇게 몰린 건\n기능이 대단해서라기보다\n다들 AI로 만든 거 티 나는 게 싫었던 거라고 봄\n\n이제 AI가 만든 건지 사람이 만든 건지 진짜 구분 안 될 것 같아서 그게 좀 무섭긴 함",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "name": "ui-ux-pro-max-skill",
+   "owner": "nextlevelbuilder",
+   "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "stars": 164557,
+   "language": "Python",
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai"
+   ],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/nextlevelbuilder__ui-ux-pro-max-skill.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "AI 템플릿맛 지우는 스킬",
+   "summary": "클로드 코드가 만든 화면이 다 비슷비슷한 느낌일 때 디자인 감각을 더해주는 스킬이에요. 글자 배치, 색 조합, 구성 규칙 같은 UI·UX 기준을 AI에 같이 넣어 더 그럴듯한 웹 화면을 만들게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "웹 화면의 촌스러운 템플릿감 줄이기",
+    "글자·색·컴포넌트 기준 잡아주기",
+    "여러 플랫폼용 UI·UX 방향 정리",
+    "코딩 AI에 디자인 감각 함께 주기"
+   ],
+   "install": [
+    "git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [
+    "클로드코드",
+    "UIUX",
+    "홈페이지디자인",
+    "웹디자인",
+    "AI스킬",
+    "코덱스",
+    "랜딩페이지",
+    "디자인시스템",
+    "오픈소스"
+   ],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "VoltAgent/awesome-design-md",
+   "name": "awesome-design-md",
+   "owner": "VoltAgent",
+   "github": "https://github.com/VoltAgent/awesome-design-md",
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "stars": 141507,
+   "language": null,
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design"
+   ],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/voltagent__awesome-design-md.png",
+   "thumb_src": "github",
+   "ko_title": "AI 웹 템플릿맛 지우는 디자인 치트키",
+   "summary": "AI가 만든 웹페이지가 다 비슷비슷해 보일 때 넣어 쓰는 디자인 규칙 모음이에요. 유명 브랜드의 DESIGN.md를 프로젝트에 넣으면, 코딩 AI가 그 분위기에 맞는 화면을 더 잘 만들게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "랜딩페이지 톤앤매너 맞출 때",
+    "AI가 만든 밋밋한 UI 다듬을 때",
+    "브랜드 느낌 살려 화면 만들 때",
+    "디자인 규칙을 AI에 바로 먹일 때"
+   ],
+   "install": [
+    "git clone https://github.com/VoltAgent/awesome-design-md"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/VoltAgent/awesome-design-md 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "개발 도구"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "pbakaus/impeccable",
+   "name": "impeccable",
+   "owner": "pbakaus",
+   "github": "https://github.com/pbakaus/impeccable",
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "stars": 127355,
+   "language": "Rust",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/pbakaus__impeccable.png",
+   "thumb_src": "github",
+   "ko_title": "AI 템플릿 냄새 잡는 디자인 스킬",
+   "summary": "코딩 AI가 만든 웹페이지가 다 비슷비슷해 보일 때 쓰는 디자인 스킬이에요. 간격, 강조, 화면 흐름 같은 디자인 말을 AI에게 알려줘서 더 자연스럽고 덜 촌스럽게 다듬게 해줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 만든 웹 화면 촌스러움 점검",
+    "간격·위계·강조 표현 더 정확히 지시",
+    "출시 전 디자인 어색한 부분 찾기",
+    "랜딩페이지를 덜 템플릿처럼 개선"
+   ],
+   "install": [
+    "git clone https://github.com/pbakaus/impeccable"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/pbakaus/impeccable 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "Nutlope/hallmark",
+   "name": "hallmark",
+   "owner": "Nutlope",
+   "github": "https://github.com/Nutlope/hallmark",
+   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "stars": 70845,
+   "language": "CSS",
+   "topics": [],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/nutlope__hallmark.png",
+   "thumb_src": "github",
+   "ko_title": "AI 티 나는 웹디자인 끝내요",
+   "summary": "클로드 코드나 커서 같은 AI 코딩 도구가 만든 웹페이지에서 뻔한 템플릿 느낌을 줄여주는 디자인 스킬이에요. 간격, 구성, 화면 분위기를 더 자연스럽고 덜 기계적으로 잡게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 만든 랜딩페이지 촌티 줄일 때",
+    "웹 화면 간격과 구성 다듬을 때",
+    "클로드 코드 출력물 품질 높일 때",
+    "템플릿 같은 느낌 덜어낼 때"
+   ],
+   "install": [
+    "git clone https://github.com/Nutlope/hallmark"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Nutlope/hallmark 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "emilkowalski/skills",
+   "name": "skills",
+   "owner": "emilkowalski",
+   "github": "https://github.com/emilkowalski/skills",
+   "description": "Skills for Designers and Engineers.",
+   "stars": 66083,
+   "language": "Markdown",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-engineering"
+   ],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/emilkowalski__skills.png",
+   "thumb_src": "github",
+   "ko_title": "AI 템플릿맛 지우는 스킬 10선",
+   "summary": "클로드 코드가 만든 웹페이지에서 뻔한 템플릿 느낌을 줄여주는 오픈소스 스킬 모음이에요. 디자인 감각이 없어도 간격, 색, 구성, 움직임 같은 기준을 AI에 같이 넣어 더 보기 좋은 화면을 만들게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 만든 웹화면 촌스러움 줄이기",
+    "간격·색·구성 기준 함께 넣기",
+    "버튼·팝업·움직임 더 자연스럽게",
+    "PPT 대신 HTML 발표 페이지 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/emilkowalski/skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/emilkowalski/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "anthropics/skills",
+   "name": "skills",
+   "owner": "anthropics",
+   "github": "https://github.com/anthropics/skills",
+   "description": "Public repository for Agent Skills",
+   "stars": 210631,
+   "language": "Python",
+   "topics": [
+    "agent-skills"
+   ],
+   "tweet_url": "https://x.com/BenjaminUIX/status/2133982976350494766",
+   "tweet_title": "Claude skills every designer should install 👇",
+   "tweet_author": "@BenjaminUIX",
+   "thumb": "img/anthropics__skills.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/anthropics/skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/anthropics/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "tweet_body": "Claude skills every designer should install 👇\n\n1. · Self-review\n2. · Taste\n3. · UX\n4. · Landing\n5. · Polish\n6. · Official\n7. · Brands\n8. · Logos\n9. · Motion\n10. · Specs\n\n🔖 Save this before your next build.",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "kaankiziltug/logo-design-skill",
+   "name": "logo-design-skill",
+   "owner": "kaankiziltug",
+   "github": "https://github.com/kaankiziltug/logo-design-skill",
+   "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+   "stars": 9803,
+   "language": "HTML",
+   "topics": [
+    "agent-skills",
+    "branding",
+    "claude",
+    "claude-skills",
+    "codex",
+    "gemini-cli",
+    "logo-design",
+    "svg"
+   ],
+   "tweet_url": "https://x.com/BenjaminUIX/status/2133982976350494766",
+   "tweet_title": "Claude skills every designer should install 👇",
+   "tweet_author": "@BenjaminUIX",
+   "thumb": "img/kaankiziltug__logo-design-skill.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/kaankiziltug/logo-design-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/kaankiziltug/logo-design-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "tweet_body": "Claude skills every designer should install 👇\n\n1. · Self-review\n2. · Taste\n3. · UX\n4. · Landing\n5. · Polish\n6. · Official\n7. · Brands\n8. · Logos\n9. · Motion\n10. · Specs\n\n🔖 Save this before your next build.",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "greensock/gsap-skills",
+   "name": "gsap-skills",
+   "owner": "greensock",
+   "github": "https://github.com/greensock/gsap-skills",
+   "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+   "stars": 20285,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/BenjaminUIX/status/2133982976350494766",
+   "tweet_title": "Claude skills every designer should install 👇",
+   "tweet_author": "@BenjaminUIX",
+   "thumb": "img/greensock__gsap-skills.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/greensock/gsap-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/greensock/gsap-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "tweet_body": "Claude skills every designer should install 👇\n\n1. · Self-review\n2. · Taste\n3. · UX\n4. · Landing\n5. · Polish\n6. · Official\n7. · Brands\n8. · Logos\n9. · Motion\n10. · Specs\n\n🔖 Save this before your next build.",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "enesozturk/dimensional-drawing",
+   "name": "dimensional-drawing",
+   "owner": "enesozturk",
+   "github": "https://github.com/enesozturk/dimensional-drawing",
+   "description": "Create Apple style dimensional drawings of UI components.",
+   "stars": 2488,
+   "language": "HTML",
+   "topics": [
+    "skills",
+    "ui"
+   ],
+   "tweet_url": "https://x.com/BenjaminUIX/status/2133982976350494766",
+   "tweet_title": "Claude skills every designer should install 👇",
+   "tweet_author": "@BenjaminUIX",
+   "thumb": "img/enesozturk__dimensional-drawing.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/enesozturk/dimensional-drawing"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/enesozturk/dimensional-drawing 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "클로드 스킬"
+   ],
+   "tweet_body": "Claude skills every designer should install 👇\n\n1. · Self-review\n2. · Taste\n3. · UX\n4. · Landing\n5. · Polish\n6. · Official\n7. · Brands\n8. · Logos\n9. · Motion\n10. · Specs\n\n🔖 Save this before your next build.",
+   "added_at": 1797915226
+  },
+  {
+   "slug": "google/GNM",
+   "name": "GNM",
+   "owner": "google",
+   "github": "https://github.com/google/GNM",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "stars": 7074,
+   "language": "Python",
+   "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "tweet_url": "https://x.com/berryxia/status/2134902024001249701",
+   "tweet_title": "兄弟们，Google直接丢出数字人开源项目啊！",
+   "tweet_author": "@berryxia",
+   "thumb": "img/google__gnm.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/google/GNM"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/GNM 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "기타"
+   ],
+   "tweet_body": "兄弟们，Google直接丢出数字人开源项目啊！\n\n登顶今日 GitHub Trending 榜一（连榜 2 天）、单日狂涨 1,240+ 星、总星标冲破 4.4K！\n\nGoogle 开源了一套可商用的 3D 数字人头部引擎：GNM。\n\n核心关键点就一个：丢进去一张普通照片或一段单目视频，直接重建出高精度 3D 头部网格，不光皮肤表情和头姿可独立调控，连眼球、牙齿和舌头这些内部结构都能单独驱动。\n\n刚补齐的单目重建套件 GNM Prediction 把整条链路打通了，包含 729 点密集面部追踪、单图前向网格回归、多阶段 JAX 拟合，还能直接输出 68 个 OpenXR 实时表情混合形状，拿去接数字人和 XR 角色基本开箱可用。\n\nGitHub：\n\n底层形状模型原生兼容 NumPy、JAX、PyTorch 和 TensorFlow 四大框架，代码和模型资产全按 Apache 2.0 协议开放。\n\n我觉得最狠的一点还是商用彻底放开，以前做数字人最头疼的头部基础资产授权门槛，这次等于被 Google 直接掀了。\n\n支持 Linux、macOS 和 Windows，需 Python 3.12 及以上环境，克隆后一行 pip install -e \".[all]\" 即可装齐，渲染支持 CPU 和 CUDA GPU。\n做 3D 视觉、数字人或 XR 交互的朋友值得上手看看。",
+   "added_at": 1797914558
+  },
   {
    "slug": "lonely-dance-lab/viral-topic-distill",
    "name": "viral-topic-distill",
@@ -1509,52 +2004,6 @@
    ],
    "tweet_body": "Blenderの953MBに対して、1.8MB。\n\nAIに3Dモデルを作らせる前提で、Rustで作り直された「Forma」というオープンソースが出てます。公開から3日でGitHubのスターが7,700を超えたそうです。\n\n数字がすごくて、書き出しは約85倍速、メモリは223MB→6.1MB。AIが消費するトークンも約71%減って、モデリングの成功率は79.1%→95.5%に上がったとか。GPUも要らないそうです。\n\n人間が触る前提の重い道具が、AIが使う前提だとここまで軽くなる。ゲーム制作の道具も、数年後には「AIが使う版」が別に生まれてるのかもしれません。\n\nGitHubはこちら\n\nMCPやSkillに対応していて、CodexやClaude Codeからも使える設計だそうです。",
    "added_at": 1796698903
-  },
-  {
-   "slug": "pbakaus/impeccable",
-   "name": "impeccable",
-   "owner": "pbakaus",
-   "github": "https://github.com/pbakaus/impeccable",
-   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 127355,
-   "language": "Rust",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "anti-slop",
-    "design",
-    "slop"
-   ],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/pbakaus__impeccable.png",
-   "thumb_src": "github",
-   "ko_title": "AI 템플릿 냄새 잡는 디자인 스킬",
-   "summary": "코딩 AI가 만든 웹페이지가 다 비슷비슷해 보일 때 쓰는 디자인 스킬이에요. 간격, 강조, 화면 흐름 같은 디자인 말을 AI에게 알려줘서 더 자연스럽고 덜 촌스럽게 다듬게 해줘요.",
-   "oneliner": "",
-   "uses": [
-    "AI가 만든 웹 화면 촌스러움 점검",
-    "간격·위계·강조 표현 더 정확히 지시",
-    "출시 전 디자인 어색한 부분 찾기",
-    "랜딩페이지를 덜 템플릿처럼 개선"
-   ],
-   "install": [
-    "git clone https://github.com/pbakaus/impeccable"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/pbakaus/impeccable 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
-   "added_at": 1796698850
   },
   {
    "slug": "zenstory-ai/drama-skills",
@@ -3934,65 +4383,6 @@
    "added_at": 1796339913
   },
   {
-   "slug": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "name": "ui-ux-pro-max-skill",
-   "owner": "nextlevelbuilder",
-   "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "stars": 164557,
-   "language": "Python",
-   "topics": [
-    "ai-skills",
-    "antigravity",
-    "claude",
-    "claude-code",
-    "codex",
-    "command-line",
-    "copilot",
-    "cursor-ai"
-   ],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/nextlevelbuilder__ui-ux-pro-max-skill.jpg",
-   "thumb_src": "tweet",
-   "ko_title": "AI 템플릿맛 지우는 스킬",
-   "summary": "클로드 코드가 만든 화면이 다 비슷비슷한 느낌일 때 디자인 감각을 더해주는 스킬이에요. 글자 배치, 색 조합, 구성 규칙 같은 UI·UX 기준을 AI에 같이 넣어 더 그럴듯한 웹 화면을 만들게 도와줘요.",
-   "oneliner": "",
-   "uses": [
-    "웹 화면의 촌스러운 템플릿감 줄이기",
-    "글자·색·컴포넌트 기준 잡아주기",
-    "여러 플랫폼용 UI·UX 방향 정리",
-    "코딩 AI에 디자인 감각 함께 주기"
-   ],
-   "install": [
-    "git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [
-    "클로드코드",
-    "UIUX",
-    "홈페이지디자인",
-    "웹디자인",
-    "AI스킬",
-    "코덱스",
-    "랜딩페이지",
-    "디자인시스템",
-    "오픈소스"
-   ],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
-   "added_at": 1796339912
-  },
-  {
    "slug": "phone-harness/phone-harness",
    "name": "phone-harness",
    "owner": "phone-harness",
@@ -5472,67 +5862,6 @@
    "added_at": 1796254606
   },
   {
-   "slug": "Leonxlnx/taste-skill",
-   "name": "taste-skill",
-   "owner": "Leonxlnx",
-   "github": "https://github.com/Leonxlnx/taste-skill",
-   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-   "stars": 132078,
-   "language": "JavaScript",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "anti-slop",
-    "claude-code",
-    "codex",
-    "cursor",
-    "design-system",
-    "frontend"
-   ],
-   "tweet_url": "https://x.com/dopamine_crypto/status/2115360423465857349",
-   "tweet_title": "별 10.2만 개 받은 'AI 티 안 나는 페이지' 스킬",
-   "tweet_author": "@dopamine_crypto",
-   "thumb": "img/leonxlnx__taste-skill.jpg",
-   "thumb_src": "tweet",
-   "ko_title": "별 10.2만 AI티 제거 스킬",
-   "summary": "코딩 AI가 만들면 자주 나오는 뻔한 웹페이지 느낌을 줄여주는 스킬이에요. 코딩 에이전트에 취향을 붙여서 분위기, 참고 이미지, 브라우저 확인까지 챙기게 해줘요.",
-   "oneliner": "",
-   "uses": [
-    "상품 소개 랜딩페이지 만들기",
-    "이직용 포트폴리오 사이트 제작",
-    "회사 이벤트 페이지 시안 뽑기",
-    "클로드 코드 디자인 보정"
-   ],
-   "install": [
-    "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
-    "/plugin marketplace add Leonxlnx/taste-skill",
-    "/plugin install taste-skill@taste-skill"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/Leonxlnx/taste-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": "https://youtube.com/shorts/CMEp9_5yTc4",
-   "hashtags": [
-    "오픈소스",
-    "깃허브",
-    "웹디자인",
-    "코딩AI",
-    "ClaudeCode",
-    "Codex",
-    "프론트엔드",
-    "랜딩페이지",
-    "UI디자인"
-   ],
-   "categories": [
-    "AI 에이전트",
-    "디자인·웹"
-   ],
-   "tweet_body": "별 10.2만 개 받은 'AI 티 안 나는 페이지' 스킬\n\n코딩 AI한테 웹페이지 만들어달라고 하면\n어디서 본 듯한 그 템플릿 느낌 나오잖아\n\n이 스킬은 그 뻔한 AI 페이지를 안 나오게 하려고 만든 거임\n소개 문구가 코딩 에이전트한테 '취향'을 붙여준다는 거\n\n이름은 taste-skill\nLeonxlnx라는 개발자 저장소고\n올해 2월에 올라왔는데 별이 10.2만 개 ㄷㄷ\n\n뭘 붙여주냐면 크게 세 가지\n\n1. 아트 디렉션\n그냥 대충 예쁘게가 아니라\n전체 분위기랑 방향부터 잡고 들어가게 하는 쪽\n\n2. 레퍼런스 이미지\n참고할 이미지를 기준으로 삼아서 만들게 함\n말로 \"좀 고급지게\" 하는 것보다 훨씬 덜 헤맬듯\n\n3. 브라우저 체크\n만들고 끝이 아니라\n실제 브라우저에서 어떻게 보이는지 확인하는 단계까지\n\n돌리는 곳은 클로드 코드 같은 코딩 에이전트\n설치 방법은 저장소 README에 있으니까 거기 순서대로 보는 게 제일 정확함\n\n어디에 써먹냐면\n부업으로 파는 상품 소개 랜딩페이지\n이직용 포트폴리오 사이트\n회사 이벤트 페이지 시안 같은 거\n\n이런 건 디자이너 따로 쓰기엔 애매하고\nAI로 뽑자니 티가 너무 나서 쓰기 민망했던 영역이라\n딱 그 중간을 노린 느낌임\n\n개인적으로 별이 이렇게 몰린 건\n기능이 대단해서라기보다\n다들 AI로 만든 거 티 나는 게 싫었던 거라고 봄\n\n이제 AI가 만든 건지 사람이 만든 건지 진짜 구분 안 될 것 같아서 그게 좀 무섭긴 함",
-   "added_at": 1796254603
-  },
-  {
    "slug": "JCodesMore/ai-website-cloner-template",
    "name": "ai-website-cloner-template",
    "owner": "JCodesMore",
@@ -5592,55 +5921,6 @@
    "added_at": 1796254603
   },
   {
-   "slug": "VoltAgent/awesome-design-md",
-   "name": "awesome-design-md",
-   "owner": "VoltAgent",
-   "github": "https://github.com/VoltAgent/awesome-design-md",
-   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 141507,
-   "language": null,
-   "topics": [
-    "awesome-list",
-    "design-md",
-    "design-system",
-    "design-tokens",
-    "figma",
-    "landing-page",
-    "vibe-coding",
-    "vibe-design"
-   ],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/voltagent__awesome-design-md.png",
-   "thumb_src": "github",
-   "ko_title": "AI 웹 템플릿맛 지우는 디자인 치트키",
-   "summary": "AI가 만든 웹페이지가 다 비슷비슷해 보일 때 넣어 쓰는 디자인 규칙 모음이에요. 유명 브랜드의 DESIGN.md를 프로젝트에 넣으면, 코딩 AI가 그 분위기에 맞는 화면을 더 잘 만들게 도와줘요.",
-   "oneliner": "",
-   "uses": [
-    "랜딩페이지 톤앤매너 맞출 때",
-    "AI가 만든 밋밋한 UI 다듬을 때",
-    "브랜드 느낌 살려 화면 만들 때",
-    "디자인 규칙을 AI에 바로 먹일 때"
-   ],
-   "install": [
-    "git clone https://github.com/VoltAgent/awesome-design-md"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/VoltAgent/awesome-design-md 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "디자인·웹",
-    "개발 도구"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
-   "added_at": 1796254603
-  },
-  {
    "slug": "tt-a1i/archify",
    "name": "archify",
    "owner": "tt-a1i",
@@ -5685,93 +5965,6 @@
    "categories": [
     "AI 에이전트",
     "개발 도구"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
-   "added_at": 1796254603
-  },
-  {
-   "slug": "Nutlope/hallmark",
-   "name": "hallmark",
-   "owner": "Nutlope",
-   "github": "https://github.com/Nutlope/hallmark",
-   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-   "stars": 70845,
-   "language": "CSS",
-   "topics": [],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/nutlope__hallmark.png",
-   "thumb_src": "github",
-   "ko_title": "AI 티 나는 웹디자인 끝내요",
-   "summary": "클로드 코드나 커서 같은 AI 코딩 도구가 만든 웹페이지에서 뻔한 템플릿 느낌을 줄여주는 디자인 스킬이에요. 간격, 구성, 화면 분위기를 더 자연스럽고 덜 기계적으로 잡게 도와줘요.",
-   "oneliner": "",
-   "uses": [
-    "AI가 만든 랜딩페이지 촌티 줄일 때",
-    "웹 화면 간격과 구성 다듬을 때",
-    "클로드 코드 출력물 품질 높일 때",
-    "템플릿 같은 느낌 덜어낼 때"
-   ],
-   "install": [
-    "git clone https://github.com/Nutlope/hallmark"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/Nutlope/hallmark 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
-   "added_at": 1796254603
-  },
-  {
-   "slug": "emilkowalski/skills",
-   "name": "skills",
-   "owner": "emilkowalski",
-   "github": "https://github.com/emilkowalski/skills",
-   "description": "Skills for Designers and Engineers.",
-   "stars": 66083,
-   "language": "Markdown",
-   "topics": [
-    "agent-skills",
-    "animation",
-    "claude-code",
-    "codex",
-    "cursor",
-    "design-engineering"
-   ],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/emilkowalski__skills.png",
-   "thumb_src": "github",
-   "ko_title": "AI 템플릿맛 지우는 스킬 10선",
-   "summary": "클로드 코드가 만든 웹페이지에서 뻔한 템플릿 느낌을 줄여주는 오픈소스 스킬 모음이에요. 디자인 감각이 없어도 간격, 색, 구성, 움직임 같은 기준을 AI에 같이 넣어 더 보기 좋은 화면을 만들게 도와줘요.",
-   "oneliner": "",
-   "uses": [
-    "AI가 만든 웹화면 촌스러움 줄이기",
-    "간격·색·구성 기준 함께 넣기",
-    "버튼·팝업·움직임 더 자연스럽게",
-    "PPT 대신 HTML 발표 페이지 만들기"
-   ],
-   "install": [
-    "git clone https://github.com/emilkowalski/skills"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/emilkowalski/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
    ],
    "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
    "added_at": 1796254603
