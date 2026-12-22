@@ -1,7 +1,201 @@
 {
- "updated_at": 1797915875,
- "count": 247,
+ "updated_at": 1797919468,
+ "count": 250,
  "cards": [
+  {
+   "slug": "anvilreason/talking-head-script-skill",
+   "name": "talking-head-script-skill",
+   "owner": "anvilreason",
+   "github": "https://github.com/anvilreason/talking-head-script-skill",
+   "description": "AI 口播文案撰写标准化 Agent Skill：灵魂五问 + 3 秒强 Hook + 反夸张真实度校验 + 彻底去 AI 味顺读法 + 1/2/3 结构 + 中段私域 CTA + Word 交付规范",
+   "stars": 29,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/dbnnvvsh/status/2134982024989704685",
+   "tweet_title": "如果你是做口播视频的，你一定要装这个talking-head-script-skill",
+   "tweet_author": "@dbnnvvsh",
+   "thumb": "img/anvilreason__talking-head-script-skill.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/anvilreason/talking-head-script-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/anvilreason/talking-head-script-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "tweet_body": "如果你是做口播视频的，你一定要装这个talking-head-script-skill\n别再用通用 AI 直接写口播稿了——它铁定犯这6个毛病：开头没钩子、口径窄化、说明书腔、硬塞广告、结尾说教…\n提醒一句：它README结尾有加微信入群的导流，用skill本身没事，心里有数就行。\n灵魂五问 → 3-5秒钩子 → 双模式篇幅 → 去AI味 → Word直接进提词器。",
+   "added_at": 1797916460
+  },
+  {
+   "slug": "emilkowalski/skills",
+   "name": "skills",
+   "owner": "emilkowalski",
+   "github": "https://github.com/emilkowalski/skills",
+   "description": "Skills for Designers and Engineers.",
+   "stars": 66083,
+   "language": "Markdown",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-engineering"
+   ],
+   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
+   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
+   "tweet_author": "@double_burger_2",
+   "thumb": "img/emilkowalski__skills.png",
+   "thumb_src": "github",
+   "ko_title": "AI 템플릿맛 지우는 스킬 10선",
+   "summary": "클로드 코드가 만든 웹페이지에서 뻔한 템플릿 느낌을 줄여주는 오픈소스 스킬 모음이에요. 디자인 감각이 없어도 간격, 색, 구성, 움직임 같은 기준을 AI에 같이 넣어 더 보기 좋은 화면을 만들게 도와줘요.",
+   "oneliner": "",
+   "uses": [
+    "AI가 만든 웹화면 촌스러움 줄이기",
+    "간격·색·구성 기준 함께 넣기",
+    "버튼·팝업·움직임 더 자연스럽게",
+    "PPT 대신 HTML 발표 페이지 만들기"
+   ],
+   "install": [
+    "git clone https://github.com/emilkowalski/skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/emilkowalski/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
+   "added_at": 1797916435
+  },
+  {
+   "slug": "jakubkrehel/skills",
+   "name": "skills",
+   "owner": "jakubkrehel",
+   "github": "https://github.com/jakubkrehel/skills",
+   "description": "A collection of agent skills that help you build great interfaces.",
+   "stars": 14423,
+   "language": "Markdown",
+   "topics": [],
+   "tweet_url": "https://x.com/dhruvtwt_/status/2135068251780751520",
+   "tweet_title": "5 UI skills by actual design engineers every vibe coder should install.",
+   "tweet_author": "@dhruvtwt_",
+   "thumb": "img/jakubkrehel__skills.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/jakubkrehel/skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/jakubkrehel/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "tweet_body": "5 UI skills by actual design engineers every vibe coder should install.\n\n1.\n2.\n3.\n4.\n5.",
+   "added_at": 1797916435
+  },
+  {
+   "slug": "ibelick/ui-skills",
+   "name": "ui-skills",
+   "owner": "ibelick",
+   "github": "https://github.com/ibelick/ui-skills",
+   "description": "Skills for Design Engineers",
+   "stars": 12529,
+   "language": "TypeScript",
+   "topics": [
+    "skills",
+    "ui-skills"
+   ],
+   "tweet_url": "https://x.com/dhruvtwt_/status/2135068251780751520",
+   "tweet_title": "5 UI skills by actual design engineers every vibe coder should install.",
+   "tweet_author": "@dhruvtwt_",
+   "thumb": "img/ibelick__ui-skills.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/ibelick/ui-skills"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ibelick/ui-skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "디자인·웹"
+   ],
+   "tweet_body": "5 UI skills by actual design engineers every vibe coder should install.\n\n1.\n2.\n3.\n4.\n5.",
+   "added_at": 1797916435
+  },
+  {
+   "slug": "google/GNM",
+   "name": "GNM",
+   "owner": "google",
+   "github": "https://github.com/google/GNM",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "stars": 7074,
+   "language": "Python",
+   "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "tweet_url": "https://x.com/berryxia/status/2134902024001249701",
+   "tweet_title": "兄弟们，Google直接丢出数字人开源项目啊！",
+   "tweet_author": "@berryxia",
+   "thumb": "img/google__gnm.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/google/GNM"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/google/GNM 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "기타"
+   ],
+   "tweet_body": "兄弟们，Google直接丢出数字人开源项目啊！\n\n登顶今日 GitHub Trending 榜一（连榜 2 天）、单日狂涨 1,240+ 星、总星标冲破 4.4K！\n\nGoogle 开源了一套可商用的 3D 数字人头部引擎：GNM。\n\n核心关键点就一个：丢进去一张普通照片或一段单目视频，直接重建出高精度 3D 头部网格，不光皮肤表情和头姿可独立调控，连眼球、牙齿和舌头这些内部结构都能单独驱动。\n\n刚补齐的单目重建套件 GNM Prediction 把整条链路打通了，包含 729 点密集面部追踪、单图前向网格回归、多阶段 JAX 拟合，还能直接输出 68 个 OpenXR 实时表情混合形状，拿去接数字人和 XR 角色基本开箱可用。\n\nGitHub：\n\n底层形状模型原生兼容 NumPy、JAX、PyTorch 和 TensorFlow 四大框架，代码和模型资产全按 Apache 2.0 协议开放。\n\n我觉得最狠的一点还是商用彻底放开，以前做数字人最头疼的头部基础资产授权门槛，这次等于被 Google 直接掀了。\n\n支持 Linux、macOS 和 Windows，需 Python 3.12 及以上环境，克隆后一行 pip install -e \".[all]\" 即可装齐，渲染支持 CPU 和 CUDA GPU。\n做 3D 视觉、数字人或 XR 交互的朋友值得上手看看。",
+   "added_at": 1797916359
+  },
   {
    "slug": "Leonxlnx/taste-skill",
    "name": "taste-skill",
@@ -258,53 +452,6 @@
    "added_at": 1797915226
   },
   {
-   "slug": "emilkowalski/skills",
-   "name": "skills",
-   "owner": "emilkowalski",
-   "github": "https://github.com/emilkowalski/skills",
-   "description": "Skills for Designers and Engineers.",
-   "stars": 66083,
-   "language": "Markdown",
-   "topics": [
-    "agent-skills",
-    "animation",
-    "claude-code",
-    "codex",
-    "cursor",
-    "design-engineering"
-   ],
-   "tweet_url": "https://x.com/double_burger_2/status/2127999848616276429",
-   "tweet_title": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇",
-   "tweet_author": "@double_burger_2",
-   "thumb": "img/emilkowalski__skills.png",
-   "thumb_src": "github",
-   "ko_title": "AI 템플릿맛 지우는 스킬 10선",
-   "summary": "클로드 코드가 만든 웹페이지에서 뻔한 템플릿 느낌을 줄여주는 오픈소스 스킬 모음이에요. 디자인 감각이 없어도 간격, 색, 구성, 움직임 같은 기준을 AI에 같이 넣어 더 보기 좋은 화면을 만들게 도와줘요.",
-   "oneliner": "",
-   "uses": [
-    "AI가 만든 웹화면 촌스러움 줄이기",
-    "간격·색·구성 기준 함께 넣기",
-    "버튼·팝업·움직임 더 자연스럽게",
-    "PPT 대신 HTML 발표 페이지 만들기"
-   ],
-   "install": [
-    "git clone https://github.com/emilkowalski/skills"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/emilkowalski/skills 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "클로드 스킬",
-    "디자인·웹"
-   ],
-   "tweet_body": "让 Claude Code 写出的网页不再一股模板味：GitHub 星数排前 10 的开源设计 Skills👇\n\n1. 全栈 UI/UX 设计智库，覆盖排版、配色和组件规范（157k★）\n\n2. 大厂品牌 DESIGN.md 设计规范库，直接喂给 AI 抄体系（130k★）\n\n3. 专治 AI 前端模板味，补齐版式节奏和视觉克制（124k★）\n\n4. 给编码 Agent 装上专业设计词汇，细调间距、层级和动效（120k★）\n\n5. 把想法、方案或代码库转成交互式架构图和单页图解（102k★）\n\n6. 54 种杂志编辑风信息图类型，零阴影、告别生硬流程图（77k★）\n\n7. 去 AI 塑料感的网页设计技能，做出不像机器拼的落地页（64k★）\n\n8. 交互与动效工程指南，把按钮、弹窗和微交互打磨到位（62k★）\n\n9. 丢一个网址进去，让 AI 拆解结构并复刻整站页面（40k★）\n\n10. 用代码直接写可演示的 HTML 网页幻灯片，替代死板 PPT（33k★）",
-   "added_at": 1797915226
-  },
-  {
    "slug": "anthropics/skills",
    "name": "skills",
    "owner": "anthropics",
@@ -457,45 +604,6 @@
    ],
    "tweet_body": "Claude skills every designer should install 👇\n\n1. · Self-review\n2. · Taste\n3. · UX\n4. · Landing\n5. · Polish\n6. · Official\n7. · Brands\n8. · Logos\n9. · Motion\n10. · Specs\n\n🔖 Save this before your next build.",
    "added_at": 1797915226
-  },
-  {
-   "slug": "google/GNM",
-   "name": "GNM",
-   "owner": "google",
-   "github": "https://github.com/google/GNM",
-   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "stars": 7074,
-   "language": "Python",
-   "topics": [
-    "3dmm",
-    "digital-human",
-    "gnm",
-    "parametric-model"
-   ],
-   "tweet_url": "https://x.com/berryxia/status/2134902024001249701",
-   "tweet_title": "兄弟们，Google直接丢出数字人开源项目啊！",
-   "tweet_author": "@berryxia",
-   "thumb": "img/google__gnm.jpg",
-   "thumb_src": "tweet",
-   "ko_title": "",
-   "summary": "",
-   "oneliner": "",
-   "uses": [],
-   "install": [
-    "git clone https://github.com/google/GNM"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/google/GNM 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "기타"
-   ],
-   "tweet_body": "兄弟们，Google直接丢出数字人开源项目啊！\n\n登顶今日 GitHub Trending 榜一（连榜 2 天）、单日狂涨 1,240+ 星、总星标冲破 4.4K！\n\nGoogle 开源了一套可商用的 3D 数字人头部引擎：GNM。\n\n核心关键点就一个：丢进去一张普通照片或一段单目视频，直接重建出高精度 3D 头部网格，不光皮肤表情和头姿可独立调控，连眼球、牙齿和舌头这些内部结构都能单独驱动。\n\n刚补齐的单目重建套件 GNM Prediction 把整条链路打通了，包含 729 点密集面部追踪、单图前向网格回归、多阶段 JAX 拟合，还能直接输出 68 个 OpenXR 实时表情混合形状，拿去接数字人和 XR 角色基本开箱可用。\n\nGitHub：\n\n底层形状模型原生兼容 NumPy、JAX、PyTorch 和 TensorFlow 四大框架，代码和模型资产全按 Apache 2.0 协议开放。\n\n我觉得最狠的一点还是商用彻底放开，以前做数字人最头疼的头部基础资产授权门槛，这次等于被 Google 直接掀了。\n\n支持 Linux、macOS 和 Windows，需 Python 3.12 及以上环境，克隆后一行 pip install -e \".[all]\" 即可装齐，渲染支持 CPU 和 CUDA GPU。\n做 3D 视觉、数字人或 XR 交互的朋友值得上手看看。",
-   "added_at": 1797914558
   },
   {
    "slug": "lonely-dance-lab/viral-topic-distill",
