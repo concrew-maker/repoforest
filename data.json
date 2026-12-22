@@ -1,7 +1,51 @@
 {
- "updated_at": 1797929141,
- "count": 265,
+ "updated_at": 1797930258,
+ "count": 266,
  "cards": [
+  {
+   "slug": "saadkamal/opensky",
+   "name": "opensky",
+   "owner": "saadkamal",
+   "github": "https://github.com/saadkamal/opensky",
+   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "stars": 7206,
+   "language": "JavaScript",
+   "topics": [
+    "ai-agent",
+    "chatgpt",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation",
+    "electron",
+    "gemini-live"
+   ],
+   "tweet_url": "https://x.com/lucas_flatwhite/status/2133423848074993833",
+   "tweet_title": "Opensky = OpenAI 스카이다이브의 또 다른 좋은 오픈소스 대안",
+   "tweet_author": "@lucas_flatwhite",
+   "thumb": "img/saadkamal__opensky.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/saadkamal/opensky"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/saadkamal/opensky 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "AI 에이전트",
+    "영상·음성"
+   ],
+   "tweet_body": "Opensky = OpenAI 스카이다이브의 또 다른 좋은 오픈소스 대안\n\n한국어 UI 지원! 이걸 공유하지 아니 할 수 없었음...\n\n맥, 윈도우즈, 리눅스에서 여러 앱을 건너다니면서 컴퓨터 조작하는 AI 에이전트\n\n음성이나 텍스트로 지시만 하면 됨. 앱 열고 클릭하고 스크롤하고 입력까지 대신 해준다고 보면 됨.\n\n적용할 모델도 직접 고를 수 있고, ChatGPT 구독을 연결 가능.\n\nOllama, Whisper를 붙이면 오프라인으로도 돌아감.\n\n모델 호출 여부도 내부에서 바로 판단해서 동작하고..\n\n이것도 그저께 올라온거 같은데 스타 관심이 ㄷㄷ\n\n스카이다이브 나온 지 며칠 만에 오픈소스 대안이 줄줄이 나오는 중.......",
+   "added_at": 1797929027
+  },
   {
    "slug": "gokayfem/glsl-studies",
    "name": "glsl-studies",
