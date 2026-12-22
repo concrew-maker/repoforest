@@ -1,7 +1,727 @@
 {
- "updated_at": 1797919468,
- "count": 250,
+ "updated_at": 1797929141,
+ "count": 265,
  "cards": [
+  {
+   "slug": "gokayfem/glsl-studies",
+   "name": "glsl-studies",
+   "owner": "gokayfem",
+   "github": "https://github.com/gokayfem/glsl-studies",
+   "description": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+   "stars": 2287,
+   "language": "GLSL",
+   "topics": [
+    "computer-graphics",
+    "fragment-shader",
+    "glsl",
+    "procedural-generation",
+    "procedural-materials",
+    "raymarching",
+    "shaders",
+    "signed-distance-functions"
+   ],
+   "tweet_url": "https://x.com/TiagerBao/status/2129098441217511824",
+   "tweet_title": "逼真的动物毛发、冰川裂纹、金属反光、火焰粒子，竟然可以不用贴图、不用建模，直接通过 Shader 代码实时渲染！",
+   "tweet_author": "@TiagerBao",
+   "thumb": "img/gokayfem__glsl-studies.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/gokayfem/glsl-studies"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/gokayfem/glsl-studies 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "기타"
+   ],
+   "tweet_body": "逼真的动物毛发、冰川裂纹、金属反光、火焰粒子，竟然可以不用贴图、不用建模，直接通过 Shader 代码实时渲染！\n\nGLSL Studies，收录了 454 个程序化图形渲染案例。\n\n基于 GLSL ES 3.00 和 WebGL2，覆盖材质纹理、自然地形、光学效果、流体、体积渲染和游戏动态特效。\n\n每个案例均提供 Shader 源码和效果预览，可以交给 Claude Code、Codex 学习、修改并集成到自己的项目中。\n\nGitHub：\n\n当 AI 能参考数百个 Shader 案例生成视觉特效，独立游戏开发者还有必要深入学习图形学吗？\n\n#AI #GLSL #WebGL #游戏开发 #开源项目",
+   "added_at": 1797929023
+  },
+  {
+   "slug": "sarpstar/cinecode",
+   "name": "cinecode",
+   "owner": "sarpstar",
+   "github": "https://github.com/sarpstar/cinecode",
+   "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+   "stars": 3567,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/sarpstar__cinecode.png",
+   "thumb_src": "github",
+   "ko_title": "아이디어 한 줄로 영화 완성",
+   "summary": "이 오픈소스는 코드로 영상을 만들어 주는 AI 도구예요. 아이디어만 주면 AI가 대본을 쓰고, 장면을 만들고, 소리까지 붙여서 완성된 MP4 영상 파일로 줘요.",
+   "oneliner": "",
+   "uses": [
+    "짧은 영화 콘셉트 빠르게 만들기",
+    "유튜브 설명 영상 초안 뽑기",
+    "광고·뮤직비디오 시안 제작",
+    "장면별 영상 아이디어 테스트"
+   ],
+   "install": [
+    "git clone https://github.com/sarpstar/cinecode"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/sarpstar/cinecode 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": "https://youtube.com/shorts/shWLvzQsjIU",
+   "hashtags": [
+    "cinecode",
+    "AI영상",
+    "영상제작",
+    "깃허브",
+    "오픈소스",
+    "ClaudeCode",
+    "Cursor",
+    "숏폼",
+    "유튜브영상"
+   ],
+   "categories": [
+    "영상·음성",
+    "개발 도구"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "kiselas/every-frame-is-code",
+   "name": "every-frame-is-code",
+   "owner": "kiselas",
+   "github": "https://github.com/kiselas/every-frame-is-code",
+   "description": "Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame. Canvas 2D, WebGL, Three.js, GLSL, Web Audio.",
+   "stars": 146,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "animation",
+    "canvas",
+    "chatgpt",
+    "claude-code",
+    "claude-skill",
+    "codex"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/kiselas__every-frame-is-code.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/kiselas/every-frame-is-code"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/kiselas/every-frame-is-code 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "AI 에이전트"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "Vincentwei1021/video-shotcraft",
+   "name": "video-shotcraft",
+   "owner": "Vincentwei1021",
+   "github": "https://github.com/Vincentwei1021/video-shotcraft",
+   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+   "stars": 28333,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "motion-design"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/vincentwei1021__video-shotcraft.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/Vincentwei1021/video-shotcraft"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Vincentwei1021/video-shotcraft 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "sub-level/marketing-videos",
+   "name": "marketing-videos",
+   "owner": "sub-level",
+   "github": "https://github.com/sub-level/marketing-videos",
+   "description": "Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films",
+   "stars": 98,
+   "language": "TypeScript",
+   "topics": [],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/sub-level__marketing-videos.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/sub-level/marketing-videos"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/sub-level/marketing-videos 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "mylxsw/cinematic-video-skill",
+   "name": "cinematic-video-skill",
+   "owner": "mylxsw",
+   "github": "https://github.com/mylxsw/cinematic-video-skill",
+   "description": "Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.",
+   "stars": 57,
+   "language": "TypeScript",
+   "topics": [
+    "claude-code",
+    "claude-skills",
+    "motion-graphics",
+    "music-synthesis",
+    "remotion",
+    "video-generation"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/mylxsw__cinematic-video-skill.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/mylxsw/cinematic-video-skill"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/mylxsw/cinematic-video-skill 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "vibegameengine/video-motion-craft",
+   "name": "video-motion-craft",
+   "owner": "vibegameengine",
+   "github": "https://github.com/vibegameengine/video-motion-craft",
+   "description": "Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg. Assembled from four open skills, keeping their case law intact.",
+   "stars": 57,
+   "language": "Shell",
+   "topics": [
+    "claude-code",
+    "claude-skill",
+    "ffmpeg",
+    "game-trailer",
+    "motion-design",
+    "remotion",
+    "video-editing"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/vibegameengine__video-motion-craft.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/vibegameengine/video-motion-craft"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/vibegameengine/video-motion-craft 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "클로드 스킬"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "berlinify/motion-lab",
+   "name": "motion-lab",
+   "owner": "berlinify",
+   "github": "https://github.com/berlinify/motion-lab",
+   "description": "A lab for making videos in code. It holds three rendering pipelines that share one package.json, plus a set of Claude Code skills for analyzing, transcribing and editing real footage.",
+   "stars": 43,
+   "language": "TypeScript",
+   "topics": [
+    "agentic-workflow",
+    "frontend",
+    "video"
+   ],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/berlinify__motion-lab.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/berlinify/motion-lab"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/berlinify/motion-lab 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬",
+    "영상·음성"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "Leonxlnx/escapement",
+   "name": "escapement",
+   "owner": "Leonxlnx",
+   "github": "https://github.com/Leonxlnx/escapement",
+   "description": "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python",
+   "stars": 277,
+   "language": "Python",
+   "topics": [],
+   "tweet_url": "https://x.com/theozguratillay/status/2126254520334229508",
+   "tweet_title": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D",
+   "tweet_author": "@theozguratillay",
+   "thumb": "img/leonxlnx__escapement.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/Leonxlnx/escapement"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/Leonxlnx/escapement 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "클로드 스킬"
+   ],
+   "tweet_body": "AI ile sinematik videolar ve kısa filmler üretmek için sürekli video kredisi harcamak zorunda değilsiniz. :D\n\nCodex veya Claude kullanarak doğrudan kodla animasyonlar, 3D sahneler, kısa filmler, reklam videoları ve motion design çalışmaları üretebiliyorsunuz.\n\nbu alanda kullanabileceğiniz 8 GitHub reposu derledim. kaydedin, sonra çok ararsınız 👇\n\n1. CineCode\n\nfikrinizi anlatıyorsunuz, Claude senaryoyu oluşturuyor, sahneleri kodluyor, kamera hareketlerini ve sesleri hazırlayıp filmi MP4 olarak çıkarıyor.\n\nThree.js ile 3D sahneler de oluşturabiliyor. @sarpstar\n\n2. Every Frame is Code\n\nbuna özellikle bakmanızı öneririm.\n\nCanvas, WebGL, Three.js ve GLSL kullanarak her kareyi kodla oluşturuyor.\n\n3D sahneler, parçacık efektleri, sinematik geçişler ve animasyonları MP4'e dönüştürebiliyorsunuz.\n\n3. Video Shotcraft\n\nClaude veya Codex ile profesyonel ürün tanıtımları hazırlamak için.\n\n150 hazır çekim örneği, 2.5D kamera hareketleri, müzikle senkronize geçişler ve ses efektleri sunuyor.\n\n4. Marketing Videos\n\nsinematik ürün lansmanları için hazırlanmış.\n\nClaude Code, Remotion ve isteğe bağlı AI video araçlarını birleştirerek reklam filmleri üretebiliyorsunuz.\n\n5. Cinematic Video Skill\n\ntek bir konudan sinematik anlatımlı videolar ve belgesel tarzı motion graphics hazırlamak için.\n\nRemotion ile sahneleri kodluyor, müzik ve görsel kontrollerini üretim sürecine ekliyor.\n\n6. Video Motion Craft\n\nClaude Code ile Remotion ve FFmpeg kullanarak video üretme ve düzenleme iş akışı.\n\nsahne geçişleri, hareket tasarımı, kurgu ve son video çıktısı için kullanılabiliyor.\n\n7. Motion Lab\n\nRemotion, Three.js, GSAP ve Motion Canvas ile videoları kod üzerinden hazırlamak için.\n\nözellikle 3D kamera hareketleri, açıklayıcı animasyonlar ve görsel efektler konusunda değerlendirin.\n\n8. ESCAPEMENT\n\nbunu özellikle sona bıraktım, çünkü ortaya çıkan sonuç gerçekten etkileyici.\n\nClaude Code ve Blender kullanılarak 36 saniyelik sinematik bir otomobil filmi hazırlanmış.\n\n3D modeller, materyaller, ışıklandırmalar ve kamera hareketleri Python kodlarıyla oluşturulmuş. ardından sahneler render edilip birleştirilmiş.\n\nbu diğerleri gibi genel amaçlı bir video üretim aracı değil, tek bir film için hazırlanmış açık kaynak proje. ama kendi filmlerinizi üretirken kodlarını ve iş akışını referans alabilirsiniz.\n\nbir not da ekleyeyim:\n\nbu repoların hepsi aynı işi yapmıyor. bazıları görüntünün tamamını kodla oluşturuyor, bazıları AI ile üretilmiş görüntüleri kodla kurguluyor.\n\nözellikle animasyon, motion design ve stilize kısa filmlerde üretim maliyetlerini azaltmak için ciddi fırsatlar var.\n\nvideoya da bakın, Claude Code ve Blender ile neler yapılabildiğini görün. :D",
+   "added_at": 1797929021
+  },
+  {
+   "slug": "gokayfem/imprint-chroma",
+   "name": "imprint-chroma",
+   "owner": "gokayfem",
+   "github": "https://github.com/gokayfem/imprint-chroma",
+   "description": "Five cinematic color grading studies in GLSL. Render AI footage, motion-aware grades, optical finishing and a 4K film offline.",
+   "stars": 23,
+   "language": "Python",
+   "topics": [
+    "cinematography",
+    "color-grading",
+    "ffmpeg",
+    "glsl",
+    "moderngl",
+    "opengl",
+    "python",
+    "shaders"
+   ],
+   "tweet_url": "https://x.com/bookiroad1/status/2134665879795237266",
+   "tweet_title": "똑같은 AI 영상인데 색보정 하나로 이렇게 달라집니다.",
+   "tweet_author": "@bookiroad1",
+   "thumb": "img/gokayfem__imprint-chroma.jpg",
+   "thumb_src": "tweet",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/gokayfem/imprint-chroma"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/gokayfem/imprint-chroma 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성"
+   ],
+   "tweet_body": "똑같은 AI 영상인데 색보정 하나로 이렇게 달라집니다.\n\nAI 영상 만들다 보면 구도와 움직임은 마음에 드는데 색감이 아쉬워서 다시 생성하는 경우가 있죠.\n\n특히 어두운 인물의 얼굴을 밝게 만들려고 노출을 올리면 주변 조명까지 지나치게 밝아지곤 합니다.\n\n이런 문제를 코드로 해결한 오픈소스가 있어 소개드려요!\n\n바로 Imprint Chroma\n\nAI로 생성한 영상에 GLSL 셰이더를 활용해 영화처럼 색보정을 적용한건데, 여기서 셰이더(Shader)란 쉽게 말해 화면의 픽셀마다 색상과 밝기를 어떻게 처리할지 지정하는 코드입니다.\n\nAI 원본 영상부터 색보정 코드, 사운드, 4K 완성본까지 GitHub에 공개돼 있고 별도의 API 비용 없이 로컬에서 렌더링할 수 있습니다.\n\n요즘 저도 AI 영상을 만들고 있다 보니 이런 후반 작업에 관심이 많이 가는데요. 이미 잘 나온 영상을 색감 때문에 다시 생성하느라 크레딧을 쓰는 게 꽤 아까운데 나만의 스타일로 한번 적용해 놓으면 쭉 써지니 영상 퀄리티 업에 도움되실거라 생각합니다~",
+   "added_at": 1797929018
+  },
+  {
+   "slug": "greensock/GSAP",
+   "name": "GSAP",
+   "owner": "greensock",
+   "github": "https://github.com/greensock/GSAP",
+   "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+   "stars": 32730,
+   "language": null,
+   "topics": [],
+   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
+   "tweet_title": "これでMuseが完全体になります。",
+   "tweet_author": "@edosan_ai",
+   "thumb": "img/greensock__gsap.png",
+   "thumb_src": "github",
+   "ko_title": "할리우드급 영상핵심 GSAP",
+   "summary": "웹에서 글자, 버튼, 그림, 3D까지 무엇이든 부드럽게 움직이게 하는 애니메이션 도구예요. 트윗에서는 할리우드급 영상 제작 스택의 핵심으로 꼽혔고, 지금은 모든 플러그인까지 100% 무료예요.",
+   "oneliner": "",
+   "uses": [
+    "사이트 화면 전환 자연스럽게 만들기",
+    "영상용 움직임 타이밍 정교하게 맞추기",
+    "스크롤 따라 요소가 살아나게 하기",
+    "3D 장면 카메라 움직임 연출하기"
+   ],
+   "install": [
+    "git clone https://github.com/greensock/GSAP"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/greensock/GSAP 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
+   "added_at": 1797929015
+  },
+  {
+   "slug": "DavidHDev/react-bits",
+   "name": "react-bits",
+   "owner": "DavidHDev",
+   "github": "https://github.com/DavidHDev/react-bits",
+   "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "stars": 54785,
+   "language": "JavaScript",
+   "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react",
+    "css-animations",
+    "javascript"
+   ],
+   "tweet_url": "https://x.com/kevindatas/status/2135051435079323656",
+   "tweet_title": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han f…",
+   "tweet_author": "@kevindatas",
+   "thumb": "img/davidhdev__react-bits.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/DavidHDev/react-bits"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/DavidHDev/react-bits 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "tweet_body": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han funcionado 👇\n\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n\nTodas open source. Os las dejo aquí para cuando las necesitéis🔖",
+   "added_at": 1797929015
+  },
+  {
+   "slug": "magicuidesign/magicui",
+   "name": "magicui",
+   "owner": "magicuidesign",
+   "github": "https://github.com/magicuidesign/magicui",
+   "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+   "stars": 24409,
+   "language": "MDX",
+   "topics": [
+    "components",
+    "framer-motion",
+    "nextjs",
+    "react",
+    "shadcn-ui",
+    "tailwindcss",
+    "typescript"
+   ],
+   "tweet_url": "https://x.com/kevindatas/status/2135051435079323656",
+   "tweet_title": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han f…",
+   "tweet_author": "@kevindatas",
+   "thumb": "img/magicuidesign__magicui.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/magicuidesign/magicui"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/magicuidesign/magicui 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "tweet_body": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han funcionado 👇\n\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n\nTodas open source. Os las dejo aquí para cuando las necesitéis🔖",
+   "added_at": 1797929015
+  },
+  {
+   "slug": "ibelick/motion-primitives",
+   "name": "motion-primitives",
+   "owner": "ibelick",
+   "github": "https://github.com/ibelick/motion-primitives",
+   "description": "UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source.",
+   "stars": 7286,
+   "language": "TypeScript",
+   "topics": [
+    "animate",
+    "animated",
+    "animation",
+    "components",
+    "framer-motion",
+    "library",
+    "motion",
+    "tailwindcss"
+   ],
+   "tweet_url": "https://x.com/kevindatas/status/2135051435079323656",
+   "tweet_title": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han f…",
+   "tweet_author": "@kevindatas",
+   "thumb": "img/ibelick__motion-primitives.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/ibelick/motion-primitives"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/ibelick/motion-primitives 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "디자인·웹"
+   ],
+   "tweet_body": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han funcionado 👇\n\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n\nTodas open source. Os las dejo aquí para cuando las necesitéis🔖",
+   "added_at": 1797929015
+  },
+  {
+   "slug": "imskyleen/animate-ui",
+   "name": "animate-ui",
+   "owner": "imskyleen",
+   "github": "https://github.com/imskyleen/animate-ui",
+   "description": "Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.",
+   "stars": 5475,
+   "language": "TypeScript",
+   "topics": [
+    "components",
+    "framer-motion",
+    "motion",
+    "nextjs",
+    "radix",
+    "react",
+    "shadcn-ui",
+    "tailwindcss"
+   ],
+   "tweet_url": "https://x.com/kevindatas/status/2135051435079323656",
+   "tweet_title": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han f…",
+   "tweet_author": "@kevindatas",
+   "thumb": "img/imskyleen__animate-ui.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/imskyleen/animate-ui"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/imskyleen/animate-ui 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "영상·음성",
+    "디자인·웹"
+   ],
+   "tweet_body": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han funcionado 👇\n\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n\nTodas open source. Os las dejo aquí para cuando las necesitéis🔖",
+   "added_at": 1797929015
+  },
+  {
+   "slug": "nolly-studio/cult-ui",
+   "name": "cult-ui",
+   "owner": "nolly-studio",
+   "github": "https://github.com/nolly-studio/cult-ui",
+   "description": "Animated components for design engineers. 150+ free shadcn/ui components, built with Tailwind CSS and Motion. MIT licensed.",
+   "stars": 8165,
+   "language": "TypeScript",
+   "topics": [
+    "components",
+    "design-engineering",
+    "framer-motion",
+    "nextjs",
+    "react",
+    "shadcn-ui",
+    "tailwindcss",
+    "typescript"
+   ],
+   "tweet_url": "https://x.com/kevindatas/status/2135051435079323656",
+   "tweet_title": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han f…",
+   "tweet_author": "@kevindatas",
+   "thumb": "img/nolly-studio__cult-ui.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/nolly-studio/cult-ui"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/nolly-studio/cult-ui 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "tweet_body": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han funcionado 👇\n\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n\nTodas open source. Os las dejo aquí para cuando las necesitéis🔖",
+   "added_at": 1797929015
+  },
+  {
+   "slug": "shshaw/Splitting",
+   "name": "Splitting",
+   "owner": "shshaw",
+   "github": "https://github.com/shshaw/Splitting",
+   "description": "JavaScript microlibrary to split an element by words, characters, children and more, populated with CSS variables!",
+   "stars": 1787,
+   "language": "JavaScript",
+   "topics": [
+    "animation",
+    "character",
+    "css",
+    "css-vars",
+    "split",
+    "splitting",
+    "text",
+    "transition"
+   ],
+   "tweet_url": "https://x.com/kevindatas/status/2135051435079323656",
+   "tweet_title": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han f…",
+   "tweet_author": "@kevindatas",
+   "thumb": "img/shshaw__splitting.png",
+   "thumb_src": "github",
+   "ko_title": "",
+   "summary": "",
+   "oneliner": "",
+   "uses": [],
+   "install": [
+    "git clone https://github.com/shshaw/Splitting"
+   ],
+   "ai_install": [
+    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
+    "\"https://github.com/shshaw/Splitting 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
+    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
+   ],
+   "youtube": null,
+   "hashtags": [],
+   "categories": [
+    "디자인·웹",
+    "영상·음성"
+   ],
+   "tweet_body": "Llevo días probando librerías para que la IA haga efectos de texto chulos y estas 8 son las que mejor me han funcionado 👇\n\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n\nTodas open source. Os las dejo aquí para cuando las necesitéis🔖",
+   "added_at": 1797929015
+  },
   {
    "slug": "anvilreason/talking-head-script-skill",
    "name": "talking-head-script-skill",
@@ -1932,7 +2652,7 @@
    "owner": "hesreallyhim",
    "github": "https://github.com/hesreallyhim/awesome-claude-code",
    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-   "stars": 60057,
+   "stars": 60515,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -1981,7 +2701,7 @@
    "owner": "robbietilton",
    "github": "https://github.com/robbietilton/Editroom",
    "description": "Fast and powerful video editing for Mac",
-   "stars": 2474,
+   "stars": 3274,
    "language": "Swift",
    "topics": [],
    "tweet_url": "https://x.com/leaf_sanren/status/2129924134339850447",
@@ -2021,7 +2741,7 @@
    "owner": "michaelheina",
    "github": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
    "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
-   "stars": 296,
+   "stars": 403,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -6850,46 +7570,6 @@
    "added_at": 1795984464
   },
   {
-   "slug": "greensock/GSAP",
-   "name": "GSAP",
-   "owner": "greensock",
-   "github": "https://github.com/greensock/GSAP",
-   "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-   "stars": 32730,
-   "language": null,
-   "topics": [],
-   "tweet_url": "https://x.com/edosan_ai/status/2126586948047573000",
-   "tweet_title": "これでMuseが完全体になります。",
-   "tweet_author": "@edosan_ai",
-   "thumb": "img/greensock__gsap.png",
-   "thumb_src": "github",
-   "ko_title": "할리우드급 영상핵심 GSAP",
-   "summary": "웹에서 글자, 버튼, 그림, 3D까지 무엇이든 부드럽게 움직이게 하는 애니메이션 도구예요. 트윗에서는 할리우드급 영상 제작 스택의 핵심으로 꼽혔고, 지금은 모든 플러그인까지 100% 무료예요.",
-   "oneliner": "",
-   "uses": [
-    "사이트 화면 전환 자연스럽게 만들기",
-    "영상용 움직임 타이밍 정교하게 맞추기",
-    "스크롤 따라 요소가 살아나게 하기",
-    "3D 장면 카메라 움직임 연출하기"
-   ],
-   "install": [
-    "git clone https://github.com/greensock/GSAP"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/greensock/GSAP 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": null,
-   "hashtags": [],
-   "categories": [
-    "디자인·웹",
-    "영상·음성"
-   ],
-   "tweet_body": "これでMuseが完全体になります。\n\nMuseに20個のオープンソースを足したら、ハリウッド級の動画制作スタジオになった。\n\n絵コンテから3D物理、音ハメBGMまで一通りそろう。\n\n01 /motion-design-skill\nディズニーのアニメーション12原則と、イージング(動きの緩急)のリズム\n\n02 Motion\nスプリング物理の動きと、なめらかな画面遷移\n\n03 Remotion Skills\n公式の動画生成スキル集\n\n04 /hairline\nSVGを一瞬でインタラクティブに動く線画アートに変える\n\n05 /anatomy\n機械の構造を自動で3D断面図にする\n\n06 /anatomy-reveal\n製品を3Dでバラして見せる分解展示動画\n\n07 Blender\n3Dのリギング(骨組み)とキャラアニメ。Museに最初から入ってる\n\n08 Three.js\n3D空間のシーンと、映画っぽいカメラワーク\n\n09 react-three-rapier\nリアルな3D物理エンジン\n\n10 react-postprocessing\nグロー(光のにじみ)、被写界深度のボケなど、映画みたいな後処理エフェクト\n\n11 three.quarks\nパーティクルの軌跡と視覚エフェクト\n\n12 Tweakpane\n動かしながらドラッグで数値をリアルタイム調整できるパネル\n\n13 GSAP\n業界標準のアニメーションタイムライン。今は完全無料\n\n14 Remotion\nReactベースで、コードで動画を作れるエンジン\n\n15 Manim\nガチめの科学解説、数式、幾何のアニメーション向け\n\n16 Lottie\n軽いベクターアニメーションの描画\n\n17 Openverse API\nAPIキーなしで、無料の効果音と音楽をそのまま検索できる\n\n18 librosa\n曲のドラムのビートを自動で拾ってくれるから、アニメの音ハメが一気に決まる\n\n19 WhisperX\n字幕のタイミング付けを全自動で正確にやってくれる。日本語にも対応\n\n20 FFmpeg\n何でもこなす形式変換と、劣化なしの書き出し\n\n20個全部、Museで動くのを確認済み。\nリンクをコピーしてMuseに投げれば、普通にそのまま入る。\n\n簡単な話、動画まわりはこれで一通り回せるって感じ。\n保存推奨。",
-   "added_at": 1795984464
-  },
-  {
    "slug": "remotion-dev/remotion",
    "name": "remotion",
    "owner": "remotion-dev",
@@ -9786,56 +10466,6 @@
    ],
    "tweet_body": "n8n 자동화, 이제 클로드한테 말로 시키면 끝이야..?\n\nn8n 워크플로우를 클로드가 대신 짜주는 도구가 있음\n깃허브 별 2.3만 개 ㄷㄷ\n\n이름은 n8n-mcp\n엄밀히는 스킬보다 MCP(클로드에 외부 도구 꽂는 연결 장치)인데\n하는 일 보면 같이 묶어서 봐도 될듯\n\n먼저 n8n이 뭐냐면\n\"메일 오면 시트에 정리하고 메신저로 알림\" 같은 걸\n블록 이어 붙여서 자동으로 돌리는 툴임\n\n오픈소스라 회사에서도, 부업러들도 많이 씀\n근데 이게 생각보다 어려움\n\n블록 종류도 많고 설정 칸도 많아서\n처음 켜면 뭘 눌러야 할지 막막하다는 사람 많잖아\n강의까지 팔리는 이유가 그거고\n\n이 MCP는 그 막막한 부분을 클로드한테 넘기는 거\n원하는 흐름을 말하면\n클로드가 n8n 워크플로우를 짜주는 방식임\n\n붙일 수 있는 데도 꽤 넓음\n클로드 데스크톱, 클로드 코드는 물론이고\n윈드서프, 커서 같은 코딩 툴에서도 된다고 적혀 있음\n\n어디에 써먹냐면\n매주 손으로 하는 보고용 숫자 모으기나\n문의 메일 분류 같은 반복 업무\n\n부업러면 주문 들어올 때 알림 받기,\n글 올라가면 시트에 기록 같은 거 생각해볼만 함\n\n별 2.3만이면 자동화 쪽에선 이미 꽤 검증된 편이라고 봄\n\n한 가지는 알고 가야 함\n클로드가 짜준다 해도 n8n 자체는 따로 돌아가야 하고\n만든 흐름이 제대로 도는지는 결국 본인이 확인해야 함\n\n자동화 처음인 형들은 매일 반복하는 업무 하나를 한 문장으로 적어서 그대로 던져보는 것부터 해보셈",
    "added_at": 1793839341
-  },
-  {
-   "slug": "sarpstar/cinecode",
-   "name": "cinecode",
-   "owner": "sarpstar",
-   "github": "https://github.com/sarpstar/cinecode",
-   "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
-   "stars": 3567,
-   "language": "Python",
-   "topics": [],
-   "tweet_url": null,
-   "tweet_title": "",
-   "tweet_author": null,
-   "thumb": "img/sarpstar__cinecode.png",
-   "thumb_src": "github",
-   "ko_title": "아이디어 한 줄로 영화 완성",
-   "summary": "이 오픈소스는 코드로 영상을 만들어 주는 AI 도구예요. 아이디어만 주면 AI가 대본을 쓰고, 장면을 만들고, 소리까지 붙여서 완성된 MP4 영상 파일로 줘요.",
-   "oneliner": "",
-   "uses": [
-    "짧은 영화 콘셉트 빠르게 만들기",
-    "유튜브 설명 영상 초안 뽑기",
-    "광고·뮤직비디오 시안 제작",
-    "장면별 영상 아이디어 테스트"
-   ],
-   "install": [
-    "git clone https://github.com/sarpstar/cinecode"
-   ],
-   "ai_install": [
-    "Claude Code나 Codex 같은 AI 코딩 도우미를 켜요.",
-    "\"https://github.com/sarpstar/cinecode 을 내 컴퓨터에 설치하고 실행 방법을 알려 줘\"라고 부탁해요.",
-    "도우미가 명령을 실행해도 되는지 물으면 내용을 읽고 허락해요."
-   ],
-   "youtube": "https://youtube.com/shorts/shWLvzQsjIU",
-   "hashtags": [
-    "cinecode",
-    "AI영상",
-    "영상제작",
-    "깃허브",
-    "오픈소스",
-    "ClaudeCode",
-    "Cursor",
-    "숏폼",
-    "유튜브영상"
-   ],
-   "categories": [
-    "영상·음성",
-    "개발 도구"
-   ],
-   "tweet_body": "",
-   "added_at": 1793835476
   },
   {
    "slug": "leodavincs/kalem",
