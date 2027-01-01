@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-461JJQNV1G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-461JJQNV1G');</script>
+<title>edgartools — edgartools 설치·사용법 | 레포숲 서점</title>
+<meta name="description" content="Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.">
+<link rel="canonical" href="https://concrew-maker.github.io/repoforest/r/dgunning/edgartools/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="레포숲 서점">
+<meta property="og:title" content="edgartools — edgartools 설치·사용법 | 레포숲 서점">
+<meta property="og:description" content="Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.">
+<meta property="og:url" content="https://concrew-maker.github.io/repoforest/r/dgunning/edgartools/">
+<meta property="og:image" content="https://concrew-maker.github.io/repoforest/img/dgunning__edgartools.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../style.css?v=6490b11192">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "edgartools", "alternateName": "edgartools", "description": "Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.", "codeRepository": "https://github.com/dgunning/edgartools", "url": "https://concrew-maker.github.io/repoforest/r/dgunning/edgartools/", "image": "https://concrew-maker.github.io/repoforest/img/dgunning__edgartools.png", "keywords": "돈·투자, 10-k, 10-q, 13-f, 8-k, balance-sheet, bdc, cashflow-statement, company", "programmingLanguage": "Python"}</script>
+</head>
+<body class="static">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../../../" aria-label="레포숲 서점 처음 화면">
+      <img src="../../../logo.png" alt="" width="36" height="36">
+      <span><b>레포숲 서점</b><small>요즘 SNS에서 핫한 인기 오픈소스</small></span>
+    </a>
+    <a class="yt-btn" href="https://www.youtube.com/@reposoop/shorts" target="_blank" rel="noopener">유튜브 구독</a>
+  </div>
+</header>
+<main class="wrap sp-wrap">
+  <nav class="sp-crumb"><a href="../../../">레포숲 서점</a> › <a href="../../">책 목록</a> › edgartools</nav>
+  <article class="page sp-page">
+    <p class="pg-owner">dgunning /</p>
+    <h1 class="pg-title">edgartools</h1>
+    <p class="pg-ko">edgartools</p>
+    <div class="pg-tags"><span class="tag">돈·투자</span><span class="tag">★ 3,183</span><span class="tag">Python</span></div>
+    <div class="pg-img"><img src="../../../img/dgunning__edgartools.png" alt="edgartools 대표 그림" loading="lazy"></div>
+    <a class="link open-book" href="../../../#/dgunning/edgartools">서점에서 이 책 펼쳐 보기</a>
+
+    <section class="ch">
+      <h2><i>1장</i>어떤 스킬인가요?</h2>
+      <figure class="tweet"><blockquote>卧槽！！Anthropic 和高盛官方居然把自家投研量化库全开源成了 Skill（合计 13.3 万星）🤯📈
+
+别再往 Muse 里塞散户写的野路子炒股脚本了，刚进云电脑真机拆包跑通——免注册、0 付费 API Key，直接搭出华尔街买方级私人投研台：
+
+1️⃣ Anthropic 官方金融库（4.2 万星，真机拆包已达 112 个 SKILL.md）
+千万别整包全塞烧额度且踩付费终端坑！实测挑出 0 付费引用的四大王牌：earnings-analysis（财报预期差深扒）、dcf-model（现金流折现估值）、3-statement-model（三表联动建模）、audit-xls（Excel 公式断链与勾稽查错）
+
+2️⃣ 高盛官方宽客工具箱：gs-quant（1.5 万星，内置官方 .claude/skills）
+华尔街投行之王高盛自家量化团队维护，把机构级波动率统计、衍生品定价与投资组合风险回撤测算直接喂给 Muse
+
+3️⃣ 港大量化多空博弈团：Vibe-Trading（4.5 万星）
+内置 478 个量化因子与 31 支多空辩论小队，强制配独立反方挑刺你的买入逻辑，跑回测自动算清手续费滑点防作弊
+
+4️⃣ 美股 SEC 官方一手财报直连：EdgarTools（免 Key）
+直通美国证监会 秒扒 10-K/10-Q 财报原文、巴菲特等机构 13F 持仓变动与高管内部买卖（Muse 弹域名授权点「总是允许」即通）
+
+5️⃣ A股/港股/期货全量免费数据源：AKShare（2.8 万星，免 Key）
+不花一分钱直拉国内与亚太股票、基金、宏观指标一手数据
+
+🔥 懒人按需搭配建议（按你平时看的市场挑着装）：
+• 看美股拆财报算估值 → 装 1（只装上面 4 个 0 付费引用技能）+ 4
+• 看 A 股/港股做多空复盘 → 装 3 + 5
+• 测仓位风险与最大回撤 → 加装 2
+
+不想手动配的，直接把整篇帖子丢给 Muse：「按我平时看的市场挑对应组合固化装好（Anthropic 库避开带 FactSet 付费依赖的插件，只装上面 4 个 0 付费引用核心技能），现场拉一份最新官方财报跑出带 audit-xls 公式勾稽校验的估值表给我」⚡</blockquote><figcaption>@zhanx888 · <a href="https://x.com/zhanx888/status/2138208220132810807" target="_blank" rel="noopener">원문 트윗 보기</a></figcaption></figure>
+      
+      <p class="en">깃허브 소개: Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>3장</i>설치하기</h2>
+      <h3>AI에게 부탁하기 (쉬움)</h3>
+      <ol>
+        <li>클로드 코드(Claude Code)나 코덱스(Codex) 같은 AI 코딩 도우미를 켜요.</li>
+        <li>아래 문장을 복사해서 붙여 넣어요.<div class="code ask"><code>https://github.com/dgunning/edgartools 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘</code><button class="copy" type="button" data-copy="https://github.com/dgunning/edgartools 을 내 컴퓨터에 설치하고 실행 방법을 쉽게 알려 줘">복사</button></div></li>
+        <li>도우미가 명령을 실행해도 되는지 물으면, 읽어 보고 허락해요.</li>
+      </ol>
+      <h3>명령어로 직접</h3><div class="code "><code>git clone https://github.com/dgunning/edgartools</code><button class="copy" type="button" data-copy="git clone https://github.com/dgunning/edgartools">복사</button></div><p class="hint">터미널(명령 창)에 붙여 넣어 실행해요. 더 자세한 방법은 깃허브 설명서(README)를 봐요.</p>
+    </section>
+    
+    <section class="ch">
+      <h2><i>부록</i>바로 가기</h2>
+      <div class="links">
+        <a class="link gh" href="https://github.com/dgunning/edgartools" target="_blank" rel="noopener">깃허브에서 보기</a>
+        <a class="link" href="https://x.com/zhanx888/status/2138208220132810807" target="_blank" rel="noopener">원문 트윗 보기</a>
+        
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>레포숲 서점 · 요즘 SNS에서 핫한 무료 깃허브 오픈소스를 모아 한국어로 쉽게 소개해요.</p>
+    <p class="muted">각 오픈소스의 저작권은 만든 분께 있어요. 설치 전에는 깃허브의 설명과 라이선스를 꼭 확인해 주세요.</p>
+    <p class="muted">© 2026 레포숲. 사이트의 디자인과 코드를 허락 없이 복제해 게재할 수 없어요.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest(".copy"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); } catch (err) {}
+  b.textContent = "복사됨"; setTimeout(() => (b.textContent = "복사"), 1500);
+});
+</script>
+</body>
+</html>
