@@ -2,6 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://concrew-maker.github.io/repoforest/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/modelscope/FunClip/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/Leonxlnx/taste-skill/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/motiondivision/motion/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/emilkowalski/skills/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/greensock/gsap-skills/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/gka/chroma.js/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/paper-design/shaders/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/Donchitos/Claude-Code-Game-Studios/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/hexgrad/kokoro/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/ahujasid/mcp-for-blender/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/gamedev-skills/awesome-gamedev-agent-skills/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/CoplayDev/unity-mcp/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/ChiR24/Unreal_mcp/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/genex-games/genex-desktop/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/microsoft/TRELLIS/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/VAST-AI-Research/UniRig/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/Tencent-Hunyuan/HY-Motion-1.0/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/jaisurya-dev-art/rigby2d/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/RodZill4/material-maker/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/ACE-Music/ACE-Step/</loc></url>
+  <url><loc>https://concrew-maker.github.io/repoforest/r/chr15m/jsfxr/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/entsforge/mcp-audit/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/ui-layouts/uilayouts/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/educlopez/smoothui/</loc></url>
@@ -34,15 +55,12 @@
   <url><loc>https://concrew-maker.github.io/repoforest/r/0x0funky/agent-sprite-forge/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/opendatalab/MinerU/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/sergebulaev/linkedin-skills/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/Leonxlnx/taste-skill/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/nextlevelbuilder/ui-ux-pro-max-skill/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/VoltAgent/awesome-design-md/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/pbakaus/impeccable/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/Nutlope/hallmark/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/emilkowalski/skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/anthropics/skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/kaankiziltug/logo-design-skill/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/greensock/gsap-skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/enesozturk/dimensional-drawing/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/anthropics/financial-services/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/goldmansachs/gs-quant/</loc></url>
@@ -67,7 +85,6 @@
   <url><loc>https://concrew-maker.github.io/repoforest/r/tonyzedginidze/svgdiagram/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/Abomination81/magic-scraper/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/aiuniqreate/make-3d-look-real/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/motiondivision/motion/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/remotion-dev/skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/blender/blender/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/ManimCommunity/manim/</loc></url>
@@ -99,7 +116,6 @@
   <url><loc>https://concrew-maker.github.io/repoforest/r/TheMarco/godot-game-skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/jammyfu/open-game-skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/MengTo/Skills/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/gamedev-skills/awesome-gamedev-agent-skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/openai/plugins/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/loganknox/librefilenow/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/moveit/moveit2/</loc></url>
@@ -169,7 +185,6 @@
   <url><loc>https://concrew-maker.github.io/repoforest/r/heygen-com/hyperframes/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/Zulko/moviepy/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/Comfy-Org/ComfyUI/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/ahujasid/mcp-for-blender/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/Wan-Video/Wan2.2/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/mifi/lossless-cut/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/fishaudio/fish-speech/</loc></url>
@@ -303,13 +318,11 @@
   <url><loc>https://concrew-maker.github.io/repoforest/r/Forget-C/Jellyfish/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/waooAI/waoowaoo/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/Viprasol-Tech/Claude-Video-Editing-Skills/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/Donchitos/Claude-Code-Game-Studios/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/virgiliojr94/book-to-skill/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/JimmySadek/video-fetcher-to-markdown/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/google/artemis/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/ScrapeCreators/social-media-research-skills/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/krillinai/OpenCreator/</loc></url>
-  <url><loc>https://concrew-maker.github.io/repoforest/r/hexgrad/kokoro/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/LearningCircuit/local-deep-research/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/black-forest-labs/flux2/</loc></url>
   <url><loc>https://concrew-maker.github.io/repoforest/r/ACE-Music/ACE-Step-1.5/</loc></url>
